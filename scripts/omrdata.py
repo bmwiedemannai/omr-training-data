@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-"""Read the tables of this repository: prints, labels, geometry, words.
+"""Read the tables of this repository: prints, labels of the three tiers, geometry, words.
 
 Standard library only; `gray_sha256` and the crop helpers of cut.py need Pillow.
 Run it as a script for a summary:   python3 scripts/omrdata.py
@@ -16,6 +16,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LABEL_COLS = ["bar_id", "print", "page", "system", "staff", "bar", "number", "part", "transp", "clef", "key",
               "time", "len", "change", "split", "state", "by", "word"]
 SPLITS = ("train", "test-np", "test-op45", "test-ho")
+# the two other tiers have their own tables and their own split values: they are not checked labels
+BWV_COLS = ["bar_id", "print", "page", "staff", "bar", "number", "movement", "part", "transp", "clef", "key", "time",
+            "start", "split", "state", "by", "word", "tokens", "why"]
+BWV_SPLITS = ("bwv-train", "bwv-bench", "bwv-recur")
+BWV_HELD_OUT_MOVEMENTS = (1, 5, 12, 23)                 # of BWV 248: no row of them is in bwv248/
+BWV_BENCH_MOVEMENTS = (14, 21, 28, 46)
+TOOL_COLS = ["bar_id", "print", "page", "system", "staff", "bar", "clef", "key", "ctx", "ctx_src", "len", "change", "split",
+             "status", "reason", "conf", "word", "homr"]
+TOOL_SPLITS = ("tools", "tools-held-out")
+TOOL_HELD_OUT = ("br-eul", "hay-bk")                    # tool-only prints of held-out music
+TIERS = ("checked", "bwv248", "tools")
 HELD_OUT_WORK = ("br-bw17", "br-pvs", "br-rb")          # Brahms op. 45: every print of the work
 HELD_OUT_NUMBERS = (8, 11, 22, 29)                      # of Die Schöpfung in hay-pfs
 
@@ -35,25 +46,38 @@ def read_tsv(name):
             yield dict(zip(cols, vals))
 
 
-def prints():
-    """sources/prints.jsonl as {print id: entry}."""
+def prints(tier=None):
+    """sources/prints.jsonl as {print id: entry}; with tier ("checked", "bwv248", "tools") only that tier's."""
     out = collections.OrderedDict()
     with open(path("sources", "prints.jsonl"), encoding="utf-8") as f:
         for line in f:
             e = json.loads(line)
-            out[e["print"]] = e
+            if tier in (None, e["tier"]):
+                out[e["print"]] = e
     return out
 
 
-def unlabelled_prints():
-    """sources/unlabelled-prints.jsonl: cleared prints of the same works without checked labels."""
-    with open(path("sources", "unlabelled-prints.jsonl"), encoding="utf-8") as f:
-        return collections.OrderedDict((e["print"], e) for e in map(json.loads, f))
-
-
 def labels(print_id, tier="labels"):
-    """The bars of one print: tier "labels" (checked) or "unchecked"."""
+    """The bars of one print of the checked tier: "labels" (checked) or "unchecked"."""
+    if tier not in ("labels", "unchecked"):
+        raise ValueError("labels() reads labels/ or unchecked/; the other tiers have bwv248() and tool_readings()")
     return read_tsv(path(tier, print_id + ".tsv"))
+
+
+def clef_corrections():
+    """sources/clef-corrections.tsv: staves of the checked tier whose clef column was corrected (the tools misread
+    the clef; two separate readers saw the printed one). staff_id -> row."""
+    return {r["staff_id"]: r for r in read_tsv(path("sources", "clef-corrections.tsv"))}
+
+
+def bwv248(print_id):
+    """The bars of one BWV 248 print: staff rows labelled from the text (state label / masked). Not checked truth."""
+    return read_tsv(path("bwv248", print_id + ".tsv"))
+
+
+def tool_readings(print_id):
+    """The bar spaces of one tool-only print (status accepted / open / none). Tool output, not checked truth."""
+    return read_tsv(path("tools", print_id + ".tsv"))
 
 
 def staves(print_id):
@@ -65,7 +89,9 @@ def staves(print_id):
 
 
 def bars(print_id):
-    """{bar_id: (x0, x1)}: every bar space of the staves, labelled or not."""
+    """{bar_id: (x0, x1)}: every bar space of the staves, labelled or not. The BWV 248 prints have none: {}."""
+    if not os.path.exists(path("geometry", print_id + ".bars.tsv")):
+        return {}
     return {r["bar_id"]: (float(r["x0"]), float(r["x1"])) for r in read_tsv(path("geometry", print_id + ".bars.tsv"))}
 
 
@@ -147,14 +173,32 @@ def page_file(pages_dir, print_id, page):
 
 def main():
     tot = collections.Counter()
-    print("%-11s %7s %7s %7s %9s  %s" % ("print", "checked", "train", "test", "unchecked", "work"))
-    for pid, e in prints().items():
+    print("checked tier (labels/, unchecked/)")
+    print("%-12s %8s %8s %8s %9s  %s" % ("print", "checked", "train", "test", "unchecked", "work"))
+    for pid, e in prints("checked").items():
         c = e["counts"]
-        print("%-11s %7d %7d %7d %9d  %s, %s" % (pid, c["checked"], c["checked_train"], c["checked_test"],
-                                                c["unchecked"], e["composer"], e["work"]))
+        print("%-12s %8d %8d %8d %9d  %s, %s" % (pid, c["checked"], c["checked_train"], c["checked_test"],
+                                                 c["unchecked"], e["composer"], e["work"]))
         for k in ("checked", "checked_train", "checked_test", "unchecked"):
             tot[k] += c[k]
-    print("%-11s %7d %7d %7d %9d" % ("all", tot["checked"], tot["checked_train"], tot["checked_test"], tot["unchecked"]))
+    print("%-12s %8d %8d %8d %9d" % ("all", tot["checked"], tot["checked_train"], tot["checked_test"], tot["unchecked"]))
+    print("\nBWV 248 from the text (bwv248/): not checked bar by bar")
+    print("%-12s %8s %8s %8s %8s %9s  %s" % ("print", "label", "train", "bench", "recur", "masked", "edition"))
+    keys = ("label", "label_train", "label_bench", "label_recur", "masked")
+    for pid, e in prints("bwv248").items():
+        c = e["counts"]
+        print("%-12s %8d %8d %8d %8d %9d  %s" % ((pid,) + tuple(c[k] for k in keys) + (e["edition"][:60],)))
+        for k in keys:
+            tot[k] += c[k]
+    print("%-12s %8d %8d %8d %8d %9d" % (("all",) + tuple(tot[k] for k in keys)))
+    print("\ntool readings only (tools/): no check at all")
+    print("%-12s %8s %8s %8s  %s" % ("print", "accepted", "open", "none", "work"))
+    for pid, e in prints("tools").items():
+        c = e["counts"]
+        print("%-12s %8d %8d %8d  %s, %s" % (pid, c["accepted"], c["open"], c["none"], e["composer"], e["work"]))
+        for k in ("accepted", "open", "none"):
+            tot[k] += c[k]
+    print("%-12s %8d %8d %8d" % ("all", tot["accepted"], tot["open"], tot["none"]))
 
 
 if __name__ == "__main__":

@@ -1,30 +1,42 @@
-# omr-training-data: checked bar labels for printed scores
+# omr-training-data: bar labels for printed scores
 
-Labels for training and testing optical music recognition (OMR) on real 19th- and early 20th-century prints:
-**78,320 checked bars** on 18,237 staves of 2,061 pages, from 15 public-domain prints of 8 works (18 print ids;
-full scores, vocal scores, choir parts). Each bar says which notes stand in it; each staff and bar has its place
-on the page. The page images are not here: you get the PDFs from IMSLP and render them with the recipe below,
-and the script tells you whether your pages are pixel-identical to the ones we labelled.
+Data for training and testing optical music recognition (OMR) on real prints from 1812 to 1960. Each bar says
+which notes stand in it; each staff (and, in two of the three tiers, each bar) has its place on the page. The
+page images are not here: you get the PDFs from IMSLP and render them with the recipe below, and the script
+tells you whether your pages are pixel-identical to the ones we labelled.
+
+There are three tiers. They differ in how much a row can be trusted, and they are kept apart: own directory,
+own file format, own `split` values, and a print is in one tier only.
+
+| tier | directory | what | rows | trust |
+|---|---|---|---|---|
+| **checked** | `labels/` | bars checked one by one (tools, blind reader, judge, further stages) | **78,320 bars**, 15 prints of 8 works (18 print ids) | the tier to score on; measured error rates per class below |
+| **bwv248** | `bwv248/` | staves of Bach's Christmas Oratorio labelled from our checked text of the work, which was aligned to each print | **48,701 label bars**, 14 print ids (seven editions) | the text is checked, the single bar on the single print is not: see "BWV 248 from the text" |
+| **tools** | `tools/` | what our tools read on 12 more prints, in one tool state | 128,357 accepted bars, 56,280 open | **not labels.** Nobody checked a bar. For pretraining, pseudo-labels, or as the first step of your own checking |
 
 ```
-labels/<print>.tsv       checked bars: the only tier to train or score on
-unchecked/<print>.tsv    bars that were read but did not pass every check, with the reason (some with a word)
+labels/<print>.tsv       checked bars
+unchecked/<print>.tsv    bars of the checked prints that did not pass every check, with the reason (some with a word)
 misprints/misprints.jsonl  bars where the print itself is wrong: no label, printed and intended reading
+bwv248/<print>.tsv       BWV 248: one row per bar of a labelled staff, label or masked, with the printed tokens
+tools/<print>.tsv        tool readings: one row per bar space, accepted / open / none
 geometry/<print>.staves.tsv, <print>.bars.tsv, pages.tsv   where staves and bar spaces are, per rendered page
-sources/prints.jsonl     the prints: work, edition, IMSLP file, sha256, render recipe, counts
-sources/unlabelled-prints.jsonl   two more prints of one work that only our tools have read (no labels here)
+sources/prints.jsonl     the prints of all tiers: tier, work, edition, IMSLP file, sha256, render recipe, counts
+sources/clef-corrections.tsv   staves of the checked tier whose clef column was corrected, with the reason
 scripts/                 fetch.py, render.py, cut.py, check.py, omrdata.py (loader)   tests/
 ```
 
 ## Quick start
 
 ```
-python3 scripts/omrdata.py                      # the prints and their counts
+python3 scripts/omrdata.py                      # the prints of the three tiers and their counts
 python3 scripts/fetch.py fau-vs                 # which file to get from IMSLP; then save it as pdf/fau-vs.pdf
 python3 scripts/fetch.py fau-vs                 # now: compares the sha256
 python3 scripts/render.py fau-vs                # pages/fau-vs/p-NNN.png, each compared with geometry/pages.tsv
 python3 scripts/cut.py fau-vs                   # cut/fau-vs/<page>/<staff>.png + cut/fau-vs.staves.jsonl
 python3 scripts/cut.py --unit bar --split train --out cut-train-bars fau-vs
+python3 scripts/cut.py --out cut-bwv bwv-sib    # a bwv248 print: staff strips only, masked bars marked
+python3 scripts/cut.py --out cut-tools req-nov  # a tools print: every index line says "tier": "tools"
 python3 scripts/check.py                        # the repository's own consistency check
 python3 -m unittest discover -s tests
 ```
@@ -36,6 +48,8 @@ downloads nothing. IMSLP asks for gentle use: take the few
 files by hand, or wait between requests (we waited 90 s).
 
 ## The prints
+
+### Checked tier (`labels/`, `unchecked/`)
 
 | print | work | edition | pages read | checked bars | train | test | unchecked |
 |---|---|---|---|---|---|---|---|
@@ -57,14 +71,62 @@ files by hand, or wait between requests (we waited 90 s).
 | all | | | 2,118 | 78,320 | 62,274 | 16,046 | 10,074 |
 
 "Pages read" are pages with at least one bar in `labels/` or `unchecked/` (2,118, on 19,560 staves); checked
-bars are on 2,061 of them (18,237 staves). `sources/prints.jsonl` has for each print: composer, work, edition, year, kind, the IMSLP file name
-(`imslp_file`, as on the work's IMSLP page), `imslp_id` (the IMSLP number where we have it), `imslp_work_page`
-or the work's `pmlp` number, `pdf_sha256`, `pdf_bytes`, `pdf_pages`, the render recipe, what the scan is like,
-where its public-domain status was read, what is held out, and its counts. Several works are here in two or
-three prints: the same music in another engraving (useful against memorising the notes of one layout, and a
-reason to split by work, see below).
+bars are on 2,061 of them (18,237 staves).
 
-## The label
+### BWV 248 tier (`bwv248/`)
+
+Johann Sebastian Bach, Weihnachts-Oratorium BWV 248, in seven editions (14 print ids: the
+orchestral parts are one PDF each, and the Bach-Gesellschaft score is here in two scans, which are one
+edition and not two witnesses).
+
+| print | edition | pages | staves | bars | label | train | bench | recur | masked |
+|---|---|---|---|---|---|---|---|---|---|
+| `bwv-bga` | full score (vocal staves only), Bach-Gesellschaft vol. 5.2, 1856 | 200 | 971 | 6,279 | 6,072 | 5,663 | 330 | 79 | 207 |
+| `bwv-bga2` | the same edition and staves, scan of a reprint from the same plates | 202 | 983 | 6,322 | 6,124 | 5,725 | 320 | 79 | 198 |
+| `bwv-bhp-fag` | bassoon part, Breitkopf & Härtel | 24 | 233 | 1,867 | 1,779 | 1,763 | 0 | 16 | 88 |
+| `bwv-bhp-fl` | flute part, Breitkopf & Härtel | 13 | 64 | 405 | 351 | 348 | 0 | 3 | 54 |
+| `bwv-bhp-timp` | timpani part, Breitkopf & Härtel | 3 | 11 | 82 | 56 | 55 | 0 | 1 | 26 |
+| `bwv-bhp-vc` | cello part, Breitkopf & Härtel | 38 | 343 | 2,704 | 2,501 | 2,483 | 0 | 18 | 203 |
+| `bwv-bhp-vl1` | violin I part, Breitkopf & Härtel | 27 | 219 | 1,537 | 1,341 | 1,330 | 0 | 11 | 196 |
+| `bwv-bhp-vl2` | violin II part, Breitkopf & Härtel | 21 | 159 | 1,148 | 984 | 970 | 0 | 14 | 164 |
+| `bwv-bhp-vla` | viola part, Breitkopf & Härtel | 18 | 140 | 1,086 | 918 | 913 | 0 | 5 | 168 |
+| `bwv-bhvs` | vocal score, Breitkopf & Härtel (1876) | 134 | 718 | 3,607 | 3,173 | 3,099 | 0 | 74 | 434 |
+| `bwv-chvs` | vocal score with French text, Choudens | 124 | 630 | 3,283 | 2,909 | 2,835 | 0 | 74 | 374 |
+| `bwv-franz` | Sinfonia of Part II arranged by R. Franz, full score, Leuckart ca. 1882 | 16 | 93 | 365 | 268 | 262 | 0 | 6 | 97 |
+| `bwv-nba` | full score, Neue Bach-Ausgabe II/6, Bärenreiter 1960 | 260 | 3,585 | 19,859 | 19,724 | 19,008 | 466 | 250 | 135 |
+| `bwv-sib` | vocal score, Bote & Bock [1857] | 121 | 565 | 3,166 | 2,501 | 2,439 | 0 | 62 | 665 |
+| all | | 1,201 | 8,714 | 51,710 | 48,701 | 46,893 | 1,116 | 692 | 3,009 |
+
+### Tools tier (`tools/`)
+
+| print | work | edition | pages | staves | bar spaces | accepted | open | none | split |
+|---|---|---|---|---|---|---|---|---|---|
+| `br-eul` | Brahms, Ein deutsches Requiem op. 45 | full score, Eulenburg ca. 1927 | 263 | 4,341 | 22,029 | 13,834 | 7,478 | 717 | `tools-held-out` |
+| `dvo-fs` | Dvořák, Stabat Mater | full score, Simrock [1881] | 197 | 3,916 | 33,439 | 23,095 | 9,197 | 1,147 | `tools` |
+| `eli-pfs` | Mendelssohn, Elias | full score, Peters ca. 1880 | 283 | 5,653 | 38,179 | 28,376 | 8,636 | 1,167 | `tools` |
+| `fau-fs` | Fauré, Requiem | full score, Hamelle [1901] | 128 | 2,952 | 13,319 | 10,599 | 2,332 | 388 | `tools` |
+| `hay-bk` | Haydn, Die Schöpfung | full score, Breitkopf & Härtel ca. 1895 | 229 | 4,383 | 31,103 | 25,767 | 4,707 | 629 | `tools-held-out` |
+| `mes-nov` | Handel, Messiah | vocal score, Novello 1902 | 212 | 3,291 | 13,812 | 4,051 | 8,484 | 1,277 | `tools` |
+| `req-nov` | Mozart, Requiem K. 626 | vocal score with organ, Novello ca. 1860 | 80 | 875 | 5,846 | 1,042 | 3,240 | 1,564 | `tools` |
+| `req-pvs` | Mozart, Requiem K. 626 | vocal score, Peters [1870] | 75 | 1,305 | 4,932 | 2,971 | 1,871 | 90 | `tools` |
+| `ver-ric` | Verdi, Requiem | vocal score, Ricordi [1875] | 230 | 2,586 | 10,468 | 6,148 | 4,018 | 302 | `tools` |
+| `ver-sch` | Verdi, Requiem | vocal score, Schirmer 1895 | 210 | 2,491 | 10,450 | 6,637 | 3,531 | 282 | `tools` |
+| `win-bh` | Schubert, Winterreise | voice and piano, Schubert's Werke XX/9, Breitkopf & Härtel 1895 | 76 | 1,032 | 4,651 | 3,040 | 1,451 | 160 | `tools` |
+| `win-pet` | Schubert, Winterreise | voice and piano, Peters [1890] | 69 | 1,019 | 4,312 | 2,797 | 1,335 | 180 | `tools` |
+| all | | | 2,052 | 33,844 | 192,540 | 128,357 | 56,280 | 7,903 | |
+
+`sources/prints.jsonl` has for each print of any tier: `tier`, composer, work, edition, year, kind, the IMSLP
+file name (`imslp_file`, as on the work's IMSLP page), `imslp_id` (the IMSLP number where we have it),
+`imslp_work_page` or the work's `pmlp` number, `pdf_sha256`, `pdf_bytes`, `pdf_pages`, the render recipe, what
+the scan is like, where its public-domain status was read, what is held out, and its counts. Several works are
+here in two or more prints: the same music in another engraving (useful against memorising the notes of one
+layout, and a reason to split by work, see below), also across tiers: see Splits. `imslp_id_how` says where
+an IMSLP number comes from when it is not part of the file name.
+
+## The label (checked tier)
+
+This section and the next two describe `labels/` and `unchecked/`. The other tiers use the same `word` and have
+their own sections.
 
 One row per bar in `labels/<print>.tsv` (tab-separated, header line, UTF-8, sorted by `bar_id`):
 
@@ -102,6 +164,12 @@ hay-pfs/p-001/y1/t01/b02    hay-pfs  p-001  1      1     2   1      fl          
   the blind reader's where the tool agrees; in `hay-pfs` both come from the checked skeleton. `G2-8` / `F4-8`
   (166 bars) is the tool's claim of an octave clef and is not checked: the pitches in those words are
   those of the plain clef.
+  **The clef column is our tools' reading, except where a correction layer applies.** There is one so far,
+  `sources/clef-corrections.tsv`: on 143 staves of the two Novello vocal scores (`dvo-nov` 126, `eli-nov` 17;
+  509 checked and 82 unchecked bars) the tools read the old English F clef as an alto clef (`C3`). Two
+  separate readers looked at the print (one at 67 of the staff starts, one blind at all 143, with controls)
+  and both saw an F clef on the fourth line, so the column says `F4` there. The words were right as they
+  stood, since they are the readers'; only the column changed.
 - `number` (movement) and `part` (`fl ob cl fag cfag cor clno timp trb trb3 vl1 vl2 vla vc cb vc+cb cemb
   S A T B solo-S …`, soloists by name) are known for `hay-pfs` only; `transp` is in German usage (`in b` =
   in B flat, `in c g` = timpani in C and G, `as printed`).
@@ -217,7 +285,9 @@ with a remark. The entries are the checkers' notes, unedited.
 
 ## Splits: what not to train on
 
-Column `split` of every row:
+Column `split` of every row of the checked tier. The other tiers have their own values, so that a filter on
+`split` cannot mix tiers: `bwv248/` has `bwv-train` / `bwv-bench` / `bwv-recur` (explained in its section),
+`tools/` has `tools` / `tools-held-out` (below).
 
 | split | bars | rule |
 |---|---|---|
@@ -232,6 +302,249 @@ print and the other print of the same work are in `train`, so `test-np` measures
 work. The Mozart Requiem and the choir parts have no test rows.
 `unchecked/` rows carry the split of their staff.
 
+Across tiers: a print of the tools tier has the split `tools-held-out` where it holds music of a checked-tier
+test split, and `tools` otherwise. Brahms op. 45 is also in the tools tier (`br-eul`): do not train on it if you test on `test-op45`. A second full score of Die Schöpfung is in the tools tier (`hay-bk`), and it contains the numbers of `test-ho`: do not train on it if you test on `test-ho`. Both have the split `tools-held-out`. Four movements of BWV 248 (1, 5, 12, 23) are our
+held-out movements and are in no file here; treat any staff of them that you label yourself as test.
+
+## BWV 248 from the text
+
+`bwv248/<print>.tsv` holds staves of seven editions of the Christmas Oratorio. Their labels were not read
+from the page bar by bar. They are **our checked text of the work, placed on each print**:
+
+1. **The text.** We made an edition of BWV 248 from the Neue Bach-Ausgabe print (`bwv-nba`), with the
+   Bach-Gesellschaft score as the cross-check: every part of all 64 movements, checked against the prints and
+   engraved. It is the reading of the NBA.
+2. **Registration.** Every staff of a print was read by the tools and aligned to the text: which movement,
+   which part, which transposition (whole octaves only), and for each bar which bar of the text. Per bar the
+   registration says whether the tools' reading matches the text bar, differs the way a reading error does,
+   or differs otherwise; the last kind gets no label (`why` = `registration: differ` / `unmapped`).
+3. **The label.** A reader model decodes the staff strip while the notes of every placed bar are forced to the
+   text's. What a text cannot tell (how rests are split, which accidentals are printed, how a note is split
+   into printed heads) comes from that decoding. Bars the decoder cannot write (chords, two voices on a
+   staff) get no label; in the parts and vocal scores the same holds for pickups and other bars that do not
+   fill the metre (the three full scores `bwv-nba`, `bwv-bga`, `bwv-bga2` have labels for them).
+4. **Print rules.** A text is not a print: other editions tie, spell rests, place fermatas and split note values
+   differently, and the decoding of step 3 got exactly these things wrong. Rules correct the label with
+   evidence the decoder did not use, the text's ties and a symbol detector: a tie of the text stands in the
+   NBA as it is and in another edition only where an arc is detected; signs on tied-over notes and courtesy
+   signs only where a sign is detected; rests as the rest glyphs show them; fermatas of other editions only
+   where one is detected; tied heads split where an arc is detected. Where a rule cannot decide, the bar is
+   masked.
+   `by` names the rules that changed a label (`text+tie_text`, `text+rest_form`, …); `text` alone: the text's
+   bar as it is; `text+checked`: one of 93 bars where a reading that was checked on its own (a blind reader and two
+   judges) replaced the label.
+5. **Reader screen.** Every label bar was read by four of our readers. Where two readers of different kinds
+   agreed with each other and not with the label, the bar was masked, except where the difference was only a
+   tie the readers did not read (the label's ties are the text's).
+
+What we measured, and what not (the numbers are over all our label sets of this kind, 69,594 bars, of which
+the 48,701 label bars here are a part):
+
+- Before the print rules, 3 of 50 random label bars were wrong (6 %; 95 % interval 2.1-16.2 %), and a reading
+  of all bars by five readers put the share at about 5 %: mostly ties over the bar line that the label lacked.
+  That is the state the rules repaired, not the state published here.
+- After the rules, a fresh blind sample: 0 of 48 decided bars wrong (95 % interval 0-7.4 %). All 208 bars of
+  these sets that were checked on their own carry the checked reading (in 93 label bars here it
+  replaced the label; in the others the label already had it). On the 22,050 label bars that can be compared with our
+  engraved score, the label has the score's number of ties in all of them.
+- The reader screen found 1,094 of 69,594 bars (1.6 %) with two readers of different kinds against the label:
+  594 tie cases stayed, 441 were masked (336 of them are in the files here, `why` = `screen: …`), the
+  others were checked bars or already masked. How many of the remaining labels are wrong was **not measured** on a large sample: the
+  interval above is what we know.
+- Text and registration have an independent control: where at least two other editions read a bar as the
+  tools read it on the NBA print, that reading equals the text in 29,260 of 29,269 bars (99.97 %).
+- An error of the text is in every print's label of that bar. The label says what the NBA reads: where an
+  older edition prints another note (an edition variant), the bar is masked if the registration or the reader
+  screen saw the difference, and otherwise it carries the NBA's notes: such a label is wrong for that print.
+
+One row per bar of a staff the label builder placed (tab-separated, sorted by `bar_id`; 5
+staves have only masked bars left):
+
+```
+bar_id                 print    page   staff bar number movement part transp clef key time start              split state  by    word                              tokens                   why
+bwv-sib/p-015/t03/b01  bwv-sib  p-015  3     1   3      2        T    -12    G2   2   4/4  clef:treble key:2  bwv-train label  text  0:74/0.5 0.5:74/0.25 0.75:74/0.25 …  p6 d8 p6 d16 p6 d16 p8 …
+bwv-sib/p-016/t12/b01  bwv-sib  p-016  12    1   9      3        A    0      G2   2   4/4  clef:treble key:2  bwv-train masked                                                                    registration: differ
+```
+
+- `bar_id` = print / page / staff / bar. Staff `tNN` is the NN-th staff strip our strip step found on the page
+  (from 0, labelled or not, so the numbers have gaps); `uNN` is a vocal staff that was labelled from a cut-out
+  of the page and found again on it (numbered down the page from 1). `bar` counts the bars of the staff from 1
+  in the order of the label; **bars have no x position** (see geometry): the unit of this tier is the staff.
+- `movement`, `part` (`S A T B`, `E` Evangelist, `Vl1 Vl2 Va Bc Fl1 Ob1 Oba1 Obc1 Tr1 Cor1 Timp`, `VlS` solo
+  violin, …; `Oba1/Vl1`, `Bc/Org`: two parts share the staff with the same notes; `A+T`: a combined name the
+  registration gave to some vocal-score staves), `number`: the number of the text bar in the movement, counted
+  from 1 with a pickup as bar 1 (not the printed bar number where the movement starts with a pickup); empty on
+  the few masked bars that have no text bar.
+- `clef`, `key` as in the checked tier, at the start of the staff. `time`: the metre **at the start of the
+  movement**, from the text (`3/8`). A change of metre inside a movement is not tracked (movement 7 has
+  4/4 bars under `time` = `3/4`), and pickups and short closing bars of the full scores are labelled as they
+  are: take a bar's length from its tokens, not from `time`. `start`: what stands at the start of the staff,
+  as tokens (`time:3/8` only where a signature is printed). Its time token is the decoder's reading and is
+  not checked: on 134 of the 682 staves that have one it is not `time` (often
+  `2/2` for a printed C).
+- `transp`: semitones from the notated to the sounding pitch as the text has it (`-12`: a tenor in treble
+  clef; `12` on a few alto staves that vocal scores print in bass clef). The `word` is the notated pitch, as
+  everywhere in this repository.
+- `state`: `label` or `masked`. A masked bar has no word and no tokens, and `why` says which step dropped it:
+  `no text bar for this bar`, `registration: differ`, `no target (…)`, a rule that could not decide
+  (`tie_text: …`, `rest_form: …`, `heads_print: …`, `ferm_print: …`, `reg_rest: …`), `override: checked:
+  unclear` (the separate check of the bar ended without a reading) or `screen: <kind>: readers … agree with
+  each other, not with the label`. **Mask these bars in training; do not read them as empty.** 3,009 of
+  51,710 bars are masked.
+- `word`: the notes, in the same form as in `labels/`. Grace notes are not in the word.
+- `tokens`: the bar as printed, the label our own readers train on. One note is `[g] [acc:X] pP dD [.] [t3] [~]
+  [^] [marks]`: `pP` the staff position (`p0` bottom line, `p1` the space above it, `p-2` the first ledger
+  line below), `acc:#` / `acc:b` / `acc:n` an accidental printed before the note, `dD` the value (`d4` quarter,
+  `d16` sixteenth, `d1` whole, `d0` breve), `.` / `..` dots, `t3` a triplet member, `~` tied to the next note,
+  `^` a fermata, `g` a grace note, `r dD` a rest, `pA + pB dD` a chord, `a:st` / `a:tr` staccato and trill,
+  `dyn:p` / `dyn:f` / `dyn:pp` a dynamic. Rests are in the tokens, unlike in the word. Marks (staccato, trill,
+  dynamics, graces): on the orchestral staves of `bwv-nba` they are the text's, and a bar whose marks could
+  not be placed is masked; elsewhere they are what the decoding read and are not checked. Train notes, rests,
+  ties and fermatas from every print, marks only from those staves. The token language is that of [inkmap-omr](https://github.com/bmwiedemannai/inkmap-omr)
+  (`reader_tokens.py`). `scripts/check.py` has a second, independent reading of the tokens and tests that
+  every label's tokens give its word (2 bars after a masked bar carry a pitch tied in from it that
+  the tokens cannot show).
+- `split`: `bwv-train`; `bwv-bench` (1,116 label bars): movements 14, 21, 28 and 46, on which we
+  compare reader versions, so keep them out of training if you compare with our numbers. They have rows in
+  the three full scores only; the label sets of the parts and vocal scores left these movements out.
+  `bwv-recur` (692): the notes of this text bar also occur in one of the held-out movements 1, 5, 12
+  and 23; keep it out of training if you test on those movements. The flag is set per bar, so a staff can
+  hold bars of two splits (`cut.py` gives every bar its split). Our label sets carry the flag for the full
+  scores only; we set it here on the same text bar (movement, part, number) of the other prints too
+  (284 bars, which our own training used).
+  **The held-out movements themselves are not here at all**: no staff of them is in any file, and anything you
+  take from them is test.
+
+Labels by `by`:
+
+| by | label bars | meaning |
+|---|---|---|
+| `text` | 46,091 | the text's bar as decoded, no rule changed it |
+| `text+tie_text` | 2,238 | a tie set or removed by the text's ties and the detected arcs |
+| `text+ferm_print` | 99 | a fermata set or dropped by what is detected |
+| `text+checked` | 93 | the reading checked by eye replaces the label |
+| `text+tie_acc` | 90 | a sign on a note that continues a tie dropped where none is printed |
+| `text+rest_form` | 60 | rests split and ordered as the rest glyphs show them |
+| `text+heads_print` | 46 | a note split into the printed tied heads |
+| `text+acc_print` | 20 | a courtesy sign the decoding lacked or had too many, by the detected signs |
+| `text+pickup_rest` | 4 | rests of a pickup bar |
+
+40 bars carry two rules (as `text+rest_form+tie_text`) and are counted under both.
+
+What a user should take from this: on the NBA print the label is the text of that very print, so we expect
+it to be the most reliable part of this tier, but we have no measurement for it alone. On the other editions
+the label is a translation, and its weak points are the ones the rules handle: ties, rest forms, fermatas,
+signs on tied notes. `masked` is frequent there by design.
+Staves were chosen by the registration, so easy staves (one voice, no chords) dominate: the number of label
+bars with a chord is one, and the piano staves of the vocal scores are not labelled.
+
+## Tool readings
+
+`tools/<print>.tsv` is what our tools output for 12 prints that nobody has checked: one row per
+bar space, with the vote's verdict. **These are not labels**: no row of this tier was checked by a person
+or an LLM. It is here because the prints are public domain, the reading is expensive to make, and a
+reading with a verdict of measured quality is useful for pretraining, for pseudo-labels with your own filter, and as
+the first step of a checking ladder like ours.
+
+One tool state, read on 27 Dec 2026, the same for every row:
+
+- layout and first reading: our [homr fork](https://github.com/bmwiedemannai/homr), branch `ours`, commit
+  7e185f1, on CPU, with `--write-layout --octave-clefs --repair-tuplets --output-barline-checks --line-starts`,
+  and a second pass for pages whose first system needs clef and key from the page before;
+- four readers of [inkmap-omr](https://github.com/bmwiedemannai/inkmap-omr) (map readers M13 and v4, head
+  reader r3s1, graph reader r4c0; in the reasons below they are `m9`, `v4`, `head`, `graph`) on the same staves;
+- the vote `r6c+tie+fill+hrange+lfit+tieg+dots2` with `--checked-clef confirmed`: homr's bar is **accepted**
+  where at least two of the four readers read the same notes and no veto fires (ties, bar fill, ledger lines,
+  head count, pitch range, dots); otherwise the bar is **open**.
+
+```
+bar_id                    print   page   system  staff  bar  clef  key  ctx    ctx_src  len  change  split           status    reason                              conf    word                               homr
+br-eul/p-009/s00/t10/b06  br-eul  p-009  0       10     6    C3    -1   C3/-1  homr     4    0       tools-held-out  open      need_2_of:m9_differs,v4_differs,h…                                             0:65/1 1:64/1 2:62/1 3:64/1
+br-eul/p-009/s00/t10/b05  br-eul  p-009  0       10     5    C3    -1   C3/-1  homr     4    0       tools-held-out  accepted                                      0.6307  0:65/1.5 1.5:67/0.5 2:69/1 3:67/1
+```
+
+- `bar_id`, `system`, `staff`, `bar`, `change`: as in the checked tier (bar spaces between the bar lines the
+  layout found). `len`: the bar's length in quarter notes, taken from the accepted bars of the same bar space
+  on the system's other staves (the longest fill), else the commonest such length of the system, `?` where
+  the system has no accepted bar. There is no metre: `len` is all the time context there is.
+- `status`:
+  - `accepted`: the vote accepts homr's bar. `word` is that bar; `conf` is the lowest confidence among the
+    readers the verdict rests on. It is each reader's own number on its own scale (accepted bars range from
+    0.0001 to 0.9999), the vote has its own thresholds per reader, and we have not
+    measured how the error rate depends on it: do not read it as a probability.
+  - `open`: a bar is there and the vote does not accept it. `reason` says why (below); `homr` is homr's
+    unconfirmed reading of the bar. Do not use `homr` as a label. Where two tool bars fell into one bar space
+    (`two_bars_in_space`) the row has no reading, clef or key at all.
+  - `none`: the layout has this bar space and the tools have no bar in it (homr read nothing there, or the
+    staff was not read at all). No word, no reading.
+- `clef`, `key`: homr's reading, for this bar (not only the staff start); `word` and `homr` are homr's
+  pitches as it gave them. Nobody checked a clef in this tier, and this tool state is known to misread the
+  old English F clef of Novello prints as a C clef (corrected on 143 staves of the checked tier, see there):
+  staves with a C clef in this tier (two of them looked at): `br-eul` 278 `C3`, 147 `C4`; `dvo-fs` 379 `C3`, 23 `C4`; `eli-pfs` 598 `C3`, 1 `C1`, 1 `C4`; `fau-fs` 255 `C3`, 71 `C4`; `hay-bk` 484 `C3`, 139 `C4`; `mes-nov` 337 `C3`, 5 `C3-8`, 2 `C4`; `req-nov` 13 `C3`, 6 `C4`, 1 `C1`; `ver-ric` 382 `C4`, 2 `C3`, 1 `C1`; `ver-sch` 2 `C4`. Some are real: full scores print violas, trombones and old-style voice parts in C clefs, and the one `C4` staff of `ver-ric` we looked at (`p-065/s01/t02`) has a printed tenor clef. In the Novello vocal scores they are suspect.
+  The word is not computed from this column. On the one such staff we looked at (`mes-nov/p-020/s02/t03`: an
+  old English F clef in the print, `C3` in the column, `F4` in `ctx`) homr's words have the printed pitches.
+  So a wrong clef here need not mean a wrong word, but staff positions computed from pitch and `clef` are
+  wrong on such a staff.
+  `G2-8` / `F4-8`: homr claims an octave clef, and here its word is an octave below the plain clef's reading
+  (unlike in the checked tier); the claim is not checked (63 accepted bars). Rare values such
+  as `F3` (an F clef on the third line) are homr's claims too.
+- `ctx`: the clef and key the readers read the bar with, and `ctx_src` where they have it from: `homr`
+  (homr's clef, which the readers' own look at the clef confirmed), `own` (the readers' own reading of clef
+  and key; not confirmed), `carried` (carried on from an earlier system). Where the clef of `ctx` is not
+  `clef`, the two tools disagree on the clef (651 accepted bars with notes). In
+  286 of them the readers' reading under their own clef has the same pitches as homr's
+  word, so `clef` is the odd one out (the Novello case above; 221 of them in `mes-nov`). In the other
+  365 the readers agree with homr on the staff positions only and would give other
+  pitches: the word then stands or falls with homr's clef (we looked at two such staves of `req-nov`, and
+  homr's clef was the printed one). In 168 more bars the key differs. Drop all of these if you
+  want to be strict. `ctx` is empty where no reader output exists for the bar.
+- `reason` of an open bar, by its first word (a bar can carry several, joined by `;`):
+
+| reason | bars | meaning |
+|---|---|---|
+| `need_2_of` | 36,304 | fewer than two of the four readers read homr's notes. The rest of the reason gives each reader: `agrees`, `differs`, `open` (below its confidence threshold), `missing` (no reading), `ctx_unconfirmed` (it agrees, but in a clef or key that nothing confirms) |
+| `two_bars_in_space` | 6,083 | two tool bars fell into one bar space (a bar line the layout missed); the row carries no reading |
+| `tie` | 5,779 | veto: the readers named after the colon have homr's notes but other ties |
+| `not_read` | 2,635 | the readers gave no output for the bar |
+| `fill_bad` | 2,181 | veto: the bar-fill check fails (the notes do not add up to the bar's length) |
+| `ledger` | 1,848 | veto: the ledger-line check on homr's notes fails (ledger lines seen in the image do not fit them) |
+| `clef at system start in doubt` | 768 | the reading of the line does not stand on the clef the line prints: no bar of the line is accepted |
+| `heads` | 268 | veto: the head check fails (the note heads seen in the image do not fit the reading) |
+| `no clef/key at system start` | 200 | the line prints no clef and none could be carried on from the line before: no bar of the line is accepted |
+| `dots2` | 130 | veto: an augmentation dot seen in the image is missing in homr's bar, or the other way round |
+| `homr_fill` | 84 | veto: homr's bar and the readers named differ in the bar's length |
+
+**What "accepted" is worth.** We measure every change of the tools on seven sets with an independent truth.
+With exactly this tool state the vote accepts 6,464 right and 9 wrong bars there: **0.14 % of accepted bars
+are wrong**.
+
+| scoring set | accepted right | accepted wrong |
+|---|---|---|
+| voices of the held-out movements of BWV 248 | 1,114 | 0 |
+| a mixed bench of 26 small jobs (songs, exercises, computer-engraved pages, photos, two movements of BWV 248) | 203 | 0 |
+| a vocal score under copyright (not published) | 1,104 | 2 |
+| photos of a song book (not published), two halves | 351 + 330 | 2 + 2 |
+| `ho`: pages of `hay-pfs` (`test-ho`) | 1,359 | 0 |
+| `np`: the three Brahms prints (`test-op45`; no model saw the work) | 988 | 3 |
+| `np`: test pages of the other prints | 1,015 | 0 |
+| all | 6,464 | 9 |
+
+Read this number with care:
+
+- It is measured on the sets the vote was developed on. The honest figure for a print the tools have never
+  seen is the Brahms row (3 of 991, 0.3 %) or worse.
+- An earlier form of the vote, on the 18 print ids of the checked tier, was wrong on 424 of 50,481
+  accepted bars that the ladder later settled (0.84 %), between 0.08 % and 2.5 % per print and 12.7 % on
+  `req-bh`, whose staves do not repeat clef and key. Prints of that kind are in this tier too.
+- "Accepted" covers the easy bars: 67 % of the bar spaces here (18 to 83 % per print),
+  and 36 % of the accepted bars are empty bars (`R`; 69 % in `fau-fs`). The open bars are the
+  ones a reader most needs to learn, and they have no label here.
+- Octave: the scoring counts a word that is whole octaves from the truth as right.
+
+`split` is `tools` for 10 prints and `tools-held-out` for `br-eul` and `hay-bk` (see Splits). The
+value is never `train`: this tier is not training truth, and the name keeps it from being mixed into
+`labels/` by a filter on `split`.
+
 ## Page images and geometry
 
 No image is in this repository. For a print, `sources/prints.jsonl` names the PDF; `scripts/render.py` runs
@@ -240,12 +553,13 @@ No image is in this repository. For a print, `sources/prints.jsonl` names the PD
 pdftoppm -r DPI -gray -png -singlefile -f N -l N pdf/<print>.pdf pages/<print>/<page>
 ```
 
-with the print's `render.dpi` (96 to 600: each scan at about its own resolution), page id = `render.page_id`
+with the print's `render.dpi` (96 to 820: each scan at about its own resolution), page id = `render.page_id`
 % the PDF page number (no offset). `geometry/pages.tsv` lists every page that was read with `pdf_page`,
 `width`, `height`, `gate` (`np` / `ho`: a page of a scoring set, see Splits) and `gray_sha256`, the sha256 of the page's 8-bit grey raster (rows top to bottom, `omrdata.gray_sha256`).
 `render.py` compares them and reports `same` or what differs. Tried on a second machine from a fresh clone
-and the PDFs alone (poppler 26.12.0): 70 pages of 10 prints, all pixel-identical to the pages we labelled,
-and the 663 staff strips and 3,188 bar crops cut from them identical to crops of our own pages. Another
+and the PDFs alone (poppler 26.12.0): 70 pages of 10 prints of the checked tier, all pixel-identical to the
+pages we labelled, and the 663 staff strips and 3,188 bar crops cut from them identical to crops of our own
+pages; and for the two other tiers 67 pages of 17 prints (five of the BWV 248 tier and all twelve of the tools tier), pixel-identical, with their 708 staff strips and 2,694 bar crops identical. Another
 poppler version may resample a scan differently — then the sizes and boxes still fit, but check a few
 crops by eye.
 
@@ -261,6 +575,14 @@ crops by eye.
   tool (homr) found, in `hay-pfs` after the skeleton check; you do not need to run it. Every row of `labels/`
   and `unchecked/` has its bar space and staff here (`check.py` tests this): all 2,118 pages that were read
   have geometry.
+- `tools` prints: staves and bar spaces as above, for every staff the layout found on the 2,052 pages
+  that have a reading.
+- `bwv248` prints have `staves.tsv` only, and their staves are **level boxes**: the label builder stored the
+  staff's ends and the height of its centre line, so `y_top` / `y_bottom` are two staff spaces above and
+  below that centre and `mid_left` = `mid_right`. On a skewed scan the ends of a staff can sit up to about one
+  staff space off the box (seen on `bwv-franz`); the default padding of `cut.py` covers it. There is no
+  `bars.tsv`: the label has the bars in order, not their x positions, and `cut.py --unit bar` refuses these
+  prints. If you need bar boxes, find the bar lines in the strip and count.
 
 `scripts/cut.py` cuts plain crops (no resampling): a staff strip is the staff with 1 staff space left and
 right and 4.5 above and below — the margin the labelling readers saw; notes on many ledger lines can reach
@@ -286,10 +608,18 @@ classes from synthetic pages.
   turned into MusicXML without loss. No rests means a reader trained on them must learn rests from `len` and
   the gaps, or you add them: a rule our own label builder needed ("the label fills its bar").
 - Clef and key are per staff start; staves with `change` = 1 need care. Octave-clef claims are unchecked.
-  The clef is the layout tool's and was not checked by itself: about 150 checked bars with `change` = 0 have
-  notes far outside what their clef holds on the staff (a wrong clef, a cue in another clef, or a word in
-  the wrong octave; we have not looked at them). Filter by pitch range before you turn pitch and clef into
-  staff positions.
+  The clef is the layout tool's and was not checked by itself, apart from the 143 corrected staves (see the
+  `clef` column): counted before that correction, about 150 checked bars with `change` = 0 had notes far
+  outside what their clef holds on the staff (a wrong clef, a cue in another clef, or a word in the wrong
+  octave; we have not looked at them). Filter by pitch range before you turn pitch and clef into staff
+  positions.
+- Seen by one reader during the clef check, confirmed by nobody yet and therefore **not applied**: on staves
+  with `change` = 1 the column sometimes holds the clef after the change and not the clef at the start of the
+  line (six `eli-nov` staves where a G clef starts the line and an F clef follows, one `dvo-nov` piano staff,
+  one bassoon staff of `br-bw17`); three `eli-nov` staves labelled `F4` with `change` = 1 show a G clef and no
+  change, with words that fit the G clef (`p-084/s01/t00`, `p-084/s01/t01`, `p-146/s00/t02`); one `br-pvs`
+  staff labelled `C4` shows a G clef (`p-95/s02/t02`). In all of these the words fit the clef that is in force
+  at the notes.
 - `len` outside `hay-pfs` is derived, not read: a few systems have odd values (`19/4`, `23/2`), and 272 bars
   hold a note that sounds past the next onset (two voices, or a misread value).
 - `req-bh`: most labels are corrections and 2,400 bars are unchecked; the print carries clef and key from
@@ -302,26 +632,32 @@ classes from synthetic pages.
   that system; bars next to such faults are kept out of `labels/` (`odd neighbour`, `bar_mark`), but the fault
   can remain in the geometry of unlabelled bars.
 - Three staves of `req-bh` start 42 px left of the page edge in the layout; the cutter clips them.
-- Photos, handwriting and modern engraving are not in this set: all pages are library scans of engraved
-  prints from 1812 to 1927.
+- Photos, handwriting and computer engraving are not in this set: all pages are library scans of engraved
+  prints from 1812 to 1960.
+- `bwv248/`: labels from a text, see its section; one work only, so a sequence model can learn the music
+  instead of the reading. `tools/`: no check at all.
 
 ## What is not here, and why
 
 - Page images, crops, PDFs: size, and so that every file's status stays with its source (IMSLP).
-- The three control sets that measured the checks (voices from a Bach edition, a vocal score and photos of
-  a song book; the last two are under copyright): they are our scoring truth and stay unpublished.
-- Prints we read but whose public-domain status we have not confirmed, and prints not yet checked by the
-  ladder above. Two of the latter are listed in `sources/unlabelled-prints.jsonl` (Mozart, Requiem: the
-  Novello vocal score with organ and the Peters vocal score [1870]): public domain, read by the tools only,
-  so they have no label and no geometry here.
+- The control sets that measured the checks and the tools (the held-out movements of BWV 248, a vocal score
+  and photos of a song book; the last two are under copyright): they are our scoring truth and stay
+  unpublished.
+- Prints we read but whose public-domain status we have not confirmed, among them further prints of works
+  that are here.
+- Of our BWV 248 label sets: the rows on a second scan of the NBA that we registered onto the first one
+  (photographs of a library copy: no render recipe reproduces our pages), the rows of one print whose
+  public-domain status we have not confirmed, and eight staves that are placeholders for a resting voice.
+  The held-out movements 1, 5, 12 and 23 are in none of the sets.
 - The readers' transcripts and the queue images: only the resulting labels.
 - Models. The readers are in [inkmap-omr](https://github.com/bmwiedemannai/inkmap-omr), the engraved
   Schöpfung made from `hay-pfs` in [schoepfung](https://github.com/bmwiedemannai/schoepfung).
 
 ## Version
 
-Export of 27 Dec 2026. The files under `labels/`, `unchecked/`, `misprints/`, `geometry/` and `sources/` are
-generated from our working data and are not edited by hand; a correction changes the source and all of them
+Export of 27 Dec 2026, second version (the first had the checked tier only, and `C3` on the 143 staves of the
+clef correction). The files under `labels/`, `unchecked/`, `misprints/`, `bwv248/`, `tools/`, `geometry/` and
+`sources/` are generated from our working data and are not edited by hand; a correction changes the source and all of them
 are written again, so compare versions by `bar_id`.
 
 ## Licence

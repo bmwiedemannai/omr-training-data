@@ -8,7 +8,11 @@ Checks: headers; rows sorted by id and no id twice (also not across labels/ and 
 unchecked row has its bar space and staff in geometry/, every staff's page is in pages.tsv with size and hash;
 boxes lie on the page; words parse; a checked word does not run past its bar length; the splits follow
 the rules (held-out work, held-out numbers, gate pages); misprint bars carry no label; the counts in
-sources/prints.jsonl are those of the files. Prints "check: ok" and exits 0, or lists what is wrong.
+sources/prints.jsonl are those of the files. The two other tiers: a print is in exactly one tier and has files
+only there; bwv248/ rows have a word and tokens exactly where state = label, no held-out movement, the bench
+movements as split bench, and the word is what the tokens say; tools/ rows have a word exactly where status =
+accepted, a reason exactly where it is open, and their own split values. Prints "check: ok" and exits 0, or
+lists what is wrong.
 """
 import collections
 import json
@@ -24,6 +28,211 @@ STATES = {"tools_right", "corrected",                                   # prints
           "agree", "agree_readers", "agree_regrouped", "fix:third",     # hay-pfs (skeleton)
           "judged:corrected", "judged:tools_right", "judged:second", "judged:third"}
 CLEFS = {"G2", "F4", "C1", "C2", "C3", "C4", "G2-8", "F4-8"}
+
+
+TIED_IN = {}
+RECUR = {}              # bwv248: text bar (movement, part, number) -> {is it recur}, over all prints
+COUNTS = {"checked": ("pages", "pages_checked", "staves", "staves_checked", "bar_spaces", "checked", "checked_train",
+                      "checked_test", "unchecked"),
+          "bwv248": ("pages", "staves", "bars", "label", "label_train", "label_bench", "label_recur", "masked"),
+          "tools": ("pages", "staves", "bar_spaces", "accepted", "open", "none")}
+POS0 = {"G2": 30, "F4": 18, "C1": 28, "C3": 24, "C4": 22}       # diatonic number of the bottom line (C4 = 28)
+SEMI = (0, 2, 4, 5, 7, 9, 11)
+ACC = {"acc:#": 1, "acc:b": -1, "acc:n": 0, "acc:##": 2, "acc:bb": -2}
+SHARPS = "FCGDAEB"
+
+
+def staff_words(clef, key, bars):
+    """The words of a staff's bars from their printed tokens (see README, bwv248): positions on the staff, the
+    key signature, accidentals that hold to the end of the bar, ties that carry a pitch into the next bar.
+    bars: token strings in order, None for a masked bar. Returns per bar (word, after_masked) or None;
+    after_masked: the bar follows a masked bar, whose ties into it are not known here."""
+    alt0 = {l: 0 for l in "CDEFGAB"}
+    for l in (SHARPS[:key] if key > 0 else SHARPS[::-1][:-key]):
+        alt0[l] = 1 if key > 0 else -1
+    out, tied, after = [], {}, False
+    for toks in bars:
+        if toks is None:
+            out.append(None)
+            tied, after = {}, True
+            continue
+        alt, on, notes, carry = {}, Fraction(0), [], tied
+        tied = {}
+        toks = toks.split()
+        heads, acc, grace, i = [], None, False, 0
+        while i < len(toks):
+            t = toks[i]
+            if t in ACC:
+                acc = ACC[t]
+            elif t == "g":                             # a grace note: no time in the bar, its sign holds
+                grace = True
+            elif t == "r":
+                heads = []
+            elif t[0] == "p" and t[1:].lstrip("-").isdigit():
+                d = POS0[clef] + int(t[1:])
+                if acc is not None:
+                    alt[d] = acc
+                elif d in carry and not notes_at(notes, d):
+                    alt[d] = carry[d]                  # a note tied over the barline keeps its pitch
+                heads.append(d)
+                acc = None
+            elif t[0] == "d" and t[1:].isdigit():
+                v = int(t[1:])
+                dur = Fraction(4, v) if v else Fraction(8)
+                tie = False
+                while i + 1 < len(toks) and (toks[i + 1] in MODS or toks[i + 1][:2] in ("a:", "dy")):
+                    i += 1
+                    dur *= MODS.get(toks[i], 1)
+                    tie = tie or toks[i] == "~"
+                if not grace:
+                    for d in heads:
+                        a_ = alt.get(d, alt0["CDEFGAB"[d % 7]])
+                        notes.append((on, 12 * (d // 7 + 1) + SEMI[d % 7] + a_, dur, tie, d))
+                        tied.pop(d, None)              # a tie inside the bar ends here
+                        if tie:
+                            tied[d] = a_
+                    on += dur
+                heads, grace = [], False
+            i += 1
+        word = " ".join("%s:%d/%s%s" % (num(o), m, num(d_), "~" if t_ else "")
+                        for o, m, d_, t_, _d in sorted(notes)) or "R"
+        out.append((word, after))
+        after = False
+    return out
+
+
+MODS = {".": Fraction(3, 2), "..": Fraction(7, 4), "...": Fraction(15, 8), "t3": Fraction(2, 3), "~": 1, "^": 1}
+
+
+def notes_at(notes, d):
+    return any(n[4] == d for n in notes)
+
+
+def num(x):
+    return "%.6g" % float(x)
+
+
+def check_bwv(pid, staves, err, count):
+    rows = list(omrdata.bwv248(pid))
+    if rows and list(rows[0]) != omrdata.BWV_COLS:
+        err("bwv248/%s.tsv: header %s" % (pid, list(rows[0])))
+        return
+    prev = ""
+    by_staff = collections.defaultdict(list)
+    for r in rows:
+        bid = r["bar_id"]
+        if bid <= prev:
+            err("bwv248/%s.tsv: %s is not after %s" % (pid, bid, prev))
+        prev = bid
+        sid = omrdata.staff_of(bid)
+        by_staff[sid].append(r)
+        st = staves.get(sid)
+        if st is None or st["page"] != r["page"] or r["print"] != pid or sid not in ("%s/%s/%s%02d" % (pid, r["page"], c, int(r["staff"])) for c in "tu"):
+            err("%s: print, page or staff do not fit the id" % bid)
+        if not bid.endswith("/b%02d" % int(r["bar"])):
+            err("%s: bar number does not fit the id" % bid)
+        if not r["movement"].isdigit() or not (r["number"].isdigit() or r["number"] == ""):
+            err("%s: movement %r or number %r" % (bid, r["movement"], r["number"]))
+            continue
+        mv = int(r["movement"])
+        if mv in omrdata.BWV_HELD_OUT_MOVEMENTS:
+            err("%s: a row of held-out movement %d" % (bid, mv))
+        if r["split"] not in omrdata.BWV_SPLITS or (mv in omrdata.BWV_BENCH_MOVEMENTS) != (r["split"] == "bwv-bench") \
+                and r["split"] != "bwv-recur":
+            err("%s: split %r in movement %d" % (bid, r["split"], mv))
+        if r["state"] == "label":
+            if not r["number"]:
+                err("%s: a label without the number of its text bar" % bid)
+            RECUR.setdefault((r["movement"], r["part"], r["number"]), set()).add(r["split"] == "bwv-recur")
+        if r["state"] not in ("label", "masked"):
+            err("%s: state %r" % (bid, r["state"]))
+        lab = r["state"] == "label"
+        if lab != bool(r["word"]) or lab != bool(r["tokens"]) or lab != bool(r["by"]) or lab == bool(r["why"]):
+            err("%s: word, tokens, by and why do not fit state %s" % (bid, r["state"]))
+        if r["clef"] not in POS0 or not re.fullmatch(r"-?[0-7]", r["key"]):
+            err("%s: clef %r or key %r" % (bid, r["clef"], r["key"]))
+        count["bars"] += 1
+        if lab:
+            count["label"] += 1
+            count["label_" + r["split"][4:]] += 1
+        else:
+            count["masked"] += 1
+    for sid, rs in by_staff.items():
+        if [int(r["bar"]) for r in rs] != list(range(1, len(rs) + 1)):
+            err("%s: bars are not numbered 1..n" % sid)
+        try:
+            words = staff_words(rs[0]["clef"], int(rs[0]["key"]), [r["tokens"] or None for r in rs])
+        except Exception as ex:
+            err("%s: tokens do not parse (%s)" % (sid, ex))
+            continue
+        for r, w in zip(rs, words):
+            if w is None:
+                continue
+            got, want = sorted(omrdata.parse_word(w[0])), sorted(omrdata.parse_word(r["word"]))
+            if got == want:
+                continue
+            diff = {(a[1], b[1]) for a, b in zip(got, want) if a[1] != b[1]}
+            if w[1] and [(o, d, t) for o, _m, d, t in got] == [(o, d, t) for o, _m, d, t in want] \
+                    and len(diff) == 1 and all(abs(a - b) <= 2 for a, b in diff):   # one staff position, one sign
+                count["tied_in"] += 1                  # a pitch tied over from the masked bar before: the word has it
+                continue
+            count["word_differs"] += 1
+            if count["word_differs"] <= 5:
+                err("%s: word %r, the tokens give %r" % (r["bar_id"], r["word"], w[0]))
+    count.pop("word_differs", None)
+    TIED_IN[pid] = count.pop("tied_in", 0)
+    for sid in staves:
+        if sid not in by_staff:
+            err("%s: staff without a row" % sid)
+
+
+def check_tools(pid, staves, barx, err, count):
+    rows = list(omrdata.tool_readings(pid))
+    if rows and list(rows[0]) != omrdata.TOOL_COLS:
+        err("tools/%s.tsv: header %s" % (pid, list(rows[0])))
+        return
+    prev = ""
+    want_split = "tools-held-out" if pid in omrdata.TOOL_HELD_OUT else "tools"
+    for r in rows:
+        bid = r["bar_id"]
+        if bid <= prev:
+            err("tools/%s.tsv: %s is not after %s" % (pid, bid, prev))
+        prev = bid
+        st = staves.get(omrdata.staff_of(bid))
+        if st is None or st["page"] != r["page"] or r["print"] != pid or bid not in barx:
+            err("%s: print, page, staff or bar space do not fit the id" % bid)
+        if not bid.endswith("/b%02d" % int(r["bar"])):
+            err("%s: bar number does not fit the id" % bid)
+        if r["split"] != want_split:
+            err("%s: split %r, a tool-only print has %s" % (bid, r["split"], want_split))
+        if r["status"] not in ("accepted", "open", "none"):
+            err("%s: status %r" % (bid, r["status"]))
+            continue
+        acc = r["status"] == "accepted"
+        if acc != bool(r["word"]) or acc != bool(r["conf"]) or (r["status"] == "open") != bool(r["reason"]) \
+                or (r["homr"] and r["status"] != "open"):
+            err("%s: word, conf, reason or homr do not fit status %s" % (bid, r["status"]))
+        if r["ctx"] and not re.fullmatch(r"(G2|F4|C[1-5])(-8)?/-?[0-7]", r["ctx"]) or bool(r["ctx"]) != bool(r["ctx_src"]) \
+                or r["ctx_src"] not in ("", "homr", "own", "carried"):
+            err("%s: ctx %r, ctx_src %r" % (bid, r["ctx"], r["ctx_src"]))
+        if acc and not (re.fullmatch(r"(G[12]|F[345]|C[1-5])(-8)?", r["clef"]) and re.fullmatch(r"-?[0-7]", r["key"])
+                        and 0 < float(r["conf"]) <= 1 and r["len"] != "?"):
+            err("%s: an accepted bar with clef %r, key %r, conf %r, len %r" % (bid, r["clef"], r["key"], r["conf"], r["len"]))
+        if r["len"] != "?" and not re.fullmatch(r"\d+(/\d+)?", r["len"]):
+            err("%s: len %r" % (bid, r["len"]))
+        if acc and r["len"] != "?" and any(o >= Fraction(r["len"]) for o, _m, _d, _t in omrdata.parse_word(r["word"])):
+            err("%s: a note of the word starts after the bar's len %s" % (bid, r["len"]))
+        for w in (r["word"], r["homr"]):
+            try:
+                notes = omrdata.parse_word(w)
+            except Exception as ex:
+                err("%s: word %r does not parse (%s)" % (bid, w, ex))
+                continue
+            if any(not (0 <= m <= 127 and d > 0 and o >= 0) for o, m, d, _t in notes):
+                err("%s: note out of range in %r" % (bid, w))
+        count[r["status"]] += 1
+    if len(rows) != len(barx):
+        err("%s: %d rows, %d bar spaces" % (pid, len(rows), len(barx)))
 
 
 def main():
@@ -51,10 +260,17 @@ def main():
             err("pages.tsv %s %s: gate %r" % (r["print"], r["page"], r["gate"]))
         if r["print"] in table and r["page"] != table[r["print"]]["render"]["page_id"] % int(r["pdf_page"]):
             err("pages.tsv %s %s: page id does not fit pdf_page" % (r["print"], r["page"]))
-    for d in ("labels", "unchecked"):
-        have = sorted(f[:-4] for f in os.listdir(omrdata.path(d)) if f.endswith(".tsv"))
-        if have != list(table):
-            err("%s/: files %s do not match the prints" % (d, have))
+    tier_dirs = {"checked": ("labels", "unchecked"), "bwv248": ("bwv248",), "tools": ("tools",)}
+    for tier, dirs in tier_dirs.items():
+        for d in dirs:
+            have = sorted(f[:-4] for f in os.listdir(omrdata.path(d)) if f.endswith(".tsv"))
+            if have != [p for p, e in table.items() if e["tier"] == tier]:
+                err("%s/: files %s do not match the prints of tier %s" % (d, have, tier))
+    for pid, e in table.items():
+        if e["tier"] not in omrdata.TIERS:
+            err("%s: tier %r" % (pid, e["tier"]))
+        if os.path.exists(omrdata.path("geometry", pid + ".bars.tsv")) == (e["tier"] == "bwv248"):
+            err("%s: geometry bar file does not fit tier %s" % (pid, e["tier"]))
     total = collections.Counter()
     mis = []
     with open(omrdata.path("misprints", "misprints.jsonl"), encoding="utf-8") as f:
@@ -81,7 +297,8 @@ def main():
                     err("%s: staff box is not on the page" % sid)
                 if not (st["y_top"] <= st["mid_left"] <= st["y_bottom"] and st["y_top"] <= st["mid_right"] <= st["y_bottom"]):
                     err("%s: middle line is not between the top and the bottom line" % sid)
-                if not 3.5 * st["space"] <= st["y_bottom"] - st["y_top"] <= 8 * st["space"]:
+                lo, hi = (3.0, 12.0) if e["tier"] == "tools" else (3.5, 8.0)    # tool staves are not looked at
+                if not lo * st["space"] <= st["y_bottom"] - st["y_top"] <= hi * st["space"]:
                     err("%s: staff height %g does not fit its space %g" % (sid, st["y_bottom"] - st["y_top"], st["space"]))
         used_pages = {st["page"] for st in staves.values()}
         if used_pages != {r["page"] for r in page_rows if r["print"] == pid}:
@@ -95,7 +312,11 @@ def main():
         seen = set()
         checked_pages, checked_staves = set(), set()
         count = collections.Counter()
-        for tier in ("labels", "unchecked"):
+        if e["tier"] == "bwv248":
+            check_bwv(pid, staves, err, count)
+        elif e["tier"] == "tools":
+            check_tools(pid, staves, barx, err, count)
+        for tier in ("labels", "unchecked") if e["tier"] == "checked" else ():
             prev = ""
             rows = list(omrdata.labels(pid, tier))
             want = omrdata.LABEL_COLS + (["why"] if tier == "unchecked" else [])
@@ -165,33 +386,66 @@ def main():
             if m["print"] == pid and m["bar_id"] not in seen:
                 err("%s: misprint bar is in no table" % m["bar_id"])
         count["pages"] = len(used_pages)
-        count["pages_checked"] = len(checked_pages)
         count["staves"] = len(staves)
-        count["staves_checked"] = len(checked_staves)
-        count["bar_spaces"] = len(barx)
+        if e["tier"] == "checked":
+            count["pages_checked"] = len(checked_pages)
+            count["staves_checked"] = len(checked_staves)
+        if e["tier"] != "bwv248":
+            count["bar_spaces"] = len(barx)
+        if set(e["counts"]) != set(COUNTS[e["tier"]]):
+            err("%s: counts %s" % (pid, sorted(e["counts"])))
         for k, v in e["counts"].items():
             if count[k] != v:
                 err("%s: sources/prints.jsonl says %s = %d, the files have %d" % (pid, k, v, count[k]))
-            total[k] += count[k]
+            total[e["tier"], k] += count[k]
         if not re.fullmatch(r"[0-9a-f]{64}", e["pdf_sha256"]):
             err("%s: pdf_sha256" % pid)
     for m in mis:
         if m["print"] not in table:
             err("misprint of an unknown print: %s" % m["bar_id"])
-    un = omrdata.unlabelled_prints()
-    if list(un) != sorted(un):
-        err("sources/unlabelled-prints.jsonl is not sorted")
-    for pid, e in un.items():
-        if pid in table:
-            err("%s: in prints.jsonl and in unlabelled-prints.jsonl" % pid)
-        if not re.fullmatch(r"[0-9a-f]{64}", e["pdf_sha256"]):
-            err("%s: pdf_sha256" % pid)
-        if os.path.exists(omrdata.path("labels", pid + ".tsv")) or os.path.exists(omrdata.path("geometry", pid + ".bars.tsv")):
-            err("%s: an unlabelled print has label or geometry files" % pid)
-    print("prints %d, pages %d (with checked bars %d), staves %d (%d), bar spaces %d" % (
-        len(table), total["pages"], total["pages_checked"], total["staves"], total["staves_checked"], total["bar_spaces"]))
-    print("checked %d (train %d, test %d), unchecked %d, misprints %d" % (
-        total["checked"], total["checked_train"], total["checked_test"], total["unchecked"], len(mis)))
+    if os.path.exists(omrdata.path("sources", "unlabelled-prints.jsonl")):
+        err("sources/unlabelled-prints.jsonl is from an older version: the tool-only prints are in tools/ now")
+    # the clef corrections: every listed staff exists, is of the checked tier, and all its bars carry the clef
+    fixes = omrdata.clef_corrections()
+    if list(fixes) != sorted(fixes):
+        err("sources/clef-corrections.tsv is not sorted")
+    seen_fix = collections.Counter()
+    for pid in sorted({f["print"] for f in fixes.values()}):
+        if table.get(pid, {}).get("tier") != "checked":
+            err("clef-corrections.tsv: %s is not a print of the checked tier" % pid)
+            continue
+        for tier in ("labels", "unchecked"):
+            for r in omrdata.labels(pid, tier):
+                f = fixes.get(omrdata.staff_of(r["bar_id"]))
+                if f:
+                    seen_fix[(f["staff_id"], tier)] += 1
+                    if r["clef"] != f["clef"]:
+                        err("%s: clef %s, the correction says %s" % (r["bar_id"], r["clef"], f["clef"]))
+    for sid, f in fixes.items():
+        if f["tools_clef"] == f["clef"] or f["print"] != sid.split("/")[0] or f["page"] != sid.split("/")[1] or \
+                (seen_fix[(sid, "labels")], seen_fix[(sid, "unchecked")]) != (int(f["bars_checked"]), int(f["bars_unchecked"])) \
+                or seen_fix[(sid, "labels")] + seen_fix[(sid, "unchecked")] == 0:
+            err("clef-corrections.tsv: %s does not match the rows of its staff" % sid)
+    t = {k: v for (tier, k), v in total.items() if tier == "checked"}
+    print("checked tier: prints %d, pages %d (with checked bars %d), staves %d (%d), bar spaces %d" % (
+        len(omrdata.prints("checked")), t["pages"], t["pages_checked"], t["staves"], t["staves_checked"], t["bar_spaces"]))
+    print("  checked %d (train %d, test %d), unchecked %d, misprints %d" % (
+        t["checked"], t["checked_train"], t["checked_test"], t["unchecked"], len(mis)))
+    print("  clef corrected on %d staves (%d checked, %d unchecked bars)" % (
+        len(fixes), sum(int(f["bars_checked"]) for f in fixes.values()),
+        sum(int(f["bars_unchecked"]) for f in fixes.values())))
+    for k, v in sorted(RECUR.items()):
+        if len(v) == 2:
+            err("bwv248: text bar %s/%s/%s is bwv-recur in one print and not in another" % k)
+    t = collections.Counter({k: v for (tier, k), v in total.items() if tier == "bwv248"})
+    print("bwv248 tier: prints %d, pages %d, staves %d, bars %d: label %d (train %d, bench %d, recur %d), masked %d" % (
+        len(omrdata.prints("bwv248")), t["pages"], t["staves"], t["bars"], t["label"], t["label_train"],
+        t["label_bench"], t["label_recur"], t["masked"]))
+    print("  %d label bars follow a masked bar and carry a pitch tied over from it that their tokens do not show"
+          % sum(TIED_IN.values()))
+    t = collections.Counter({k: v for (tier, k), v in total.items() if tier == "tools"})
+    print("tools tier: prints %d, pages %d, staves %d, bar spaces %d: accepted %d, open %d, none %d" % (
+        len(omrdata.prints("tools")), t["pages"], t["staves"], t["bar_spaces"], t["accepted"], t["open"], t["none"]))
     if errors:
         more = errors[-1] == "... more"
         print("\n".join(errors))

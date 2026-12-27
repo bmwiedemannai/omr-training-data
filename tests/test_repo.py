@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 """python3 -m unittest discover -s tests      (standard library; the crop test is skipped without Pillow)"""
+import json
 import os
 import subprocess
 import sys
@@ -59,29 +60,134 @@ class Repository(unittest.TestCase):
         self.assertEqual(r["bar_id"], "eli-nov/p-009/s00/t00/b01")
         self.assertEqual((r["clef"], r["key"], r["word"], r["state"]), ("F4", "-1", "R", "tools_right"))
 
-    def test_cut(self):
+    def _cut(self, pid, units, page=None, extra=()):
         try:
             from PIL import Image
         except ImportError:
             self.skipTest("Pillow is not installed")
-        pid = "fau-vs"
-        row = omrdata.pages(pid)[0]
+        row = next(r for r in omrdata.pages(pid) if page in (None, r["page"]))
+        out = {}
         with tempfile.TemporaryDirectory() as tmp:
             os.makedirs(os.path.join(tmp, "pages", pid))
             w, h = int(row["width"]), int(row["height"])
             im = Image.new("L", (w, h), 255)
             im.putpixel((w // 2, h // 2), 0)
             im.save(omrdata.page_file(os.path.join(tmp, "pages"), pid, row["page"]))
-            for unit, index in (("staff", pid + ".staves.jsonl"), ("bar", pid + ".bars.tsv")):
-                out = os.path.join(tmp, "cut-" + unit)
-                subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "cut.py"), "--pages",
-                                os.path.join(tmp, "pages"), "--out", out, "--unit", unit, "--only", row["page"], pid],
-                               check=True, capture_output=True)
-                with open(os.path.join(out, index), encoding="utf-8") as f:
+            for unit in units:
+                index = pid + (".staves.jsonl" if unit == "staff" else ".bars.tsv")
+                dest = os.path.join(tmp, "cut-" + unit)
+                r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "cut.py"), "--pages",
+                                    os.path.join(tmp, "pages"), "--out", dest, "--unit", unit, "--only", row["page"]]
+                                   + list(extra) + [pid],
+                                   capture_output=True, text=True)
+                if r.returncode:
+                    out[unit] = r.stderr
+                    continue
+                with open(os.path.join(dest, index), encoding="utf-8") as f:
                     lines = f.read().splitlines()
-                files = [f for _d, _s, fs in os.walk(os.path.join(out, pid)) for f in fs]
+                files = [f for _d, _s, fs in os.walk(os.path.join(dest, pid)) for f in fs]
                 self.assertEqual(len(files), len(lines) - (unit == "bar"))
                 self.assertGreater(len(files), 0)
+                out[unit] = lines
+        return out
+
+    def test_cut(self):
+        out = self._cut("fau-vs", ("staff", "bar"))
+        self.assertEqual(json.loads(out["staff"][0])["tier"], "checked")
+        self.assertEqual(out["bar"][0].split("\t")[2], "tier")
+
+
+class ClefCorrections(unittest.TestCase):
+    def test_corrected_staves_carry_the_corrected_clef(self):
+        fixes = omrdata.clef_corrections()
+        self.assertEqual(len(fixes), 143)
+        f = fixes["dvo-nov/p-006/s00/t03"]
+        self.assertEqual((f["tools_clef"], f["clef"]), ("C3", "F4"))
+        rows = [r for r in omrdata.labels("dvo-nov") if omrdata.staff_of(r["bar_id"]) == f["staff_id"]]
+        self.assertEqual(len(rows), int(f["bars_checked"]))
+        self.assertEqual({r["clef"] for r in rows}, {"F4"})
+
+
+class OtherTiers(unittest.TestCase):
+    """bwv248/ and tools/ are not checked labels: own tables, own split values, never in labels/."""
+
+    def test_labels_reads_the_checked_tier_only(self):
+        with self.assertRaises(ValueError):
+            omrdata.labels("req-nov", "tools")
+
+    def test_a_print_is_in_one_tier_only(self):
+        table = omrdata.prints()
+        self.assertEqual(set(e["tier"] for e in table.values()), set(omrdata.TIERS))
+        for pid, e in table.items():
+            have = {d for d in ("labels", "unchecked", "bwv248", "tools")
+                    if os.path.exists(omrdata.path(d, pid + ".tsv"))}
+            self.assertEqual(have, {"checked": {"labels", "unchecked"}, "bwv248": {"bwv248"}, "tools": {"tools"}}[e["tier"]], pid)
+
+    def test_split_values_do_not_overlap(self):
+        self.assertFalse(set(omrdata.TOOL_SPLITS) & set(omrdata.SPLITS))
+        self.assertFalse(set(omrdata.TOOL_SPLITS) & set(omrdata.BWV_SPLITS))
+        self.assertFalse(set(omrdata.BWV_SPLITS) & set(omrdata.SPLITS))
+        for pid in omrdata.prints("bwv248"):
+            self.assertLessEqual({r["split"] for r in omrdata.bwv248(pid)}, set(omrdata.BWV_SPLITS))
+        for pid in omrdata.prints("tools"):
+            want = "tools-held-out" if pid in omrdata.TOOL_HELD_OUT else "tools"
+            self.assertEqual({r["split"] for r in omrdata.tool_readings(pid)}, {want})
+
+    def test_bwv248_rows(self):
+        r = next(omrdata.bwv248("bwv-sib"))
+        self.assertEqual(r["bar_id"], "bwv-sib/p-015/t03/b01")
+        self.assertEqual((r["movement"], r["part"], r["clef"], r["key"], r["transp"], r["state"]),
+                         ("2", "T", "G2", "2", "-12", "label"))
+        self.assertEqual(r["tokens"].split()[:4], ["p6", "d8", "p6", "d16"])
+        for pid in omrdata.prints("bwv248"):
+            for r in omrdata.bwv248(pid):
+                self.assertNotIn(int(r["movement"]), omrdata.BWV_HELD_OUT_MOVEMENTS)
+                self.assertEqual(bool(r["word"]), r["state"] == "label")
+
+    def test_tool_rows(self):
+        n = 0
+        for r in omrdata.tool_readings("req-nov"):
+            self.assertEqual(bool(r["word"]), r["status"] == "accepted")
+            self.assertEqual(bool(r["reason"]), r["status"] == "open")
+            n += r["status"] == "accepted"
+        self.assertGreater(n, 0)
+
+    def test_tokens_give_the_word(self):
+        import check
+        words = check.staff_words("G2", 2, ["p6 d8 p6 d16 p6 d16 p8 d8 p4 d8 p9 d8 p9 d8 r d16 p5 d16 p5 d16 p6 d16",
+                                            None, "acc:n p3 d4 . p3 d8 ~ p3 d2 ^", "g acc:# p2 d8 p3 d2 r d2"])
+        self.assertEqual(words[0], ("0:74/0.5 0.5:74/0.25 0.75:74/0.25 1:78/0.5 1.5:71/0.5 2:79/0.5 2.5:79/0.5 "
+                                    "3.25:73/0.25 3.5:73/0.25 3.75:74/0.25", False))
+        self.assertIsNone(words[1])
+        self.assertEqual(words[2], ("0:69/1.5 1.5:69/0.5~ 2:69/2", True))     # the natural holds to the end of the bar
+        self.assertEqual(words[3], ("0:69/2", False))                         # a grace note takes no time
+
+    def test_cut_bwv248_and_tools(self):
+        out = self._cut_like("bwv-sib", ("staff", "bar"))
+        line = json.loads(out["staff"][0])
+        self.assertEqual(line["tier"], "bwv248")
+        self.assertNotIn("x", line["bars"][0])
+        self.assertIn("staff rows", out["bar"])                # --unit bar is refused: no bar positions
+        # a masked bar without a text bar has no number; bwv-recur is a property of the bar, not of the strip
+        r0 = next(r for pid in omrdata.prints("bwv248") for r in omrdata.bwv248(pid) if not r["number"])
+        out = self._cut_like(r0["print"], ("staff",), r0["page"])
+        bars = [b for l in out["staff"] for b in json.loads(l)["bars"]]
+        self.assertIn(None, [b["number"] for b in bars])
+        r0 = next(r for r in omrdata.bwv248("bwv-nba") if r["split"] == "bwv-recur")
+        lines = [json.loads(l) for l in self._cut_like("bwv-nba", ("staff",), r0["page"])["staff"]]
+        bar = next(b for l in lines for b in l["bars"] if b["bar_id"] == r0["bar_id"])
+        self.assertEqual((bar["split"], bar["word"]), ("bwv-recur", r0["word"]))
+        lines = [json.loads(l) for l in self._cut_like("bwv-nba", ("staff",), r0["page"], ("--split", "bwv-train"))["staff"]]
+        bar = next(b for l in lines for b in l["bars"] if b["bar_id"] == r0["bar_id"])
+        self.assertEqual((bar["state"], bar["word"], bar["tokens"]), ("other split", None, None))
+        self.assertEqual({l["split"] for l in lines}, {"bwv-train"})
+        page = next(r["page"] for r in omrdata.tool_readings("req-nov") if r["status"] == "accepted")
+        out = self._cut_like("req-nov", ("staff", "bar"), page)
+        line = json.loads(out["staff"][0])
+        self.assertEqual(line["tier"], "tools")
+        self.assertTrue(all((b["word"] is None) == (b["status"] != "accepted") for b in line["bars"]))
+
+    _cut_like = Repository._cut
 
 
 if __name__ == "__main__":
