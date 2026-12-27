@@ -1,4 +1,4 @@
-# omr-training: checked bar labels for printed scores
+# omr-training-data: checked bar labels for printed scores
 
 Labels for training and testing optical music recognition (OMR) on real 19th- and early 20th-century prints:
 **78,320 checked bars** on 18,237 staves of 2,061 pages, from 15 public-domain prints of 8 works (18 print ids;
@@ -326,5 +326,5 @@ are written again, so compare versions by `bar_id`.
 
 ## Licence
 
-Data: CC BY-SA 4.0. Code in `scripts/` and `tests/`: MIT. The music and the prints are in the public domain;
+Data and documentation: CC BY 4.0. Code in `scripts/` and `tests/`: MIT. The music and the prints are in the public domain;
 the labels are our transcription. See `LICENSE.md`.
