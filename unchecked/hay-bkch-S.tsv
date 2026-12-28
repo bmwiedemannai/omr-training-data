@@ -18,13 +18,10 @@ hay-bkch-S/p-002/s04/t00/b01	hay-bkch-S	p-002	4	0	1				G2	?		4	0	train	none			st
 hay-bkch-S/p-002/s04/t00/b02	hay-bkch-S	p-002	4	0	2				G2	?		4	0	train	tools_right	reader	0.5:67/0.5 1:72/0.5 1.5:76/0.5 2:79/1.5 3.5:77/0.5	staff: key not settled; odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-002/s04/t00/b03	hay-bkch-S	p-002	4	0	3				G2	?		4	0	train	corrected	stage3 high	0:76/0.5 0.5:72/0.5 1:77/0.5 1.5:81/0.5 2:79/1 3:71/1	staff: key not settled
 hay-bkch-S/p-002/s04/t00/b04	hay-bkch-S	p-002	4	0	4				G2	?		4	0	train	tools_right	reader	0:72/1 1.5:72/0.5 2:77/0.5 2.5:76/0.5 3:74/0.5 3.5:72/0.5	staff: key not settled
-hay-bkch-S/p-002/s05/t00/b01	hay-bkch-S	p-002	5	0	1				G2	0		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 hay-bkch-S/p-002/s11/t00/b03	hay-bkch-S	p-002	11	0	3				G2	0		4	0	train	tools_right	reader	0:72/1	odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-002/s11/t00/b04	hay-bkch-S	p-002	11	0	4				G2	0		4	0	train	none			state none
-hay-bkch-S/p-002/s12/t00/b03	hay-bkch-S	p-002	12	0	3				G2	2		4	0	train	corrected	stage3 jury +edition		under review: may lack a note of a head with two stems
 hay-bkch-S/p-003/s02/t00/b02	hay-bkch-S	p-003	2	0	2				G2	2		4	0	train	none			state none
 hay-bkch-S/p-003/s02/t00/b03	hay-bkch-S	p-003	2	0	3				G2	2		4	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
-hay-bkch-S/p-003/s12/t00/b01	hay-bkch-S	p-003	12	0	1				G2	2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 hay-bkch-S/p-004/s02/t00/b03	hay-bkch-S	p-004	2	0	3				G2	0		4	0	train	tools_right	reader	0:72/2	odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-004/s02/t00/b04	hay-bkch-S	p-004	2	0	4				G2	0		4	0	train	none			state none
 hay-bkch-S/p-004/s04/t00/b05	hay-bkch-S	p-004	4	0	5				G2	0		4	0	train	none			state none
@@ -43,13 +40,11 @@ hay-bkch-S/p-005/s06/t00/b02	hay-bkch-S	p-005	6	0	2				G2	3		4	0	train	none			st
 hay-bkch-S/p-005/s06/t00/b03	hay-bkch-S	p-005	6	0	3				G2	3		4	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-005/s08/t00/b02	hay-bkch-S	p-005	8	0	2				G2	3		4	0	train	none			state none
 hay-bkch-S/p-005/s08/t00/b03	hay-bkch-S	p-005	8	0	3				G2	3		4	0	train	tools_right	reader	0:69/3 3:69/1	odd neighbour: next to a bar space with no or two readings
-hay-bkch-S/p-005/s12/t00/b06	hay-bkch-S	p-005	12	0	6				G2	3		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
-hay-bkch-S/p-006/s05/t00/b01	hay-bkch-S	p-006	5	0	1				G2	-2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
+hay-bkch-S/p-005/s12/t00/b06	hay-bkch-S	p-005	12	0	6				G2	3		4	0	train	open			under review: may lack a note of a head with two stems
 hay-bkch-S/p-006/s10/t00/b04	hay-bkch-S	p-006	10	0	4				G2	-2		4	0	train	tools_right	reader	0:72/1	odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-006/s10/t00/b05	hay-bkch-S	p-006	10	0	5				G2	-2		4	0	train	none			state none
 hay-bkch-S/p-007/s02/t00/b04	hay-bkch-S	p-007	2	0	4				G2	-2		4	0	train	tools_right	reader	0:75/1	odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-007/s02/t00/b05	hay-bkch-S	p-007	2	0	5				G2	-2		4	0	train	none			state none
-hay-bkch-S/p-007/s08/t00/b03	hay-bkch-S	p-007	8	0	3				G2	-2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 hay-bkch-S/p-008/s00/t00/b01	hay-bkch-S	p-008	0	0	1				G2	0		4	0	train	none			state none
 hay-bkch-S/p-008/s00/t00/b02	hay-bkch-S	p-008	0	0	2				G2	0		4	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-008/s05/t00/b06	hay-bkch-S	p-008	5	0	6				G2	0		4	0	train	tools_right	reader	0:64/4	odd neighbour: next to a bar space with no or two readings
@@ -58,11 +53,10 @@ hay-bkch-S/p-008/s06/t00/b01	hay-bkch-S	p-008	6	0	1				F4	-1		1/2	1	train	tools_
 hay-bkch-S/p-008/s06/t00/b02	hay-bkch-S	p-008	6	0	2				F4	-1		3	1	train	none			odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-008/s06/t00/b03	hay-bkch-S	p-008	6	0	3				F4	-1		3	1	train	none			odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-008/s06/t00/b04	hay-bkch-S	p-008	6	0	4				F4	-1		3	1	train	none			odd neighbour: next to a bar space with no or two readings
-hay-bkch-S/p-008/s06/t00/b07	hay-bkch-S	p-008	6	0	7				F4	-1		2	1	train	corrected	stage3 jury +edition		under review: may lack a note of a head with two stems
+hay-bkch-S/p-008/s06/t00/b07	hay-bkch-S	p-008	6	0	7				F4	-1		3	1	train	open			under review: may lack a note of a head with two stems
 hay-bkch-S/p-008/s09/t00/b03	hay-bkch-S	p-008	9	0	3				G2	-1		2	0	train	tools_right	reader	0:72/2	odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-008/s09/t00/b04	hay-bkch-S	p-008	9	0	4				G2	-1		2	0	train	none			odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-008/s09/t00/b05	hay-bkch-S	p-008	9	0	5				G2	-1		2	0	train	none			odd neighbour: next to a bar space with no or two readings
-hay-bkch-S/p-008/s11/t00/b03	hay-bkch-S	p-008	11	0	3				G2	-1		2	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 hay-bkch-S/p-009/s00/t00/b04	hay-bkch-S	p-009	0	0	4				G2	-1		2	0	train	tools_right	reader	0:68/1	odd neighbour: next to a bar space with no or two readings
 hay-bkch-S/p-009/s00/t00/b05	hay-bkch-S	p-009	0	0	5				G2	-1		2	0	train	none			state none
 hay-bkch-S/p-009/s00/t00/b06	hay-bkch-S	p-009	0	0	6				G2	-1		2	0	train	tools_right	reader	1.5:74/0.5	odd neighbour: next to a bar space with no or two readings

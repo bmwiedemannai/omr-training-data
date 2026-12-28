@@ -3,9 +3,6 @@ hay-pfs/p-001/y1/t01/b08	hay-pfs	p-001	1	1	8	1	fl		G2	-3	2/2	4	0	train	agree		0:
 hay-pfs/p-001/y1/t04/b06	hay-pfs	p-001	1	4	6	1	fag		F4	-3	2/2	4	0	train	agree		2:43/0.333333 2.33333:47/0.333333 2.66667:50/0.333333 3:55/0.333333 3.33333:59/0.333333 3.66667:62/0.333333	flagged by a proofreader
 hay-pfs/p-002/y1/t04/b06	hay-pfs	p-002	1	4	6	1	fag		F4	-3	2/2	4	0	train	agree		0:56/4~ 0:56/4~	flagged by a proofreader
 hay-pfs/p-002/y1/t07/b05	hay-pfs	p-002	1	7	5	1	trb		C3	-3	2/2	4	0	train	agree		2:63/2~	flagged by a proofreader
-hay-pfs/p-002/y2/t01/b06	hay-pfs	p-002	2	1	6	1	fl		G2	-3	2/2	4	0	train	judged:second			under review: may lack a note of a head with two stems
-hay-pfs/p-002/y2/t04/b03	hay-pfs	p-002	2	4	3	1	fag		F4	-3	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
-hay-pfs/p-002/y2/t07/b05	hay-pfs	p-002	2	7	5	1	trb		C3	-3	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-002/y2/t11/b01	hay-pfs	p-002	2	11	1	1	vc		F4	-3	2/2	4	0	train	agree		0:58/4	flagged by a proofreader
 hay-pfs/p-002/y2/t12/b01	hay-pfs	p-002	2	12	1	1	cb		F4	-3	2/2	4	0	train	agree		0:58/4	flagged by a proofreader
 hay-pfs/p-003/y1/t02/b04	hay-pfs	p-003	1	2	4	1	ob		G2	-3	2/2	4	0	train	open:third		0:74/0.75 0:77/0.75 0.75:75/0.25 0.75:79/0.25 1:77/0.5 1:80/0.5 1.75:70/0.25	fix not independently confirmed
@@ -50,11 +47,8 @@ hay-pfs/p-005/y1/t13/b04	hay-pfs	p-005	1	13	4	1	cb		F4	-3	2/2	4	0	train	agree_re
 hay-pfs/p-005/y1/t13/b05	hay-pfs	p-005	1	13	5	1	cb		F4	-3	2/2	4	0	train	agree_readers		0:43/0.5 1.75:43/0.25 2:43/0.5	flagged by a proofreader
 hay-pfs/p-006/y1/t01/b01	hay-pfs	p-006	1	1	1	1	cl	in b	G2	-1	2/2	4	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-006/y1/t05/b01	hay-pfs	p-006	1	5	1	1	Raphael		F4	-3	2/2	4	0	train	agree		3:55/1~	flagged by a proofreader
-hay-pfs/p-006/y1/t05/b02	hay-pfs	p-006	1	5	2	1	Raphael		F4	-3	2/2	4	0	train	agree			under review: may lack a note of a head with two stems
-hay-pfs/p-006/y2/t05/b08	hay-pfs	p-006	2	5	8	1	Raphael		F4	-3	2/2	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-007/y1/t03/b07	hay-pfs	p-007	1	3	7	1	cl	in b	G2	-1	2/2	4	0	train	agree		0:74/2	flagged by a proofreader
 hay-pfs/p-007/y1/t11/b02	hay-pfs	p-007	1	11	2	1	vl2		G2	-3	2/2	4	0	train	judged:third		2:62/1	flagged by a proofreader
-hay-pfs/p-007/y1/t11/b06	hay-pfs	p-007	1	11	6	1	vl2		G2	-3	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-007/y1/t12/b04	hay-pfs	p-007	1	12	4	1	vla		C3	-3	2/2	4	0	train	agree		0:55/0.5 0:64/0.5 0.5:55/0.5 0.5:64/0.5 1:55/0.5 1:64/0.5 1.5:55/0.5 1.5:64/0.5 2:55/0.5 2:64/0.5 2.5:55/0.5 2.5:64/0.5 3:55/0.5 3:64/0.5 3.5:55/0.5 3.5:64/0.5	flagged by a proofreader
 hay-pfs/p-007/y1/t18/b04	hay-pfs	p-007	1	18	4	1	vc		F4	-3	2/2	4	0	train	agree		0:52/0.5 0:60/0.5 0.5:52/0.5 0.5:60/0.5 1:52/0.5 1:60/0.5 1.5:52/0.5 1.5:60/0.5 2:52/0.5 2:60/0.5 2.5:52/0.5 2.5:60/0.5 3:52/0.5 3:60/0.5 3.5:52/0.5 3.5:60/0.5	flagged by a proofreader
 hay-pfs/p-007/y1/t19/b04	hay-pfs	p-007	1	19	4	1	cb		F4	-3	2/2	4	0	train	agree		0:48/0.5 0.5:48/0.5 1:48/0.5 1.5:48/0.5 2:48/0.5 2.5:48/0.5 3:48/0.5 3.5:48/0.5	flagged by a proofreader
@@ -62,8 +56,6 @@ hay-pfs/p-007/y1/t19/b07	hay-pfs	p-007	1	19	7	1	cb		F4	-3	2/2	4	0	train	agree		0
 hay-pfs/p-007/y2/t01/b07	hay-pfs	p-007	2	1	7	1	vl1		G2	-3	2/2	4	0	train	agree		0:55/1 0:64/1 0:72/1	flagged by a proofreader
 hay-pfs/p-007/y2/t02/b07	hay-pfs	p-007	2	2	7	1	vl2		G2	-3	2/2	4	0	train	agree		0:55/1 0:64/1 0:72/1	flagged by a proofreader
 hay-pfs/p-007/y2/t03/b07	hay-pfs	p-007	2	3	7	1	vla		C3	-3	2/2	4	0	train	agree		0:55/1 0:64/1	flagged by a proofreader
-hay-pfs/p-007/y2/t04/b02	hay-pfs	p-007	2	4	2	1	Uriel		G2	-3	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
-hay-pfs/p-007/y2/t04/b03	hay-pfs	p-007	2	4	3	1	Uriel		G2	-3	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-007/y2/t04/b07	hay-pfs	p-007	2	4	7	1	Uriel		G2	-3	2/2	4	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-007/y2/t05/b07	hay-pfs	p-007	2	5	7	1	vc+cb		F4	-3	2/2	4	0	train	agree		0:48/1	flagged by a proofreader
 hay-pfs/p-008/y1/t01/b03	hay-pfs	p-008	1	1	3	2	fl		G2	3	2/2	4	0	train	fix:third		0:81/2 2:81/0.5 2.5:80/0.5 3:83/0.5 3.5:86/0.5	flagged by a proofreader
@@ -84,20 +76,17 @@ hay-pfs/p-010/y1/t09/b07	hay-pfs	p-010	1	9	7	2	vc+cb		F4	3	2/2	4	0	train	judged:
 hay-pfs/p-010/y1/t09/b08	hay-pfs	p-010	1	9	8	2	vc+cb		F4	3	2/2	4	0	train	agree		0:52/1 0:62/0.5 0.5:59/0.5 1:59/0.5 1.5:59/0.5 2:56/1 2:59/0.5 2.5:56/0.5 3:56/0.5 3.5:56/0.5	flagged by a proofreader
 hay-pfs/p-011/y1/t02/b08	hay-pfs	p-011	1	2	8	2	ob		G2	3	2/2	4	0	train	agree_readers		0:67/0.5 0.5:77/0.5 1:74/0.5 1.5:71/0.5 2:67/0.5 2.5:69/0.5 2.5:70/0.5 3:67/0.5 3:72/0.5 3.5:65/0.5 3.5:74/0.5	fix not independently confirmed
 hay-pfs/p-012/y1/t03/b07	hay-pfs	p-012	1	3	7	2	fag		F4	3	2/2	4	0	train	judged:corrected		0:43/1 0:67/1	flagged by a proofreader
-hay-pfs/p-012/y1/t09/b02	hay-pfs	p-012	1	9	2	2	vc+cb		F4	3	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-012/y1/t09/b04	hay-pfs	p-012	1	9	4	2	vc+cb		F4	3	2/2	4	0	train	agree		0:43/2 0:59/2 2:60/1 3:63/1	flagged by a proofreader
 hay-pfs/p-012/y1/t09/b05	hay-pfs	p-012	1	9	5	2	vc+cb		F4	3	2/2	4	0	train	agree		0:43/2 0:67/1	flagged by a proofreader
 hay-pfs/p-013/y1/t03/b05	hay-pfs	p-013	1	3	5	2	fag		F4	3	2/2	4	1	train	agree		0:67/1 1:64/1 2:61/1 3:57/1	flagged by a proofreader
 hay-pfs/p-014/y1/t02/b06	hay-pfs	p-014	1	2	6	2	ob		G2	3	2/2	4	0	train	agree		0:76/1 0:76/2 3:72/1 3:81/1	flagged by a proofreader
 hay-pfs/p-014/y1/t05/b01	hay-pfs	p-014	1	5	1	2	trb		C3	3	2/2	4	0	train	judged:third		0:57/4 0:67/2 2:64/2	flagged by a proofreader
 hay-pfs/p-014/y1/t15/b02	hay-pfs	p-014	1	15	2	2	vc+cb		F4	3	2/2	4	0	train	agree		0:53/1 1:50/1 2:62/2~ 3:50/1	flagged by a proofreader
-hay-pfs/p-015/y1/t02/b04	hay-pfs	p-015	1	2	4	2	ob		G2	3	2/2	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-015/y1/t07/b07	hay-pfs	p-015	1	7	7	2	vl1		G2	3	2/2	4	0	train	judged:corrected		0:76/0.5 0.5:74/0.5 1:78/0.5 1.5:76/0.5 2:74/1 3:73/0.5 3.5:71/0.5	flagged by a proofreader
 hay-pfs/p-016/y1/t01/b06	hay-pfs	p-016	1	1	6	2	fl		G2	3	2/2	4	0	train	agree		1:78/0.5 1.5:76/0.25 1.75:78/0.25 2:74/1 3:71/1	flagged by a proofreader
 hay-pfs/p-016/y1/t07/b06	hay-pfs	p-016	1	7	6	2	vl1		G2	3	2/2	4	0	train	judged:corrected		1:78/0.5 1.5:76/0.25 1.75:78/0.25 2:74/1 3:71/1	flagged by a proofreader
 hay-pfs/p-017/y1/t01/b07	hay-pfs	p-017	1	1	7	2	fl		G2	3	2/2	4	0	train	agree_regrouped		1:78/0.5 1.5:76/0.25 1.75:78/0.25 2:74/1 3:71/1	flagged by a proofreader
 hay-pfs/p-017/y1/t03/b07	hay-pfs	p-017	1	3	7	2	vl1		G2	3	2/2	4	0	train	agree_regrouped		1:78/0.5 1.5:76/0.25 1.75:78/0.25 2:74/1 3:71/1	flagged by a proofreader
-hay-pfs/p-018/y1/t02/b05	hay-pfs	p-018	1	2	5	2	ob		G2	3	2/2	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-018/y1/t05/b03	hay-pfs	p-018	1	5	3	2	trb		C3	3	2/2	4	0	train	agree		0:64/1 0:68/1 3:63/1 3:69/1	flagged by a proofreader
 hay-pfs/p-019/y1/t01/b07	hay-pfs	p-019	1	1	7	2	fl		G2	3	2/2	4	0	train	judged:corrected		1:78/0.5 1.5:76/0.25 1.75:78/0.25 2:74/1 3:71/1	flagged by a proofreader
 hay-pfs/p-019/y1/t07/b07	hay-pfs	p-019	1	7	7	2	vl1		G2	3	2/2	4	0	train	agree		1:78/0.5 1.5:76/0.25 1.75:78/0.25 2:74/1 3:71/1	flagged by a proofreader
@@ -110,16 +99,12 @@ hay-pfs/p-022/y2/t11/b04	hay-pfs	p-022	2	11	4	3	vc+cb		F4	0	4/4	4	0	train	agree	
 hay-pfs/p-023/y1/t10/b01	hay-pfs	p-023	1	10	1	3	vc+cb		F4	0	4/4	4	0	train	agree_regrouped		0:53/1 1:61/2 3:58/1	flagged by a proofreader
 hay-pfs/p-023/y1/t10/b03	hay-pfs	p-023	1	10	3	3	vc+cb		F4	0	4/4	4	0	train	judged:corrected		0:53/1 1:61/2 3:58/1	flagged by a proofreader
 hay-pfs/p-023/y2/t04/b01	hay-pfs	p-023	2	4	1	3	fag		C4	0	4/4	4	1	train	agree_readers		R	flagged by a proofreader
-hay-pfs/p-023/y2/t09/b01	hay-pfs	p-023	2	9	1	3	Raphael		F4	0	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-024/y1/t03/b04	hay-pfs	p-024	1	3	4	3	cl	in c	G2	0	4/4	4	0	train	agree		0:67/0.5 0.5:67/1 1.5:67/1 2:67/0.5 2.5:67/1 2.5:71/0.25 2.75:74/0.25 3:77/0.25 3.25:74/0.25 3.5:67/0.5 3.5:71/0.25 3.75:67/0.25	fix not independently confirmed
 hay-pfs/p-025/y1/t02/b03	hay-pfs	p-025	1	2	3	3	ob		G2	0	4/4	4	0	train	judged:third		0:70/1 0:79/1	flagged by a proofreader
 hay-pfs/p-025/y1/t10/b04	hay-pfs	p-025	1	10	4	3	vc+cb		F4	0	4/4	4	0	train	agree		0:53/1 0:65/0.5 1:65/0.5 2:65/0.5 3:65/0.5	flagged by a proofreader
 hay-pfs/p-025/y2/t10/b02	hay-pfs	p-025	2	10	2	3	vc+cb		F4	0	4/4	4	0	train	agree		0:53/1 0:65/0.5 1:65/0.5 2:65/0.5 3:65/0.5	flagged by a proofreader
 hay-pfs/p-026/y2/t04/b06	hay-pfs	p-026	2	4	6	3	Raphael		F4	0	4/4	4	0	train	judged:corrected		0:59/0.5 0.5:59/0.5 1:59/0.5 1.5:59/0.25 1.5:60/0.5 1.75:60/0.25 2:55/1	flagged by a proofreader
 hay-pfs/p-027/y1/t13/b04	hay-pfs	p-027	1	13	4	4	Gabriel		G2	0	4/4	4	0	train	agree_readers		3:67/0.5	fix not independently confirmed
-hay-pfs/p-030/y1/t03/b01	hay-pfs	p-030	1	3	1	4	cl	in c	G2	0	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
-hay-pfs/p-031/y1/t11/b03	hay-pfs	p-031	1	11	3	4	vl2		G2	0	4/4	4	0	train	judged:second			under review: may lack a note of a head with two stems
-hay-pfs/p-031/y1/t11/b04	hay-pfs	p-031	1	11	4	4	vl2		G2	0	4/4	4	0	train	judged:second			under review: may lack a note of a head with two stems
 hay-pfs/p-033/y1/t01/b04	hay-pfs	p-033	1	1	4	4	fl		G2	0	4/4	4	0	train	agree		3.5:67/0.5	flagged by a proofreader
 hay-pfs/p-033/y1/t02/b04	hay-pfs	p-033	1	2	4	4	ob		G2	0	4/4	4	0	train	agree		3.5:67/0.5	flagged by a proofreader
 hay-pfs/p-033/y1/t03/b04	hay-pfs	p-033	1	3	4	4	cl	in c	G2	0	4/4	4	0	train	agree		3.5:67/0.5	flagged by a proofreader
@@ -130,7 +115,6 @@ hay-pfs/p-037/y2/t02/b01	hay-pfs	p-037	2	2	1	5	cemb		G2	0	4/4	4	0	train	fix:thir
 hay-pfs/p-037/y2/t02/b02	hay-pfs	p-037	2	2	2	5	cemb		G2	0	4/4	4	0	train	judged:corrected		0:60/2 0:67/2 0:70/2 2:60/2 2:65/2 2:69/2	flagged by a proofreader
 hay-pfs/p-037/y3/t01/b03	hay-pfs	p-037	3	1	3	5	Raphael		F4	0	4/4	4	0	train	agree_readers		0:55/1 1:57/0.5 1.5:57/0.5 3:53/0.5 3.5:55/0.5	fix not independently confirmed
 hay-pfs/p-037/y4/t01/b01	hay-pfs	p-037	4	1	1	5	Raphael		F4	0	4/4	4	0	train	judged:third		0:57/0.25 0:57/0.5 0.25:57/0.25 0.5:57/0.25 0.75:55/0.25 1:57/0.5 1.5:57/0.5 2:60/1 3:57/0.5 3.5:53/0.5	flagged by a proofreader
-hay-pfs/p-037/y4/t01/b03	hay-pfs	p-037	4	1	3	5	Raphael		F4	0	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-037/y4/t02/b01	hay-pfs	p-037	4	2	1	5	cemb		G2	0	4/4	4	0	train	agree		0:60/1 0:65/1 0:69/1 1:60/3 1:65/3 1:69/3	flagged by a proofreader
 hay-pfs/p-037/y4/t03/b03	hay-pfs	p-037	4	3	3	5	vc+cb		F4	0	4/4	4	0	train	open:third		0:51/2	fix not independently confirmed
 hay-pfs/p-037/y5/t02/b04	hay-pfs	p-037	5	2	4	6	ob		G2	-1	4/4	4	0	train	agree_regrouped		0:73/4 0:76/4	fix not independently confirmed
@@ -154,7 +138,6 @@ hay-pfs/p-041/y2/t02/b01	hay-pfs	p-041	2	2	1	6	ob		G2	-1	4/4	4	0	train	agree		0:
 hay-pfs/p-041/y2/t09/b02	hay-pfs	p-041	2	9	2	6	Raphael		F4	-1	4/4	4	0	train	agree		0:57/1 1:53/1 3:55/1	fix not independently confirmed
 hay-pfs/p-042/y1/t02/b04	hay-pfs	p-042	1	2	4	6	ob		G2	-1	4/4	4	0	train	agree		1:77/2 3:76/1	fix not independently confirmed
 hay-pfs/p-042/y1/t02/b06	hay-pfs	p-042	1	2	6	6	ob		G2	-1	4/4	4	0	train	agree		0:77/1 0:81/1 1:77/2 3:76/1	fix not independently confirmed
-hay-pfs/p-043/y1/t08/b01	hay-pfs	p-043	1	8	1	6	Raphael		F4	-1	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-043/y1/t09/b01	hay-pfs	p-043	1	9	1	6	vc		F4	-1	4/4	4	1	train	judged:corrected		0:55/1 1:67/2 3:65/1~	flagged by a proofreader
 hay-pfs/p-043/y1/t09/b03	hay-pfs	p-043	1	9	3	6	vc		F4	-1	4/4	4	1	train	agree		0:60/2 2:53/2	flagged by a proofreader
 hay-pfs/p-044/y1/t08/b04	hay-pfs	p-044	1	8	4	6	Raphael		F4	-1	4/4	4	0	train	agree		0:57/4~	flagged by a proofreader
@@ -304,12 +287,6 @@ hay-pfs/p-054/y1/t14/b03	hay-pfs	p-054	1	14	3	10	T		C4	2	4/4	4	0	train	agree		0:
 hay-pfs/p-054/y1/t15/b02	hay-pfs	p-054	1	15	2	10	B		F4	2	4/4	4	0	train	fix:third		0.5:57/0.5 1:61/0.5 1.5:57/0.5 2:62/0.5 2.5:62/0.5	flagged by a proofreader
 hay-pfs/p-054/y1/t15/b03	hay-pfs	p-054	1	15	3	10	B		F4	2	4/4	4	0	train	agree		0:62/1 0.5:62/0.5 1:62/0.5 1.5:62/0.5 2:62/1.5 3.5:62/0.5	flagged by a proofreader
 hay-pfs/p-055/y1/t01/b02	hay-pfs	p-055	1	1	2	10	fl		G2	2	4/4	4	0	train	agree		0:86/0.5 1:86/0.5 2:86/0.5 2.5:79/1 3.5:78/0.5	flagged by a proofreader
-hay-pfs/p-055/y1/t01/b04	hay-pfs	p-055	1	1	4	10	fl		G2	2	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
-hay-pfs/p-055/y1/t01/b05	hay-pfs	p-055	1	1	5	10	fl		G2	2	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
-hay-pfs/p-055/y1/t02/b04	hay-pfs	p-055	1	2	4	10	ob		G2	2	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
-hay-pfs/p-055/y1/t02/b05	hay-pfs	p-055	1	2	5	10	ob		G2	2	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
-hay-pfs/p-055/y1/t07/b05	hay-pfs	p-055	1	7	5	10	trb		C3	2	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
-hay-pfs/p-055/y1/t13/b01	hay-pfs	p-055	1	13	1	10	A		G2	2	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-058/y1/t16/b01	hay-pfs	p-058	1	16	1	10	vc+cb		C4	2	4/4	4	1	train	agree		0:62/0.75 0.75:61/0.125 0.875:62/0.125 1:61/0.5 1.5:57/0.5 2:59/0.5 2.5:61/0.25 2.75:62/0.25 3:64/0.5 3.5:52/0.5	flagged by a proofreader
 hay-pfs/p-059/y1/t10/b03	hay-pfs	p-059	1	10	3	10	vl2		G2	2	4/4	4	0	train	agree		0:71/0.75 0.75:72/0.125 0.875:71/0.125 1:69/0.5 1.5:67/0.5 2:66/0.5 2.5:71/1 3.5:71/0.5	flagged by a proofreader
 hay-pfs/p-060/y1/t02/b01	hay-pfs	p-060	1	2	1	10	ob		G2	2	4/4	4	0	train	agree		0:72/0.5 0.5:71/0.25 0.75:69/0.25 1:71/1	flagged by a proofreader
@@ -321,7 +298,6 @@ hay-pfs/p-061/y1/t16/b04	hay-pfs	p-061	1	16	4	10	vc+cb		C4	2	4/4	4	1	train	judge
 hay-pfs/p-063/y1/t01/b02	hay-pfs	p-063	1	1	2	10	vl1		G2	2	4/4	4	0	train	agree		0:78/0.5 0.5:74/0.5 1:71/0.5 1.5:73/0.25 1.75:75/0.25 2:76/0.25 2.25:83/0.25 2.5:83/0.25 2.75:81/0.25 3:79/0.25 3.25:78/0.25 3.5:76/0.25 3.75:74/0.25	flagged by a proofreader
 hay-pfs/p-063/y1/t06/b01	hay-pfs	p-063	1	6	1	10	T		C4	2	4/4	4	0	train	judged:corrected		0:62/1 1:62/0.5 1.5:59/0.5 2:55/0.5 2.5:64/0.5 3:64/0.5 3.5:62/0.5	fix not independently confirmed
 hay-pfs/p-063/y3/t01/b01	hay-pfs	p-063	3	1	1	10	S		G2	2	4/4	4	0	train	agree_readers		0:68/1.5 1:68/0.5 1.5:68/0.5 2:69/1 3:69/0.5 3.5:71/0.25 3.75:73/0.25	fix not independently confirmed
-hay-pfs/p-065/y1/t02/b04	hay-pfs	p-065	1	2	4	10	ob		G2	2	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-067/y2/t01/b04	hay-pfs	p-067	2	1	4	11	Uriel		G2	0	4/4	4	0	test-ho	judged:corrected		0:74/0.5 0:74/1 0.5:74/0.5 1.5:74/0.5 2:74/0.75 2:74/1 2.75:69/0.25 3:69/0.5 3.5:71/0.5	flagged by a proofreader
 hay-pfs/p-067/y4/t03/b05	hay-pfs	p-067	4	3	5	12	fag		F4	2	4/4	4	1	train	fix:third		2:62/2	flagged by a proofreader
 hay-pfs/p-067/y4/t03/b09	hay-pfs	p-067	4	3	9	12	fag		F4	2	4/4	4	1	train	agree		0:55/2 2:57/2	flagged by a proofreader
@@ -336,9 +312,7 @@ hay-pfs/p-068/y1/t07/b04	hay-pfs	p-068	1	7	4	12	timp	in d a	F4	0	4/4	4	0	train	a
 hay-pfs/p-068/y1/t08/b04	hay-pfs	p-068	1	8	4	12	vl1		G2	2	4/4	4	0	train	judged:corrected		0:85/1 2:69/1 2:81/1 3.75:69/0.25 3.75:81/0.25	flagged by a proofreader
 hay-pfs/p-068/y1/t09/b04	hay-pfs	p-068	1	9	4	12	vl2		G2	2	4/4	4	0	train	agree_readers		0:69/1 0:76/1 2:64/1 2:73/1 3.75:64/0.25 3.75:73/0.25	flagged by a proofreader
 hay-pfs/p-068/y1/t10/b04	hay-pfs	p-068	1	10	4	12	vla		C3	2	4/4	4	0	train	agree		0:57/1 2:57/1 3.75:57/0.25	flagged by a proofreader
-hay-pfs/p-068/y1/t11/b05	hay-pfs	p-068	1	11	5	12	Uriel		G2	2	4/4	4	0	train	fix:third			under review: may lack a note of a head with two stems
 hay-pfs/p-068/y1/t12/b04	hay-pfs	p-068	1	12	4	12	vc+cb		F4	2	4/4	4	0	train	judged:corrected		0:45/1 2:45/1 3.75:45/0.25	flagged by a proofreader
-hay-pfs/p-068/y1/t12/b07	hay-pfs	p-068	1	12	7	12	vc+cb		F4	2	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-068/y2/t01/b06	hay-pfs	p-068	2	1	6	12	fl		G2	2	4/4	4	0	train	agree		2.75:83/0.25 3:83/0.75 3.75:83/0.25	flagged by a proofreader
 hay-pfs/p-068/y2/t02/b06	hay-pfs	p-068	2	2	6	12	ob		G2	2	4/4	4	0	train	judged:corrected		2.75:74/0.25 2.75:83/0.25 3:74/0.75 3:83/0.75 3.75:74/0.25 3.75:83/0.25	flagged by a proofreader
 hay-pfs/p-068/y2/t03/b06	hay-pfs	p-068	2	3	6	12	fag		F4	2	4/4	4	0	train	agree_readers		2.75:55/0.25 3:55/0.75 3.75:55/0.25	flagged by a proofreader
@@ -360,7 +334,6 @@ hay-pfs/p-069/y3/t03/b07	hay-pfs	p-069	3	3	7	12	vla		C3	2	4/4	4	0	train	agree		1
 hay-pfs/p-069/y3/t03/b08	hay-pfs	p-069	3	3	8	12	vla		C3	2	4/4	4	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-069/y3/t04/b08	hay-pfs	p-069	3	4	8	12	Uriel		G2	2	4/4	4	0	train	agree_readers		0:72/1 0.5:72/0.5 1:67/1	flagged by a proofreader
 hay-pfs/p-069/y3/t05/b08	hay-pfs	p-069	3	5	8	12	vc+cb		F4	2	4/4	4	0	train	agree		R	flagged by a proofreader
-hay-pfs/p-070/y1/t18/b09	hay-pfs	p-070	1	18	9	13	B		F4	0	2/2	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-073/y1/t02/b07	hay-pfs	p-073	1	2	7	13	ob		G2	0	2/2	4	0	train	agree		0:79/3 3:77/1	fix not independently confirmed
 hay-pfs/p-074/y1/t02/b02	hay-pfs	p-074	1	2	2	13	ob		G2	0	2/2	4	0	train	agree		0:76/3 3:74/1	fix not independently confirmed
 hay-pfs/p-074/y1/t02/b03	hay-pfs	p-074	1	2	3	13	ob		G2	0	2/2	4	0	train	agree		0:72/3 3:73/1	fix not independently confirmed
@@ -368,16 +341,18 @@ hay-pfs/p-080/y1/t09/b07	hay-pfs	p-080	1	9	7	13	vl1		G2	0	2/2	4	0	train	agree		0
 hay-pfs/p-081/y1/t17/b06	hay-pfs	p-081	1	17	6	13	vc+cb		F4	0	2/2	4	0	train	agree_readers		0:57/3 3:55/1	flagged by a proofreader
 hay-pfs/p-082/y1/t01/b08	hay-pfs	p-082	1	1	8	13	fl		G2	0	2/2	4	0	train	agree		0:76/1 1:88/2 3:88/1	fix not independently confirmed
 hay-pfs/p-082/y1/t03/b08	hay-pfs	p-082	1	3	8	13	fag		F4	0	2/2	4	0	train	agree		0:60/1 3:64/1	fix not independently confirmed
-hay-pfs/p-082/y1/t16/b01	hay-pfs	p-082	1	16	1	13	vc+cb		F4	0	2/2	4	0	train	agree			under review: may lack a note of a head with two stems
-hay-pfs/p-083/y1/t02/b03	hay-pfs	p-083	1	2	3	13	ob		G2	0	2/2	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-083/y1/t03/b08	hay-pfs	p-083	1	3	8	13	fag		F4	0	2/2	4	0	train	agree		0:50/2 2:62/2	fix not independently confirmed
 hay-pfs/p-087/y1/t15/b04	hay-pfs	p-087	1	15	4	13	B		F4	0	2/2	4	0	train	agree		0:55/4	fix not independently confirmed
 hay-pfs/p-089/y1/t14/b07	hay-pfs	p-089	1	14	7	13	T		C4	0	2/2	4	0	train	agree		0:61/4~	fix not independently confirmed
 hay-pfs/p-089/y1/t14/b08	hay-pfs	p-089	1	14	8	13	T		C4	0	2/2	4	0	train	judged:corrected		0:61/2 0:61/4 2:61/2	flagged by a proofreader
 hay-pfs/p-089/y1/t15/b08	hay-pfs	p-089	1	15	8	13	B		F4	0	2/2	4	0	train	agree		0:58/2 2:58/2	flagged by a proofreader
-hay-pfs/p-090/y1/t08/b04	hay-pfs	p-090	1	8	4	13	trb3+cfag		F4	0	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
-hay-pfs/p-090/y1/t14/b03	hay-pfs	p-090	1	14	3	13	T		C3	0	2/2	4	0	train	agree		0:71/4	fix not independently confirmed
-hay-pfs/p-090/y1/t14/b07	hay-pfs	p-090	1	14	7	13	T		C3	0	2/2	4	0	train	judged:corrected		0:66/4	fix not independently confirmed
+hay-pfs/p-090/y1/t14/b01	hay-pfs	p-090	1	14	1	13	T		C3	0	2/2	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
+hay-pfs/p-090/y1/t14/b02	hay-pfs	p-090	1	14	2	13	T		C3	0	2/2	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
+hay-pfs/p-090/y1/t14/b03	hay-pfs	p-090	1	14	3	13	T		C3	0	2/2	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
+hay-pfs/p-090/y1/t14/b04	hay-pfs	p-090	1	14	4	13	T		C3	0	2/2	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
+hay-pfs/p-090/y1/t14/b05	hay-pfs	p-090	1	14	5	13	T		C3	0	2/2	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
+hay-pfs/p-090/y1/t14/b06	hay-pfs	p-090	1	14	6	13	T		C3	0	2/2	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
+hay-pfs/p-090/y1/t14/b07	hay-pfs	p-090	1	14	7	13	T		C3	0	2/2	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
 hay-pfs/p-091/y1/t01/b04	hay-pfs	p-091	1	1	4	13	fl		G2	0	2/2	4	0	train	fix:third		0:84/4	flagged by a proofreader
 hay-pfs/p-091/y1/t14/b01	hay-pfs	p-091	1	14	1	13	T		C4	0	2/2	4	0	train	agree_readers		0:63/2 2:60/2	flagged by a proofreader
 hay-pfs/p-092/y3/t04/b01	hay-pfs	p-092	3	4	1	14	Gabriel		G2	0	4/4	4	0	train	judged:third		0:69/0.5 0:69/1 0.5:69/0.5 1.5:72/0.5 2:69/0.5 2:69/1 2.5:69/0.5 3.5:69/0.5	flagged by a proofreader
@@ -389,7 +364,6 @@ hay-pfs/p-093/y2/t05/b06	hay-pfs	p-093	2	5	6	15	vl1		G2	-1	2/2	4	0	train	agree		
 hay-pfs/p-093/y2/t05/b07	hay-pfs	p-093	2	5	7	15	vl1		G2	-1	2/2	4	0	train	agree		0:79/0.5 1:81/0.5 2:82/1 3.75:79/0.25	flagged by a proofreader
 hay-pfs/p-093/y2/t06/b06	hay-pfs	p-093	2	6	6	15	vl2		G2	-1	2/2	4	0	train	agree		0:69/0.5 1:64/0.5 2:65/1 3.75:77/0.25	flagged by a proofreader
 hay-pfs/p-094/y1/t01/b01	hay-pfs	p-094	1	1	1	15	fl		G2	-1	2/2	4	0	train	agree		0:76/1 0:84/4~ 1:77/2 3:77/1	flagged by a proofreader
-hay-pfs/p-094/y2/t01/b05	hay-pfs	p-094	2	1	5	15	fl		G2	-1	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-094/y2/t03/b01	hay-pfs	p-094	2	3	1	15	fag		C4	-1	2/2	4	1	train	agree		R	flagged by a proofreader
 hay-pfs/p-095/y1/t01/b07	hay-pfs	p-095	1	1	7	15	fl		G2	-1	2/2	4	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-095/y1/t02/b07	hay-pfs	p-095	1	2	7	15	cl	in b	G2	1	2/2	4	0	train	agree		R	flagged by a proofreader
@@ -413,7 +387,6 @@ hay-pfs/p-096/y3/t02/b07	hay-pfs	p-096	3	2	7	15	vl1		G2	-1	2/2	4	0	train	agree		
 hay-pfs/p-097/y1/t02/b03	hay-pfs	p-097	1	2	3	15	fag		F4	-1	2/2	4	1	train	agree_regrouped		R	flagged by a proofreader
 hay-pfs/p-097/y1/t02/b04	hay-pfs	p-097	1	2	4	15	fag		F4	-1	2/2	4	1	train	agree_readers		0:60/0.5 0.5:55/0.5 1:52/0.5 1.5:55/0.5 2:58/0.5 2.5:55/0.5 3:64/0.5 3.5:60/0.5	fix not independently confirmed
 hay-pfs/p-097/y1/t05/b07	hay-pfs	p-097	1	5	7	15	vla		C3	-1	2/2	4	0	train	agree		0:59/4	flagged by a proofreader
-hay-pfs/p-097/y1/t06/b07	hay-pfs	p-097	1	6	7	15	Gabriel		G2	-1	2/2	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-097/y3/t01/b02	hay-pfs	p-097	3	1	2	15	cl	in b	G2	1	2/2	4	0	train	agree		0:78/1	flagged by a proofreader
 hay-pfs/p-097/y3/t02/b05	hay-pfs	p-097	3	2	5	15	fag		F4	-1	2/2	4	1	train	judged:corrected		0:55/0.5 0:58/0.5 1:55/0.25 1:58/0.25 1.25:54/0.25 1.25:57/0.25 1.5:55/0.25 1.5:58/0.25 1.75:54/0.25 1.75:57/0.25 2:55/0.5 2:58/0.5	fix not independently confirmed
 hay-pfs/p-097/y3/t02/b06	hay-pfs	p-097	3	2	6	15	fag		F4	-1	2/2	4	1	train	judged:corrected		3:58/1 3:62/1	fix not independently confirmed
@@ -434,7 +407,6 @@ hay-pfs/p-100/y2/t01/b01	hay-pfs	p-100	2	1	1	15	fl		G2	-1	2/2	4	0	train	judged:c
 hay-pfs/p-100/y2/t02/b01	hay-pfs	p-100	2	2	1	15	cl	in b	G2	1	2/2	4	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-100/y2/t03/b01	hay-pfs	p-100	2	3	1	15	cor	in f	G2	0	2/2	4	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-100/y3/t01/b06	hay-pfs	p-100	3	1	6	15	fl		G2	-1	2/2	4	0	train	agree		3:82/0.5 3.5:81/0.25 3.75:82/0.25	flagged by a proofreader
-hay-pfs/p-100/y3/t05/b06	hay-pfs	p-100	3	5	6	15	Gabriel		G2	-1	2/2	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-100/y3/t06/b06	hay-pfs	p-100	3	6	6	15	vc+cb		C4	-1	2/2	4	1	train	agree		0:52/1	flagged by a proofreader
 hay-pfs/p-101/y2/t03/b01	hay-pfs	p-101	2	3	1	15	vl1		G2	-1	2/2	4	0	train	agree		0:74/0.5 0.5:70/0.5 1:75/0.5 1.5:74/0.5 2:72/0.5 2.5:70/0.5 3:69/0.5 3.5:67/0.5	flagged by a proofreader
 hay-pfs/p-101/y2/t03/b03	hay-pfs	p-101	2	3	3	15	vl1		G2	-1	2/2	4	0	train	fix:third		0:70/0.5 0.5:69/0.5 1:70/0.5 1.5:72/0.5 2:74/1 3:74/1	flagged by a proofreader
@@ -448,16 +420,11 @@ hay-pfs/p-103/y2/t02/b02	hay-pfs	p-103	2	2	2	16	vla		C3	0	4/4	4	0	train	agree		R
 hay-pfs/p-103/y2/t05/b04	hay-pfs	p-103	2	5	4	16	Raphael		F4	0	4/4	4	0	train	judged:third		0:53/0.5 0:53/1 0.5:50/0.5 3.5:57/0.5	flagged by a proofreader
 hay-pfs/p-103/y3/t03/b04	hay-pfs	p-103	3	3	4	16	vc		F4	0	4/4	4	0	train	judged:corrected		0:60/0.5 0.5:60/1 1.5:58/0.5 2:57/1 2.5:60/1 3.5:61/0.5	fix not independently confirmed
 hay-pfs/p-104/y1/t01/b02	hay-pfs	p-104	1	1	2	16	vla		C3	0	4/4	4	0	train	agree_readers		0:67/0.5 0.5:62/0.5 1:67/1 2:67/0.5 2.5:69/0.375 2.875:70/0.125 3:69/0.5 3.5:67/0.5	fix not independently confirmed
-hay-pfs/p-104/y1/t05/b03	hay-pfs	p-104	1	5	3	16	Raphael		F4	0	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-104/y2/t01/b02	hay-pfs	p-104	2	1	2	16	vla		C3	0	4/4	4	0	train	judged:corrected		0:71/0.75 0.75:69/0.25 1:67/0.5 1.5:62/0.5 2:67/1 3:65/1	flagged by a proofreader
-hay-pfs/p-104/y4/t01/b02	hay-pfs	p-104	4	1	2	17	Raphael		F4	0	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-105/y2/t04/b07	hay-pfs	p-105	2	4	7	18	cor	in a	G2	0	2/4	2	1	train	agree		R	flagged by a proofreader
-hay-pfs/p-106/y3/t04/b02	hay-pfs	p-106	3	4	2	18	Gabriel		G2	3	2/4	2	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-107/y1/t01/b05	hay-pfs	p-107	1	1	5	18	fag		F4	3	2/4	2	0	train	agree		0:52/0.25 0.25:56/0.25 0.5:59/0.25 0.75:64/0.25 1:63/0.75 1.75:64/0.125 1.875:66/0.125	flagged by a proofreader
 hay-pfs/p-107/y2/t06/b03	hay-pfs	p-107	2	6	3	18	Gabriel		G2	3	2/4	2	0	train	agree		0:76/1 1:75/0.25 1.25:73/0.25 1.5:71/0.25 1.75:69/0.25	fix not independently confirmed
 hay-pfs/p-107/y3/t02/b01	hay-pfs	p-107	3	2	1	18	vl1		G2	3	2/4	2	0	train	agree		0.5:78/0.125 0.625:77/0.125 0.75:78/0.125 0.875:80/0.125 1:78/0.5	flagged by a proofreader
-hay-pfs/p-108/y1/t05/b07	hay-pfs	p-108	1	5	7	18	Uriel		G2	3	2/4	2	0	train	agree			under review: may lack a note of a head with two stems
-hay-pfs/p-108/y1/t05/b08	hay-pfs	p-108	1	5	8	18	Uriel		G2	3	2/4	2	0	train	fix:third			under review: may lack a note of a head with two stems
 hay-pfs/p-108/y2/t07/b04	hay-pfs	p-108	2	7	4	18	Uriel		G2	3	2/4	2	0	train	agree		0:71/0.5 0.5:71/0.5 1:71/0.5 1.5:73/0.25 1.75:75/0.25	flagged by a proofreader
 hay-pfs/p-109/y2/t03/b04	hay-pfs	p-109	2	3	4	18	vla		C3	3	2/4	2	0	train	judged:corrected		0:57/1 1.375:55/0.125 1.5:55/0.25 1.75:54/0.125 1.875:55/0.125	flagged by a proofreader
 hay-pfs/p-109/y2/t03/b05	hay-pfs	p-109	2	3	5	18	vla		C3	3	2/4	2	0	train	agree		0:54/0.5 0.5:66/0.5 1.375:54/0.125 1.5:55/0.125 1.625:54/0.125 1.75:55/0.125 1.875:54/0.125	flagged by a proofreader
@@ -490,7 +457,6 @@ hay-pfs/p-111/y1/t04/b09	hay-pfs	p-111	1	4	9	18	vl1		G2	3	2/4	2	0	train	agree		0
 hay-pfs/p-112/y1/t01/b03	hay-pfs	p-112	1	1	3	19	fl		G2	3	4/4	4	0	train	agree		0:76/0.5 0.5:69/0.5 1:73/0.5 1.5:76/0.5 2:79/2	fix not independently confirmed
 hay-pfs/p-112/y1/t12/b01	hay-pfs	p-112	1	12	1	19	Gabriel		G2	3	4/4	4	0	train	fix:third		0.5:64/0.5 1:69/0.5 1.5:73/0.5 2:76/2	flagged by a proofreader
 hay-pfs/p-115/y1/t01/b03	hay-pfs	p-115	1	1	3	19	fl		G2	3	4/4	4	0	train	agree		3:85/1	fix not independently confirmed
-hay-pfs/p-115/y1/t14/b02	hay-pfs	p-115	1	14	2	19	Raphael		F4	3	4/4	4	0	train	fix:third			under review: may lack a note of a head with two stems
 hay-pfs/p-115/y1/t15/b02	hay-pfs	p-115	1	15	2	19	S		G2	3	4/4	4	0	train	judged:corrected		0:80/0.5 0.5:80/0.5 1:78/0.5 1.5:76/0.5 2:74/1	fix not independently confirmed
 hay-pfs/p-115/y1/t18/b01	hay-pfs	p-115	1	18	1	19	B		F4	3	4/4	4	0	train	agree		0:57/2~ 2:57/1 3:45/0.5 3.5:49/0.5 4:52/0.5	fix not independently confirmed
 hay-pfs/p-116/y1/t13/b01	hay-pfs	p-116	1	13	1	19	Uriel		G2	3	4/4	4	0	train	judged:third		0:69/1.5 1.5:71/0.5 2:72/0.5 2.5:72/0.5 3:71/0.5 3.5:69/0.5	flagged by a proofreader
@@ -504,13 +470,11 @@ hay-pfs/p-121/y1/t07/b01	hay-pfs	p-121	1	7	1	19	trb		C3	3	4/4	4	0	train	judged:c
 hay-pfs/p-121/y1/t19/b01	hay-pfs	p-121	1	19	1	19	vc+cb		F4	3	4/4	4	0	train	agree		0:40/1 0:59/2~ 2:59/0.5 2.5:52/0.5 3:56/0.5 3.5:59/0.5	flagged by a proofreader
 hay-pfs/p-122/y1/t17/b01	hay-pfs	p-122	1	17	1	19	T		C3	3	4/4	4	0	train	judged:corrected		0:64/1 1:64/1 3:63/1	flagged by a proofreader
 hay-pfs/p-124/y1/t07/b04	hay-pfs	p-124	1	7	4	19	trb		C3	3	4/4	4	0	train	agree_readers		0:61/4 0:64/4	fix not independently confirmed
-hay-pfs/p-124/y1/t12/b02	hay-pfs	p-124	1	12	2	19	Gabriel		G2	3	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-124/y1/t19/b04	hay-pfs	p-124	1	19	4	19	vc+cb		F4	3	4/4	4	0	train	agree		0:45/1 2.5:49/0.5 3:52/0.5 3.5:57/0.5	flagged by a proofreader
 hay-pfs/p-125/y1/t01/b01	hay-pfs	p-125	1	1	1	19	fl		G2	3	4/4	4	0	train	fix:third		0:88/0.5 0.5:76/0.5 1:80/0.5 1.5:83/0.5 2:88/2	flagged by a proofreader
 hay-pfs/p-125/y1/t07/b01	hay-pfs	p-125	1	7	1	19	trb		C3	3	4/4	4	0	train	judged:corrected		0:62/4 0:64/4~	flagged by a proofreader
 hay-pfs/p-125/y1/t19/b01	hay-pfs	p-125	1	19	1	19	vc+cb		F4	3	4/4	4	0	train	agree		0:40/1 0:59/2~ 2:59/0.5 2.5:52/0.5 3:56/0.5 3.5:59/0.5	flagged by a proofreader
 hay-pfs/p-126/y1/t04/b04	hay-pfs	p-126	1	4	4	19	cor	in a	F4	0	4/4	4	1	train	agree		0:36/1 0:48/1	flagged by a proofreader
-hay-pfs/p-127/y1/t01/b03	hay-pfs	p-127	1	1	3	20	Raphael		F4	0	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-127/y2/t01/b02	hay-pfs	p-127	2	1	2	20	Raphael		F4	0	4/4	4	0	train	judged:third		0:54/0.75 0:54/1.5 0.75:54/0.25 1:52/0.5 1.5:54/0.5 1.5:54/0.5 2:50/1 2:50/1 3.5:57/0.5	flagged by a proofreader
 hay-pfs/p-127/y2/t01/b03	hay-pfs	p-127	2	1	3	20	Raphael		F4	0	4/4	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
 hay-pfs/p-128/y1/t03/b02	hay-pfs	p-128	1	3	2	21	vl1		G2	0	4/4	4	0	train	agree		0:86/1 2:56/1.5 3.5:55/0.25 3.75:56/0.25	flagged by a proofreader
@@ -589,11 +553,9 @@ hay-pfs/p-130/y1/t08/b06	hay-pfs	p-130	1	8	6	21	cb		F4	3	6/8	3	0	train	agree		1.
 hay-pfs/p-130/y2/t01/b01	hay-pfs	p-130	2	1	1	21	vl1		G2	3	6/8	3	0	train	agree		0:67/1.5	flagged by a proofreader
 hay-pfs/p-130/y2/t02/b01	hay-pfs	p-130	2	2	1	21	vl2		G2	3	6/8	3	0	train	agree		0:61/1.5	flagged by a proofreader
 hay-pfs/p-130/y2/t03/b01	hay-pfs	p-130	2	3	1	21	vla		C3	3	6/8	3	0	train	agree		0:64/1.5	flagged by a proofreader
-hay-pfs/p-130/y2/t04/b04	hay-pfs	p-130	2	4	4	21	Raphael		F4	3	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-130/y2/t05/b01	hay-pfs	p-130	2	5	1	21	vc		F4	3	6/8	3	0	train	agree		0:45/1.5	flagged by a proofreader
 hay-pfs/p-130/y2/t06/b01	hay-pfs	p-130	2	6	1	21	cb		F4	3	6/8	3	0	train	agree		0:45/1.5	flagged by a proofreader
 hay-pfs/p-130/y3/t05/b04	hay-pfs	p-130	3	5	4	21	vc		F4	3	4/4	4	0	train	agree		1:50/1 2:44/2	flagged by a proofreader
-hay-pfs/p-131/y2/t02/b04	hay-pfs	p-131	2	2	4	22	ob		G2	2	3/4	3	0	test-ho	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-131/y2/t03/b07	hay-pfs	p-131	2	3	7	22	fag		C4	2	3/4	3	1	test-ho	agree		R	flagged by a proofreader
 hay-pfs/p-131/y2/t06/b05	hay-pfs	p-131	2	6	5	22	clno	in d	G2	0	3/4	3	0	test-ho	agree		0:60/1 1.5:60/0.25 1.75:60/0.25 2:60/0.5 2.5:60/0.5	flagged by a proofreader
 hay-pfs/p-131/y2/t06/b06	hay-pfs	p-131	2	6	6	22	clno	in d	G2	0	3/4	3	0	test-ho	agree		0:60/1 1.5:60/0.25 1.75:60/0.25 2:60/0.5 2.5:60/0.5	flagged by a proofreader
@@ -647,18 +609,15 @@ hay-pfs/p-135/y1/t10/b04	hay-pfs	p-135	1	10	4	22	vla		C3	2	3/4	3	0	test-ho	agree
 hay-pfs/p-135/y1/t12/b04	hay-pfs	p-135	1	12	4	22	vc+cb		F4	2	3/4	3	0	test-ho	agree		R	flagged by a proofreader
 hay-pfs/p-135/y2/t09/b01	hay-pfs	p-135	2	9	1	22	vla		C3	2	3/4	3	0	test-ho	agree		2:64/1	flagged by a proofreader
 hay-pfs/p-135/y2/t10/b06	hay-pfs	p-135	2	10	6	22	Raphael		F4	2	3/4	3	0	test-ho	agree		2:57/1	flagged by a proofreader
-hay-pfs/p-136/y1/t10/b02	hay-pfs	p-136	1	10	2	22	Raphael		F4	2	3/4	3	0	test-ho	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-136/y1/t10/b06	hay-pfs	p-136	1	10	6	22	Raphael		F4	2	3/4	3	0	test-ho	agree_readers		0:62/2 0:62/3~ 2:62/1	flagged by a proofreader
 hay-pfs/p-136/y1/t11/b01	hay-pfs	p-136	1	11	1	22	vc+cb		F4	2	3/4	3	0	test-ho	agree		0:50/0.5 0.5:54/0.25 0.75:57/0.25 1:62/0.5 1.5:66/0.5	flagged by a proofreader
 hay-pfs/p-136/y2/t09/b06	hay-pfs	p-136	2	9	6	22	vla		C3	2	3/4	3	0	test-ho	agree		2:64/1	flagged by a proofreader
-hay-pfs/p-137/y3/t01/b01	hay-pfs	p-137	3	1	1	23	Uriel		G2	0	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-137/y3/t01/b02	hay-pfs	p-137	3	1	2	23	Uriel		G2	0	4/4	4	0	train	judged:third		1:69/0.5 1.5:71/0.5 2:73/0.5 2.5:73/0.25 2.5:73/0.5 2.75:73/0.25 3:76/0.5 3.5:69/0.25 3.5:69/0.5 3.75:69/0.25	flagged by a proofreader
 hay-pfs/p-137/y4/t01/b02	hay-pfs	p-137	4	1	2	23	Uriel		G2	0	4/4	4	0	train	judged:second		0:69/0.75 0:69/1 0.75:69/0.25 1:69/1 3:72/0.5 3:72/1 3.5:72/0.5	flagged by a proofreader
 hay-pfs/p-137/y4/t01/b03	hay-pfs	p-137	4	1	3	23	Uriel		G2	0	4/4	4	0	train	agree		0:77/1 2:77/1 3:71/1	flagged by a proofreader
 hay-pfs/p-138/y1/t02/b04	hay-pfs	p-138	1	2	4	24	ob		G2	0	4/4	4	0	train	agree		0:67/1 0:74/1	flagged by a proofreader
 hay-pfs/p-138/y1/t03/b04	hay-pfs	p-138	1	3	4	24	fag		F4	0	4/4	4	0	train	agree		0:55/1	flagged by a proofreader
 hay-pfs/p-138/y1/t06/b05	hay-pfs	p-138	1	6	5	24	timp	in c g	F4	0	4/4	4	0	train	agree		R	flagged by a proofreader
-hay-pfs/p-138/y2/t02/b03	hay-pfs	p-138	2	2	3	24	ob		G2	0	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-138/y2/t02/b06	hay-pfs	p-138	2	2	6	24	ob		G2	0	4/4	4	0	train	agree		0:67/4 0:72/4	fix not independently confirmed
 hay-pfs/p-139/y1/t02/b01	hay-pfs	p-139	1	2	1	24	ob		G2	0	4/4	4	0	train	agree		0:67/1 0:74/1	flagged by a proofreader
 hay-pfs/p-139/y1/t11/b06	hay-pfs	p-139	1	11	6	24	vc+cb		F4	0	4/4	4	0	train	agree		1:57/0.75 1.75:57/0.25 2:59/1	flagged by a proofreader
@@ -668,7 +627,7 @@ hay-pfs/p-141/y1/t04/b03	hay-pfs	p-141	1	4	3	24	cor	in c	G2	0	4/4	4	0	train	agre
 hay-pfs/p-141/y1/t05/b01	hay-pfs	p-141	1	5	1	24	clno	in c	G2	0	4/4	4	0	train	agree		0:67/1	flagged by a proofreader
 hay-pfs/p-141/y1/t05/b02	hay-pfs	p-141	1	5	2	24	clno	in c	G2	0	4/4	4	0	train	agree		0:67/1	flagged by a proofreader
 hay-pfs/p-141/y1/t05/b03	hay-pfs	p-141	1	5	3	24	clno	in c	G2	0	4/4	4	0	train	agree		0:67/1	flagged by a proofreader
-hay-pfs/p-141/y2/t10/b01	hay-pfs	p-141	2	10	1	24	Uriel		G2	0	4/4	4	0	train	agree		0:72/2 4:72/1	fix not independently confirmed
+hay-pfs/p-141/y2/t10/b01	hay-pfs	p-141	2	10	1	24	Uriel		G2	0	4/4	4	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
 hay-pfs/p-143/y1/t01/b04	hay-pfs	p-143	1	1	4	24	cor	in c	G2	0	4/4	4	1	train	agree_readers		0:36/1 0:48/1	flagged by a proofreader
 hay-pfs/p-143/y2/t04/b03	hay-pfs	p-143	2	4	3	24	Uriel		G2	0	4/4	4	0	train	agree		0:72/1.5 0:72/2 1.5:71/0.5 2:71/1	fix not independently confirmed
 hay-pfs/p-143/y2/t04/b05	hay-pfs	p-143	2	4	5	24	Uriel		G2	0	4/4	4	0	train	agree		0:74/1.5 0:74/2 1.5:76/0.5 2:76/1	fix not independently confirmed
@@ -681,19 +640,15 @@ hay-pfs/p-144/y2/t01/b06	hay-pfs	p-144	2	1	6	24	fl		G2	0	4/4	4	0	train	agree_rea
 hay-pfs/p-145/y2/t01/b02	hay-pfs	p-145	2	1	2	25	Raphael		F4	0	4/4	4	0	train	agree		0:58/1 2:58/0.75 2.75:53/0.25 3:53/0.5 3.5:55/0.5	flagged by a proofreader
 hay-pfs/p-145/y2/t01/b03	hay-pfs	p-145	2	1	3	25	Raphael		F4	0	4/4	4	0	train	judged:third		0:56/0.5 0:56/1.5 0.5:56/0.25 0.75:56/0.25 1:58/0.5 1.5:53/0.5 1.5:58/0.5 2:55/0.5 2.5:55/0.5 3.5:51/0.5	flagged by a proofreader
 hay-pfs/p-145/y2/t02/b03	hay-pfs	p-145	2	2	3	25	cemb		G2	0	4/4	4	0	train	judged:third		0:58/2 0:65/2 0:68/2 2:58/1 2:63/1 2:67/1	flagged by a proofreader
-hay-pfs/p-145/y3/t02/b05	hay-pfs	p-145	3	2	5	26	ob		G2	-2	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-146/y1/t13/b05	hay-pfs	p-146	1	13	5	26	A		G2	-2	4/4	4	0	train	judged:corrected		1.5:65/0.5 2:65/1.5 3.5:70/0.5	flagged by a proofreader
 hay-pfs/p-148/y1/t03/b01	hay-pfs	p-148	1	3	1	26	fag		F4	-2	4/4	4	1	train	agree		0:53/0.5 0.5:41/0.5 1.5:53/0.5 2:55/0.5 2.5:67/0.25 2.75:65/0.25 3:63/0.5 3.5:62/0.5	flagged by a proofreader
 hay-pfs/p-148/y1/t16/b01	hay-pfs	p-148	1	16	1	26	vc+cb		F4	-2	4/4	4	1	train	judged:corrected		0:53/0.5 0.5:41/0.5 1.5:53/0.5 2:55/0.5 2.5:67/0.25 2.75:65/0.25 3:63/0.5 3.5:62/0.5	flagged by a proofreader
-hay-pfs/p-149/y1/t02/b03	hay-pfs	p-149	1	2	3	26	ob		G2	-2	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
-hay-pfs/p-149/y1/t02/b04	hay-pfs	p-149	1	2	4	26	ob		G2	-2	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-153/y1/t04/b04	hay-pfs	p-153	1	4	4	27	fag		F4	-3	3/4	3	0	train	agree_readers		0:46/1.5 1.5:55/0.5 2:34/1 2:53/0.5 2.5:56/0.5	flagged by a proofreader
 hay-pfs/p-153/y1/t09/b05	hay-pfs	p-153	1	9	5	27	Gabriel		G2	-3	3/4	3	0	train	agree		2:70/1	flagged by a proofreader
 hay-pfs/p-153/y1/t10/b03	hay-pfs	p-153	1	10	3	27	Uriel		G2	-3	3/4	3	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-153/y1/t10/b05	hay-pfs	p-153	1	10	5	27	Uriel		G2	-3	3/4	3	0	train	agree		2:70/1	flagged by a proofreader
 hay-pfs/p-153/y1/t11/b03	hay-pfs	p-153	1	11	3	27	Raphael		F4	-3	3/4	3	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-153/y1/t12/b03	hay-pfs	p-153	1	12	3	27	vc+cb		F4	-3	3/4	3	0	train	agree_readers		R	flagged by a proofreader
-hay-pfs/p-153/y2/t02/b01	hay-pfs	p-153	2	2	1	27	cl	in b	G2	-1	3/4	3	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-153/y2/t03/b08	hay-pfs	p-153	2	3	8	27	fag		F4	-3	3/4	3	0	train	agree		0:63/1.5 1.5:63/0.5 2:41/1 2:62/0.5 2.5:60/0.5	flagged by a proofreader
 hay-pfs/p-153/y2/t05/b02	hay-pfs	p-153	2	5	2	27	Gabriel		G2	-3	3/4	3	0	train	agree		2:70/1	flagged by a proofreader
 hay-pfs/p-153/y2/t05/b07	hay-pfs	p-153	2	5	7	27	Gabriel		G2	-3	3/4	3	0	train	agree		2:77/1	flagged by a proofreader
@@ -708,8 +663,6 @@ hay-pfs/p-154/y2/t01/b02	hay-pfs	p-154	2	1	2	27	fl		G2	-3	3/4	3	0	train	agree		0
 hay-pfs/p-154/y2/t03/b05	hay-pfs	p-154	2	3	5	27	cl	in b	G2	-1	3/4	3	0	train	agree		0:73/1.5 0:76/1.5 1.5:73/0.5 1.5:76/0.5 2:74/0.5 2.5:76/0.5	flagged by a proofreader
 hay-pfs/p-154/y2/t04/b01	hay-pfs	p-154	2	4	1	27	fag		F4	-3	3/4	3	0	train	agree		0:46/1 0:62/0.5 2:63/1	flagged by a proofreader
 hay-pfs/p-154/y2/t04/b02	hay-pfs	p-154	2	4	2	27	fag		F4	-3	3/4	3	0	train	agree		0:34/1 0:62/0.5 2:62/1	flagged by a proofreader
-hay-pfs/p-154/y2/t06/b01	hay-pfs	p-154	2	6	1	27	Gabriel		G2	-3	3/4	3	0	train	agree			under review: may lack a note of a head with two stems
-hay-pfs/p-155/y1/t03/b02	hay-pfs	p-155	1	3	2	27	fag		F4	-3	3/4	3	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-155/y1/t04/b07	hay-pfs	p-155	1	4	7	27	vl1		G2	-3	3/4	3	0	train	agree		2.5:58/0.5	flagged by a proofreader
 hay-pfs/p-155/y1/t09/b04	hay-pfs	p-155	1	9	4	27	Raphael		F4	-3	3/4	3	0	train	agree		2:46/1	flagged by a proofreader
 hay-pfs/p-155/y1/t09/b09	hay-pfs	p-155	1	9	9	27	Raphael		F4	-3	3/4	3	0	train	agree		2:46/1	flagged by a proofreader
@@ -717,7 +670,6 @@ hay-pfs/p-155/y2/t04/b04	hay-pfs	p-155	2	4	4	27	Raphael		F4	-3	3/4	3	0	train	agr
 hay-pfs/p-155/y3/t04/b01	hay-pfs	p-155	3	4	1	27	Raphael		F4	-3	3/4	3	0	train	agree		2:54/1	flagged by a proofreader
 hay-pfs/p-155/y3/t04/b06	hay-pfs	p-155	3	4	6	27	Raphael		F4	-3	3/4	3	0	train	agree		2:54/1	flagged by a proofreader
 hay-pfs/p-156/y1/t01/b08	hay-pfs	p-156	1	1	8	27	fl		G2	-3	3/4	3	0	train	agree		2:82/1	flagged by a proofreader
-hay-pfs/p-156/y1/t03/b08	hay-pfs	p-156	1	3	8	27	fag		F4	-3	3/4	3	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-156/y1/t06/b01	hay-pfs	p-156	1	6	1	27	vl2		G2	-3	3/4	3	0	train	judged:corrected		0:58/0.5 1.5:58/0.5 2:56/0.5 2.5:56/0.5	flagged by a proofreader
 hay-pfs/p-156/y1/t08/b04	hay-pfs	p-156	1	8	4	27	Gabriel		G2	-3	3/4	3	0	train	agree		2:70/1	flagged by a proofreader
 hay-pfs/p-156/y1/t08/b08	hay-pfs	p-156	1	8	8	27	Gabriel		G2	-3	3/4	3	0	train	agree		2:70/1	flagged by a proofreader
@@ -752,7 +704,6 @@ hay-pfs/p-162/y2/t14/b01	hay-pfs	p-162	2	14	1	28	vc+cb		C4	-2	4/4	4	1	train	agre
 hay-pfs/p-163/y1/t14/b02	hay-pfs	p-163	1	14	2	28	A		G2	-2	4/4	4	0	train	agree		0:67/1	flagged by a proofreader
 hay-pfs/p-164/y1/t17/b04	hay-pfs	p-164	1	17	4	28	vc+cb		F4	-2	4/4	4	1	train	agree		R	flagged by a proofreader
 hay-pfs/p-167/y1/t03/b03	hay-pfs	p-167	1	3	3	28	cl	in b	G2	0	4/4	4	0	train	agree_regrouped		0:77/1 1:74/1 2:69/1	flagged by a proofreader
-hay-pfs/p-168/y1/t10/b02	hay-pfs	p-168	1	10	2	28	vl1		G2	-2	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-169/y1/t10/b04	hay-pfs	p-169	1	10	4	28	vl1		G2	-2	4/4	4	0	train	agree		0:77/0.25 0.25:74/0.25 0.5:70/0.25 0.75:74/0.25 1:77/0.5 1.5:77/0.5 2:80/2	fix not independently confirmed
 hay-pfs/p-169/y1/t13/b02	hay-pfs	p-169	1	13	2	28	S		G2	-2	4/4	4	0	train	judged:third		0:76/1 0:76/1.5 1:76/0.5 1.5:76/0.5 2:76/1.5 3.5:76/0.5	flagged by a proofreader
 hay-pfs/p-171/y1/t08/b04	hay-pfs	p-171	1	8	4	28	trb		C3	-2	4/4	4	0	train	agree		0.5:53/0.5 0.5:65/0.5 1:53/0.5 1:65/0.5 1.5:53/0.5 1.5:65/0.5 2:53/1 2:65/1 3:54/1~ 3:66/1~	fix not independently confirmed
@@ -761,11 +712,9 @@ hay-pfs/p-171/y1/t10/b04	hay-pfs	p-171	1	10	4	28	vl1		G2	-2	4/4	4	0	train	agree	
 hay-pfs/p-171/y1/t14/b03	hay-pfs	p-171	1	14	3	28	A		G2	-2	4/4	4	0	train	agree		0.5:65/0.5 1:74/0.5 1.5:70/0.5 2:67/1 2:67/2~ 3:67/1~	flagged by a proofreader
 hay-pfs/p-172/y1/t03/b02	hay-pfs	p-172	1	3	2	28	cl	in b	G2	0	4/4	4	0	train	agree		0:76/2 2:77/0.5 2.5:76/0.5 3:77/0.5 3.5:79/0.5	fix not independently confirmed
 hay-pfs/p-172/y1/t04/b01	hay-pfs	p-172	1	4	1	28	fag		F4	-2	4/4	4	1	train	agree		0:55/1	flagged by a proofreader
-hay-pfs/p-172/y1/t06/b03	hay-pfs	p-172	1	6	3	28	clno	in b	G2	0	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-172/y1/t08/b01	hay-pfs	p-172	1	8	1	28	trb		C3	-2	4/4	4	0	train	agree		0:55/1 0:67/1	flagged by a proofreader
 hay-pfs/p-172/y1/t09/b01	hay-pfs	p-172	1	9	1	28	trb3+cfag		F4	-2	4/4	4	0	train	agree		0:43/1	flagged by a proofreader
 hay-pfs/p-172/y1/t14/b04	hay-pfs	p-172	1	14	4	28	A		G2	-2	4/4	4	0	train	judged:third		0.5:69/0.5 1:69/0.5 1.5:69/0.5 2:69/0.5 2:69/1 2.5:70/0.5 3:70/1 3:70/1	flagged by a proofreader
-hay-pfs/p-173/y1/t06/b01	hay-pfs	p-173	1	6	1	28	clno	in b	G2	0	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-173/y1/t13/b01	hay-pfs	p-173	1	13	1	28	S		G2	-2	4/4	4	0	train	judged:third		0:75/1.5 1.5:75/0.5 2:75/0.5 2:75/1 2.5:74/0.5 3:74/1	fix not independently confirmed
 hay-pfs/p-173/y1/t13/b02	hay-pfs	p-173	1	13	2	28	S		G2	-2	4/4	4	0	train	judged:third		0.5:74/0.5 1:74/0.5 1.5:74/0.5 2:74/0.5 2:74/1 2.5:75/0.5 3:75/1	fix not independently confirmed
 hay-pfs/p-173/y1/t15/b01	hay-pfs	p-173	1	15	1	28	T		C4	-2	4/4	4	0	train	judged:third		0:66/1.5 1.5:66/0.5 2:66/0.5 2:66/1 2.5:65/0.5 3:65/1	fix not independently confirmed
@@ -843,7 +792,6 @@ hay-pfs/p-185/y1/t03/b01	hay-pfs	p-185	1	3	1	30	vla		C3	-1	2/4	1/2	0	train	agree
 hay-pfs/p-185/y1/t04/b01	hay-pfs	p-185	1	4	1	30	Adam		F4	-1	2/4	1/2	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-185/y1/t05/b01	hay-pfs	p-185	1	5	1	30	vc+cb		F4	-1	2/4	1/2	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-187/y2/t04/b07	hay-pfs	p-187	2	4	7	30	Eva		G2	-1	2/4	2	0	train	judged:third		0:74/1 0:74/1.5 1:74/0.5 1.5:72/0.5 1.5:72/0.5	flagged by a proofreader
-hay-pfs/p-187/y3/t04/b08	hay-pfs	p-187	3	4	8	30	Eva		G2	-1	2/4	2	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-188/y2/t01/b01	hay-pfs	p-188	2	1	1	30	fl		G2	-1	2/4	2	0	train	agree		0:77/0.25 0.25:82/0.25 0.5:86/0.25 0.75:82/0.25 1:77/0.25 1.25:82/0.25 1.5:77/0.25 1.75:82/0.25	flagged by a proofreader
 hay-pfs/p-188/y2/t01/b02	hay-pfs	p-188	2	1	2	30	fl		G2	-1	2/4	2	0	train	agree		0:79/0.25 0.25:82/0.25 0.5:88/0.25 0.75:82/0.25 1:79/0.25 1.25:82/0.25 1.5:79/0.25 1.75:82/0.25	flagged by a proofreader
 hay-pfs/p-188/y2/t01/b03	hay-pfs	p-188	2	1	3	30	fl		G2	-1	2/4	2	0	train	agree		0:81/0.25 0.25:84/0.25 0.5:87/0.25 0.75:84/0.25 1:81/0.25 1.25:77/0.25 1.5:81/0.25 1.75:84/0.25	flagged by a proofreader
@@ -862,7 +810,6 @@ hay-pfs/p-193/y1/t01/b05	hay-pfs	p-193	1	1	5	30	fl		G2	-1	2/4	2	0	train	judged:t
 hay-pfs/p-193/y1/t05/b06	hay-pfs	p-193	1	5	6	30	vl2		G2	-1	2/4	2	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-193/y2/t01/b01	hay-pfs	p-193	2	1	1	30	fl		G2	-1	2/4	2	0	train	agree		0:77/0.5 0:80/0.5 0.5:75/0.5 0.5:78/0.5 1:77/0.5 1:80/0.5 1.5:75/0.25 1.5:78/0.25 1.75:74/0.25 1.75:77/0.25	flagged by a proofreader
 hay-pfs/p-193/y2/t05/b02	hay-pfs	p-193	2	5	2	30	vl1		G2	-1	2/4	2	0	train	judged:third		0:75/0.25 0.25:63/0.25 0.5:66/0.25 0.75:70/0.25 1:75/0.5 1.5:75/0.5	flagged by a proofreader
-hay-pfs/p-194/y1/t01/b06	hay-pfs	p-194	1	1	6	30	fl		G2	-1	2/4	2	0	train	agree_readers			under review: may lack a note of a head with two stems
 hay-pfs/p-194/y2/t07/b04	hay-pfs	p-194	2	7	4	30	vc+cb		F4	-1	2/4	2	0	train	agree		0:50/0.5 0.5:38/0.5 1:38/0.5	flagged by a proofreader
 hay-pfs/p-194/y2/t07/b05	hay-pfs	p-194	2	7	5	30	vc+cb		F4	-1	2/4	2	0	train	agree_readers		0.5:43/0.5 1:55/0.5 1.5:57/0.5	flagged by a proofreader
 hay-pfs/p-195/y1/t01/b03	hay-pfs	p-195	1	1	3	30	fl		G2	-1	2/4	2	0	train	judged:misprint			misprint: no label, see misprints/misprints.jsonl
@@ -891,18 +838,13 @@ hay-pfs/p-213/y2/t06/b04	hay-pfs	p-213	2	6	4	32	Adam		F4	-3	3/4	3	0	train	agree	
 hay-pfs/p-213/y3/t05/b05	hay-pfs	p-213	3	5	5	32	vl1		G2	-3	3/4	3	0	train	judged:corrected		1:72/0.75 1.75:65/0.25 2:75/0.5	flagged by a proofreader
 hay-pfs/p-213/y3/t06/b05	hay-pfs	p-213	3	6	5	32	vl2		G2	-3	3/4	3	0	train	agree_readers		0:63/1	flagged by a proofreader
 hay-pfs/p-214/y1/t03/b04	hay-pfs	p-214	1	3	4	32	vla		C3	-3	3/4	3	0	train	agree		0:65/1 1.75:67/0.25 2:65/0.25 2.25:63/0.25 2.5:62/0.25 2.75:60/0.25	flagged by a proofreader
-hay-pfs/p-214/y2/t05/b01	hay-pfs	p-214	2	5	1	32	Eva		G2	-3	3/4	3	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-214/y2/t05/b02	hay-pfs	p-214	2	5	2	32	Eva		G2	-3	3/4	3	0	train	agree		2:72/0.25 2.25:74/0.25 2.5:75/0.25 2.75:76/0.25	flagged by a proofreader
 hay-pfs/p-214/y2/t05/b06	hay-pfs	p-214	2	5	6	32	Eva		G2	-3	3/4	3	0	train	agree		2:79/0.25 2.25:77/0.25 2.5:75/0.25 2.75:74/0.25	flagged by a proofreader
-hay-pfs/p-214/y3/t05/b02	hay-pfs	p-214	3	5	2	32	Eva		G2	-3	3/4	3	0	train	agree			under review: may lack a note of a head with two stems
-hay-pfs/p-214/y3/t05/b03	hay-pfs	p-214	3	5	3	32	Eva		G2	-3	3/4	3	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-214/y3/t06/b04	hay-pfs	p-214	3	6	4	32	Adam		F4	-3	3/4	3	0	train	agree		2:63/0.75 2.75:57/0.25	flagged by a proofreader
 hay-pfs/p-215/y2/t08/b01	hay-pfs	p-215	2	8	1	32	Eva		G2	-3	3/4	3	0	train	judged:third		0:68/0.75 0:68/1 0.75:67/0.25 1:67/1 1:67/1 2:70/0.5 2.5:70/0.5	flagged by a proofreader
 hay-pfs/p-215/y2/t08/b04	hay-pfs	p-215	2	8	4	32	Eva		G2	-3	3/4	3	0	train	agree		2:72/0.25 2.25:70/0.25 2.5:68/0.25 2.75:67/0.25	flagged by a proofreader
 hay-pfs/p-215/y2/t08/b06	hay-pfs	p-215	2	8	6	32	Eva		G2	-3	3/4	3	0	train	agree		0:74/0.75 0.75:75/0.25 1:75/1 2:77/0.5 2.5:77/0.5	fix not independently confirmed
 hay-pfs/p-215/y2/t09/b04	hay-pfs	p-215	2	9	4	32	Adam		F4	-3	3/4	3	0	train	agree		2:56/0.25 2.25:55/0.25 2.5:53/0.25 2.75:51/0.25	flagged by a proofreader
-hay-pfs/p-216/y1/t04/b01	hay-pfs	p-216	1	4	1	32	cor	as printed	G2	0	3/4	3	0	train	agree			under review: may lack a note of a head with two stems
-hay-pfs/p-216/y1/t08/b01	hay-pfs	p-216	1	8	1	32	Eva		G2	-3	3/4	3	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-216/y1/t10/b06	hay-pfs	p-216	1	10	6	32	vc+cb		F4	-3	3/4	3	0	train	agree		2:43/1	flagged by a proofreader
 hay-pfs/p-218/y3/t01/b03	hay-pfs	p-218	3	1	3	32	cl	in b	G2	-1	2/4	2	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-218/y3/t06/b03	hay-pfs	p-218	3	6	3	32	Adam		F4	-3	2/4	2	0	train	agree		R	flagged by a proofreader
@@ -921,10 +863,8 @@ hay-pfs/p-225/y1/t01/b09	hay-pfs	p-225	1	1	9	32	fl		G2	-3	2/4	2	0	train	agree		R
 hay-pfs/p-225/y1/t02/b09	hay-pfs	p-225	1	2	9	32	ob		G2	-3	2/4	2	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-225/y1/t03/b09	hay-pfs	p-225	1	3	9	32	cl	in b	G2	-1	2/4	2	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-225/y1/t04/b09	hay-pfs	p-225	1	4	9	32	fag		F4	-3	2/4	2	0	train	agree		R	flagged by a proofreader
-hay-pfs/p-225/y1/t05/b04	hay-pfs	p-225	1	5	4	32	cor	as printed	G2	0	2/4	2	0	train	agree_readers			under review: may lack a note of a head with two stems
 hay-pfs/p-225/y1/t05/b09	hay-pfs	p-225	1	5	9	32	cor	as printed	G2	0	2/4	2	0	train	agree		R	flagged by a proofreader
 hay-pfs/p-226/y4/t01/b03	hay-pfs	p-226	4	1	3	33	Uriel		G2	0	4/4	4	0	train	judged:third		0.5:79/0.5 1:75/0.75 1.75:72/0.25 2:69/0.5 2:69/1 2.5:69/0.5 3.25:69/0.25 3.5:69/0.25 3.5:69/0.25 3.75:70/0.25 3.75:70/0.25	flagged by a proofreader
-hay-pfs/p-227/y1/t20/b02	hay-pfs	p-227	1	20	2	34	B		F4	-2	4/4	4	0	train	agree			under review: may lack a note of a head with two stems
 hay-pfs/p-228/y1/t02/b03	hay-pfs	p-228	1	2	3	34	ob		G2	-2	4/4	4	0	train	agree		0:70/0.5 0:79/0.5 0.5:70/1 0.5:79/1 1.5:71/0.5 1.5:77/0.5 2:72/1 2:75/0.5 2.5:77/0.5 3:74/0.5 3.5:72/0.25 3.75:70/0.25	fix not independently confirmed
 hay-pfs/p-229/y2/t07/b03	hay-pfs	p-229	2	7	3	34	vla		C3	-2	4/4	4	0	train	agree		0:70/0.5 0.5:74/0.5 1:75/0.5 1.5:67/0.5 2:69/0.5 2.5:72/1 3.5:65/0.5	fix not independently confirmed
 hay-pfs/p-230/y1/t03/b02	hay-pfs	p-230	1	3	2	34	cl	in b	G2	0	4/4	4	0	train	agree		0:76/2~ 2:76/0.5 2.5:76/0.5 3:76/0.5 3.5:74/0.25 3.75:72/0.25	flagged by a proofreader
@@ -940,7 +880,6 @@ hay-pfs/p-235/y1/t17/b01	hay-pfs	p-235	1	17	1	34	vc+cb		F4	-2	4/4	4	1	train	agre
 hay-pfs/p-236/y1/t02/b02	hay-pfs	p-236	1	2	2	34	ob		G2	-2	4/4	4	0	train	agree		2.5:72/0.5 3:72/0.5 3.5:72/0.5	flagged by a proofreader
 hay-pfs/p-236/y2/t01/b03	hay-pfs	p-236	2	1	3	34	vc+cb		C4	-2	4/4	4	1	train	judged:corrected		0:57/1 1:55/1 2:53/1	fix not independently confirmed
 hay-pfs/p-236/y2/t01/b04	hay-pfs	p-236	2	1	4	34	vc+cb		C4	-2	4/4	4	1	train	judged:corrected		0.5:62/0.5 1:62/0.5 1.5:62/0.5 2:67/1.5 3.5:65/0.5	fix not independently confirmed
-hay-pfs/p-237/y1/t02/b01	hay-pfs	p-237	1	2	1	34	ob		G2	-2	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-238/y1/t03/b04	hay-pfs	p-238	1	3	4	34	cl	in b	G2	0	4/4	4	0	train	agree		0:76/2~ 2:76/0.5 2.5:76/0.5 3:76/0.5 3.5:74/0.25 3.75:72/0.25	flagged by a proofreader
 hay-pfs/p-238/y1/t11/b04	hay-pfs	p-238	1	11	4	34	vl2		G2	-2	4/4	4	0	train	fix:third		0:74/1 1:69/1 2:70/0.5 2.5:74/1 3.5:72/0.5	flagged by a proofreader
 hay-pfs/p-239/y1/t02/b02	hay-pfs	p-239	1	2	2	34	ob		G2	-2	4/4	4	0	train	agree		2.5:77/0.5 3:77/0.5 3.5:77/0.5	flagged by a proofreader
@@ -951,7 +890,6 @@ hay-pfs/p-239/y1/t10/b02	hay-pfs	p-239	1	10	2	34	vl1		G2	-2	4/4	4	0	train	fix:th
 hay-pfs/p-239/y1/t11/b01	hay-pfs	p-239	1	11	1	34	vl2		G2	-2	4/4	4	0	train	agree		0:72/0.5 0.5:69/0.5 1:70/0.5 1.5:72/0.5 2:74/0.5 2.5:65/1 3.5:63/0.5	flagged by a proofreader
 hay-pfs/p-240/y1/t02/b02	hay-pfs	p-240	1	2	2	34	ob		G2	-2	4/4	4	0	train	agree		0.5:72/0.5 1:72/0.5 1.5:72/0.5 2:74/1	flagged by a proofreader
 hay-pfs/p-241/y1/t21/b01	hay-pfs	p-241	1	21	1	34	vc+cb		F4	-2	4/4	4	1	train	agree		0:53/2 2:46/1 3.5:58/0.5	flagged by a proofreader
-hay-pfs/p-242/y1/t03/b04	hay-pfs	p-242	1	3	4	34	cl	in b	G2	0	4/4	4	0	train	judged:corrected			under review: may lack a note of a head with two stems
 hay-pfs/p-243/y1/t10/b06	hay-pfs	p-243	1	10	6	34	vl1		G2	-2	4/4	4	0	train	judged:third		0:68/0.25 0.25:60/0.25 0.5:68/0.25 0.75:60/0.25 1:68/0.25 1.25:60/0.25 1.5:68/0.25 1.75:60/0.25 2:60/2 2:68/2	flagged by a proofreader
 hay-pfs/p-243/y1/t11/b06	hay-pfs	p-243	1	11	6	34	vl2		G2	-2	4/4	4	0	train	judged:corrected		0:68/0.25 0.25:60/0.25 0.5:68/0.25 0.75:60/0.25 1:68/0.25 1.25:60/0.25 1.5:68/0.25 1.75:60/0.25 2:60/2 2:68/2	flagged by a proofreader
 hay-pfs/p-243/y1/t12/b06	hay-pfs	p-243	1	12	6	34	vla		C3	-2	4/4	4	0	train	judged:corrected		0:68/0.25 0.25:60/0.25 0.5:68/0.25 0.75:60/0.25 1:68/0.25 1.25:60/0.25 1.5:68/0.25 1.75:60/0.25 2:60/2 2:68/2	flagged by a proofreader

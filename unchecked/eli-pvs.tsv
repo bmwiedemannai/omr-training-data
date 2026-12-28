@@ -41,14 +41,11 @@ eli-pvs/p-045/s00/t01/b02	eli-pvs	p-045	0	1	2				G2	1		4	0	train	none			state no
 eli-pvs/p-045/s00/t01/b03	eli-pvs	p-045	0	1	3				G2	1		4	0	train	tools_right	reader	2:69/1 3:61/1	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-045/s00/t03/b02	eli-pvs	p-045	0	3	2				?	?		4	0	train	none			staff: key not settled; odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-045/s00/t03/b03	eli-pvs	p-045	0	3	3				?	?		4	0	train	none			staff: key not settled; odd neighbour: next to a bar space with no or two readings
-eli-pvs/p-045/s02/t02/b01	eli-pvs	p-045	2	2	1				G2	1		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
-eli-pvs/p-047/s00/t00/b02	eli-pvs	p-047	0	0	2				G2	1		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 eli-pvs/p-052/s00/t01/b03	eli-pvs	p-052	0	1	3				G2	-3		4	0	train	tools_right	reader	0:67/2 2:67/1.5 3.5:71/0.5	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-052/s00/t01/b04	eli-pvs	p-052	0	1	4				G2	-3		4	0	train	none			state none
 eli-pvs/p-052/s00/t03/b03	eli-pvs	p-052	0	3	3				F4	-3		4	0	train	tools_right	reader	0:60/2 2:48/1.5 3.5:48/0.5	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-052/s00/t03/b04	eli-pvs	p-052	0	3	4				F4	-3		4	0	train	none			state none
 eli-pvs/p-052/s01/t00/b02	eli-pvs	p-052	1	0	2				F4	-3		4	0	train	none			state none
-eli-pvs/p-054/s00/t00/b01	eli-pvs	p-054	0	0	1				F4	-1		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 eli-pvs/p-059/s00/t01/b05	eli-pvs	p-059	0	1	5				G2	-1		3	0	train	tools_right	reader	0:69/3	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-059/s00/t01/b06	eli-pvs	p-059	0	1	6				G2	-1		3	0	train	none			state none
 eli-pvs/p-059/s00/t01/b07	eli-pvs	p-059	0	1	7				G2	-1		3	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
@@ -127,11 +124,8 @@ eli-pvs/p-078/s02/t02/b10	eli-pvs	p-078	2	2	10				G2	1		4	0	train	none			state n
 eli-pvs/p-081/s01/t02/b04	eli-pvs	p-081	1	2	4				F4	0		4	0	train	open			state open
 eli-pvs/p-081/s01/t02/b05	eli-pvs	p-081	1	2	5				F4	0		4	0	train	open			state open
 eli-pvs/p-081/s01/t02/b06	eli-pvs	p-081	1	2	6				F4	0		4	0	train	open			state open
-eli-pvs/p-081/s03/t00/b01	eli-pvs	p-081	3	0	1				F4	0		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
-eli-pvs/p-082/s03/t00/b01	eli-pvs	p-082	3	0	1				F4	0		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 eli-pvs/p-083/s00/t00/b03	eli-pvs	p-083	0	0	3				F4	?		4	0	train	open			staff: key not settled; state open
 eli-pvs/p-083/s00/t00/b04	eli-pvs	p-083	0	0	4				F4	?		4	0	train	tools_right	reader	0:52/1 1:60/1 2:59/1.5 3.5:59/0.5	staff: key not settled
-eli-pvs/p-083/s01/t00/b01	eli-pvs	p-083	1	0	1				F4	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 eli-pvs/p-083/s03/t02/b01	eli-pvs	p-083	3	2	1				F4	0		4	0	train	open			state open
 eli-pvs/p-090/s03/t04/b01	eli-pvs	p-090	3	4	1				F4	-3		4	0	train	none			state none
 eli-pvs/p-090/s03/t04/b02	eli-pvs	p-090	3	4	2				F4	-3		4	0	train	tools_right	reader	0:59/1.5 1.5:59/0.5 2:59/1 3:59/1	odd neighbour: next to a bar space with no or two readings
@@ -153,7 +147,6 @@ eli-pvs/p-104/s04/t00/b01	eli-pvs	p-104	4	0	1				?	5		?	0	train	none			staff: sy
 eli-pvs/p-104/s04/t00/b02	eli-pvs	p-104	4	0	2				?	5		?	0	train	none			staff: system without a bar length; odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-106/s01/t00/b06	eli-pvs	p-106	1	0	6				G2	5		3	0	train	tools_right	reader	0:75/1 1:73/1 2:66/1	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-106/s01/t00/b07	eli-pvs	p-106	1	0	7				G2	5		3	0	train	none			state none
-eli-pvs/p-106/s03/t00/b04	eli-pvs	p-106	3	0	4				G2	5		3	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 eli-pvs/p-111/s02/t02/b01	eli-pvs	p-111	2	2	1				?	?		4	0	train	none			staff: key not settled; state none
 eli-pvs/p-113/s02/t00/b03	eli-pvs	p-113	2	0	3				G2	1		4	0	train	none			state none
 eli-pvs/p-113/s02/t00/b04	eli-pvs	p-113	2	0	4				G2	1		4	0	train	tools_right	reader	2:74/1 3:71/0.75 3.75:67/0.25	odd neighbour: next to a bar space with no or two readings
@@ -166,7 +159,6 @@ eli-pvs/p-124/s02/t03/b01	eli-pvs	p-124	2	3	1				?	0		?	0	train	none			staff: sy
 eli-pvs/p-131/s00/t01/b03	eli-pvs	p-131	0	1	3				G2	3		3	0	train	none			odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-131/s00/t01/b04	eli-pvs	p-131	0	1	4				G2	3		3	0	train	none			odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-131/s00/t01/b05	eli-pvs	p-131	0	1	5				G2	3		3	0	train	tools_right	reader	0:68/1 1:64/1 2:61/1	odd neighbour: next to a bar space with no or two readings
-eli-pvs/p-131/s00/t02/b01	eli-pvs	p-131	0	2	1				F4	3		3	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 eli-pvs/p-133/s04/t00/b02	eli-pvs	p-133	4	0	2				F4	3		4	0	train	none			state none
 eli-pvs/p-133/s04/t00/b03	eli-pvs	p-133	4	0	3				F4	3		4	0	train	tools_right	reader	0:53/4	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-133/s04/t00/b04	eli-pvs	p-133	4	0	4				F4	3		4	0	train	tools_right	reader	1:62/1 2:61/1.5 3.5:59/0.5	odd neighbour: next to a bar space with no or two readings
@@ -189,9 +181,9 @@ eli-pvs/p-149/s02/t03/b07	eli-pvs	p-149	2	3	7				?	?		4	0	train	none			staff: ke
 eli-pvs/p-150/s02/t02/b01	eli-pvs	p-150	2	2	1				F4	0		4	0	train	none			state none
 eli-pvs/p-150/s02/t02/b02	eli-pvs	p-150	2	2	2				F4	0		4	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-150/s02/t02/b03	eli-pvs	p-150	2	2	3				F4	0		4	0	train	open			state open
-eli-pvs/p-151/s02/t05/b03	eli-pvs	p-151	2	5	3				G2	1		5	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
-eli-pvs/p-151/s02/t05/b04	eli-pvs	p-151	2	5	4				G2	1		5	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
-eli-pvs/p-151/s02/t05/b05	eli-pvs	p-151	2	5	5				G2	1		5	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+eli-pvs/p-151/s02/t05/b03	eli-pvs	p-151	2	5	3				G2	1		4	0	train	open			under review: may lack a note of a head with two stems
+eli-pvs/p-151/s02/t05/b04	eli-pvs	p-151	2	5	4				G2	1		4	0	train	open			under review: may lack a note of a head with two stems
+eli-pvs/p-151/s02/t05/b05	eli-pvs	p-151	2	5	5				G2	1		4	0	train	open			under review: may lack a note of a head with two stems
 eli-pvs/p-155/s00/t00/b04	eli-pvs	p-155	0	0	4				G2	1		4	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-155/s00/t00/b05	eli-pvs	p-155	0	0	5				G2	1		4	0	train	none			state none
 eli-pvs/p-155/s00/t02/b04	eli-pvs	p-155	0	2	4				G2	1		4	0	train	tools_right	reader	0:69/2 2:69/1	odd neighbour: next to a bar space with no or two readings
@@ -241,7 +233,6 @@ eli-pvs/p-170/s01/t01/b02	eli-pvs	p-170	1	1	2				?	?		4	0	train	none			staff: ke
 eli-pvs/p-170/s01/t02/b02	eli-pvs	p-170	1	2	2				G2	-4		4	0	train	none			state none
 eli-pvs/p-174/s00/t01/b02	eli-pvs	p-174	0	1	2				G2	-4		4	0	test-np	open			state open
 eli-pvs/p-174/s00/t02/b03	eli-pvs	p-174	0	2	3				G2	-4		2	0	test-np	open			state open
-eli-pvs/p-175/s02/t00/b02	eli-pvs	p-175	2	0	2				G2	-4		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 eli-pvs/p-177/s02/t00/b03	eli-pvs	p-177	2	0	3				G2	-4		4	0	train	open			state open
 eli-pvs/p-178/s02/t02/b02	eli-pvs	p-178	2	2	2				F4	0		4	0	train	none			state none
 eli-pvs/p-178/s02/t02/b03	eli-pvs	p-178	2	2	3				F4	0		4	0	train	tools_right	reader	0:54/4	odd neighbour: next to a bar space with no or two readings
@@ -250,8 +241,6 @@ eli-pvs/p-179/s00/t02/b03	eli-pvs	p-179	0	2	3				G2	2		4	0	train	none			state no
 eli-pvs/p-181/s01/t00/b01	eli-pvs	p-181	1	0	1				G2	2		4	0	train	none			state none
 eli-pvs/p-182/s01/t00/b02	eli-pvs	p-182	1	0	2				G2	2		4	0	train	none			state none
 eli-pvs/p-182/s01/t00/b03	eli-pvs	p-182	1	0	3				G2	2		4	0	train	tools_right	reader	1.5:73/0.5 2:73/1 3:71/0.75 3.75:71/0.25	odd neighbour: next to a bar space with no or two readings
-eli-pvs/p-184/s01/t00/b04	eli-pvs	p-184	1	0	4				G2	2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
-eli-pvs/p-186/s01/t00/b04	eli-pvs	p-186	1	0	4				G2	-2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 eli-pvs/p-191/s01/t00/b05	eli-pvs	p-191	1	0	5				G2	2		4	0	train	tools_right	reader	0:74/2 2:73/2	odd neighbour: next to a bar space with no or two readings
 eli-pvs/p-191/s01/t00/b06	eli-pvs	p-191	1	0	6				G2	2		4	0	train	none			state none
 eli-pvs/p-191/s01/t02/b05	eli-pvs	p-191	1	2	5				G2	2		4	0	train	tools_right	reader	0:69/1 1:67/0.5 1.5:66/0.5 2:67/2	odd neighbour: next to a bar space with no or two readings
