@@ -362,6 +362,7 @@ br-pvs/p-67/s02/t01/b09	br-pvs	p-67	2	1	9				G2	-3		3	0	test-op45	tools_right	re
 br-pvs/p-67/s02/t02/b07	br-pvs	p-67	2	2	7				F4	-3		3	0	test-op45	bar_mark			odd neighbour: next to a bar space with no or two readings
 br-pvs/p-67/s02/t02/b08	br-pvs	p-67	2	2	8				F4	-3		3	0	test-op45	none			state none
 br-pvs/p-67/s02/t02/b09	br-pvs	p-67	2	2	9				F4	-3		3	0	test-op45	bar_mark			odd neighbour: next to a bar space with no or two readings
+br-pvs/p-72/s02/t00/b09	br-pvs	p-72	2	0	9				G2	-3		3	0	test-op45	open			state open
 br-pvs/p-72/s02/t01/b08	br-pvs	p-72	2	1	8				G2	-3		3	0	test-op45	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
 br-pvs/p-72/s02/t01/b09	br-pvs	p-72	2	1	9				G2	-3		3	0	test-op45	none			state none
 br-pvs/p-72/s02/t02/b08	br-pvs	p-72	2	2	8				G2	-3		3	0	test-op45	bar_mark			odd neighbour: next to a bar space with no or two readings

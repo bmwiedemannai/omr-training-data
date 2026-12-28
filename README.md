@@ -629,6 +629,9 @@ classes from synthetic pages.
   a label could lose one of the two notes. The bars where a reader's remark mentions a second stem or a second text
   were read again blind and decided by a jury: 98 labels are corrected (`confirmed:jury`, `stem jury`), 11 bars stay
   open (`under review` in `unchecked/`, no word). Bars without such a remark were not searched.
+- `by` = `tie check` (28 Dec 2026): a program looked for notes tied over a bar line whose continuation has
+  another pitch; every hit was read again blind on the image. An accidental holds over the bar line for the tied
+  note: labels that had dropped it are corrected, and slurs taken for ties lost their `~`.
 - `len` outside `hay-pfs` is derived, not read: a few systems have odd values (`19/4`, `23/2`), and 272 bars (counted on 27 Dec)
   hold a note that sounds past the next onset (two voices, or a misread value).
 - `req-bh`: most labels are corrections and 2,402 bars are unchecked; the print carries clef and key from

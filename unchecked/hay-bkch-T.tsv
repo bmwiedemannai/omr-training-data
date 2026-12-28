@@ -25,6 +25,7 @@ hay-bkch-T/p-002/s04/t00/b05	hay-bkch-T	p-002	4	0	5				G2	?		2	0	train	corrected
 hay-bkch-T/p-002/s06/t00/b01	hay-bkch-T	p-002	6	0	1				G2	0		4	0	train	tools_right	reader	0:76/1 1:74/1 2:76/1	odd neighbour: next to a bar space with no or two readings
 hay-bkch-T/p-002/s06/t00/b02	hay-bkch-T	p-002	6	0	2				G2	0		4	0	train	none			state none
 hay-bkch-T/p-002/s06/t00/b03	hay-bkch-T	p-002	6	0	3				G2	0		4	0	train	tools_right	reader	3.5:72/0.5	odd neighbour: next to a bar space with no or two readings
+hay-bkch-T/p-002/s09/t00/b02	hay-bkch-T	p-002	9	0	2				G2	0		4	0	train	misprint			misprint: no label, see misprints/misprints.jsonl
 hay-bkch-T/p-002/s10/t00/b03	hay-bkch-T	p-002	10	0	3				G2	0		4	0	train	tools_right	reader	0:72/1	odd neighbour: next to a bar space with no or two readings
 hay-bkch-T/p-002/s10/t00/b04	hay-bkch-T	p-002	10	0	4				G2	0		4	0	train	none			state none
 hay-bkch-T/p-003/s09/t00/b01	hay-bkch-T	p-003	9	0	1				G2	?		4	0	train	corrected	stage3 medium	0:76/0.25 0.25:74/0.25 0.5:73/0.25 0.75:74/0.25 1:76/0.5 1.5:74/0.5 2:73/1 3:76/1	staff: key not settled

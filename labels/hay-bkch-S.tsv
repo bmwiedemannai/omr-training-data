@@ -386,7 +386,7 @@ hay-bkch-S/p-007/s07/t00/b03	hay-bkch-S	p-007	7	0	3				G2	-2		4	0	train	tools_ri
 hay-bkch-S/p-007/s07/t00/b04	hay-bkch-S	p-007	7	0	4				G2	-2		4	0	train	tools_right	reader	0:75/2 2:74/1
 hay-bkch-S/p-007/s08/t00/b01	hay-bkch-S	p-007	8	0	1				G2	-2		4	0	train	tools_right	reader	0.5:72/0.5 1:79/0.5 1.5:79/0.5 2:79/1 3:77/1
 hay-bkch-S/p-007/s08/t00/b02	hay-bkch-S	p-007	8	0	2				G2	-2		4	0	train	tools_right	reader	0.5:76/0.5 1:76/0.5 1.5:76/0.5 2:76/2~
-hay-bkch-S/p-007/s08/t00/b03	hay-bkch-S	p-007	8	0	3				G2	-2		4	0	train	corrected	stem jury	0:75/1 0:75/1.5 1:76/0.5 1.5:76/0.5 2:76/1.5 3.5:76/0.5
+hay-bkch-S/p-007/s08/t00/b03	hay-bkch-S	p-007	8	0	3				G2	-2		4	0	train	corrected	tie check	0:76/1 0:76/1.5 1:76/0.5 1.5:76/0.5 2:76/1.5 3.5:76/0.5
 hay-bkch-S/p-007/s08/t00/b04	hay-bkch-S	p-007	8	0	4				G2	-2		4	0	train	tools_right	reader	0:77/0.5 0.5:77/0.5 1:77/0.5 1.5:77/0.5 2:78/1 3:77/1
 hay-bkch-S/p-007/s09/t00/b01	hay-bkch-S	p-007	9	0	1				G2	-2		4	0	train	tools_right	reader	0.5:77/0.5 1:77/0.5 1.5:77/0.5 2:80/2~
 hay-bkch-S/p-007/s09/t00/b02	hay-bkch-S	p-007	9	0	2				G2	-2		4	0	train	tools_right	reader	0:80/0.5 0.5:79/0.5 1:77/0.25 1.25:75/0.25 1.5:74/0.25 1.75:72/0.25 2:70/1 3:69/1
@@ -396,7 +396,7 @@ hay-bkch-S/p-007/s10/t00/b01	hay-bkch-S	p-007	10	0	1				G2	-2		4	0	train	tools_r
 hay-bkch-S/p-007/s10/t00/b02	hay-bkch-S	p-007	10	0	2				G2	-2		4	0	train	tools_right	reader	0.5:65/0.5 1:70/0.5 1.5:70/0.5 2:70/1 3:69/1
 hay-bkch-S/p-007/s10/t00/b03	hay-bkch-S	p-007	10	0	3				G2	-2		4	0	train	tools_right	reader	0.5:65/0.5 1:74/0.5 1.5:74/0.5 2:74/1 3:72/1
 hay-bkch-S/p-007/s11/t00/b01	hay-bkch-S	p-007	11	0	1				G2	-2		4	0	train	tools_right	reader	0.5:65/0.5 1:77/0.5 1.5:77/0.5 2:77/1 3:76/1~
-hay-bkch-S/p-007/s11/t00/b02	hay-bkch-S	p-007	11	0	2				G2	-2		4	0	train	corrected	stage3 high	0:75/0.5 0.5:76/0.5 1:76/0.5 1.5:76/0.5 2:77/0.5 2.5:75/0.5 3:75/0.5 3.5:75/0.5
+hay-bkch-S/p-007/s11/t00/b02	hay-bkch-S	p-007	11	0	2				G2	-2		4	0	train	tools_right	tie check	0:76/0.5 0.5:76/0.5 1:76/0.5 1.5:76/0.5 2:77/0.5 2.5:75/0.5 3:75/0.5 3.5:75/0.5
 hay-bkch-S/p-007/s11/t00/b03	hay-bkch-S	p-007	11	0	3				G2	-2		4	0	train	tools_right	reader	0:74/1 1:79/1 2:77/1 3:69/1
 hay-bkch-S/p-007/s12/t00/b01	hay-bkch-S	p-007	12	0	1				G2	-2		4	0	train	tools_right	reader	0:70/1 1:70/0.5 1.5:70/0.5 2:72/0.5 2.5:70/0.5 3:72/0.5 3.5:74/0.5
 hay-bkch-S/p-007/s12/t00/b02	hay-bkch-S	p-007	12	0	2				G2	-2		4	0	train	tools_right	reader	0:75/2 2:74/1.5 3.5:74/0.5

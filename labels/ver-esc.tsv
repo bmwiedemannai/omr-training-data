@@ -2032,7 +2032,7 @@ ver-esc/p-164/s00/t08/b05	ver-esc	p-164	0	8	5				G2	-1		4	0	train	tools_right	re
 ver-esc/p-165/s00/t00/b03	ver-esc	p-165	0	0	3				G2	-1		4	0	train	tools_right	reader	0:67/2 2:69/2
 ver-esc/p-165/s00/t00/b04	ver-esc	p-165	0	0	4				G2	-1		4	0	train	tools_right	reader	0:65/2
 ver-esc/p-165/s00/t01/b01	ver-esc	p-165	0	1	1				G2	-1		4	0	train	tools_right	reader	0:67/4
-ver-esc/p-165/s00/t01/b02	ver-esc	p-165	0	1	2				G2	-1		4	0	train	tools_right	reader	0:65/4~
+ver-esc/p-165/s00/t01/b02	ver-esc	p-165	0	1	2				G2	-1		4	0	train	tools_right	tie check	0:65/4
 ver-esc/p-165/s00/t01/b03	ver-esc	p-165	0	1	3				G2	-1		4	0	train	tools_right	reader	0:64/4
 ver-esc/p-165/s00/t01/b04	ver-esc	p-165	0	1	4				G2	-1		4	0	train	tools_right	reader	0:60/2
 ver-esc/p-165/s00/t02/b02	ver-esc	p-165	0	2	2				G2	-1		4	0	train	tools_right	reader	0:77/2 2:74/2
