@@ -1760,7 +1760,6 @@ br-pvs/p-33/s04/t01/b03	br-pvs	p-33	4	1	3				F4	-1		6	1	test-op45	tools_right	re
 br-pvs/p-33/s04/t01/b04	br-pvs	p-33	4	1	4				F4	-1		6	1	test-op45	tools_right	reader	0:53/2 0:62/1 0:65/1 2:48/2 2:52/2 4:46/2 4:50/2
 br-pvs/p-33/s04/t02/b01	br-pvs	p-33	4	2	1				F4	-1		6	0	test-op45	tools_right	reader	0:41/1 0:45/1 0:53/1 2:77/1 3:72/1 4:69/1 5:65/1
 br-pvs/p-33/s04/t02/b02	br-pvs	p-33	4	2	2				F4	-1		6	0	test-op45	tools_right	reader	0:60/1.5 1.5:62/0.25 1.75:64/0.25 2:60/1 3:55/1 4:51/1 5:48/1
-br-pvs/p-33/s04/t02/b03	br-pvs	p-33	4	2	3				F4	-1		6	0	test-op45	tools_right	reader	0:43/1.5 0:55/1 1.5:45/0.25 1.75:46/0.25 2:43/1 3:38/1 3:50/1 4:34/1 4:46/1 5:31/1 5:43/1
 br-pvs/p-33/s04/t02/b04	br-pvs	p-33	4	2	4				F4	-1		6	0	test-op45	tools_right	reader	0:38/1 3:33/1 3:45/1 4:34/1 4:46/1 5:31/1 5:43/1
 br-pvs/p-34/s00/t00/b01	br-pvs	p-34	0	0	1				F4	-1		6	0	test-op45	tools_right	reader	0:57/2 4:53/1 5:55/1
 br-pvs/p-34/s00/t00/b02	br-pvs	p-34	0	0	2				F4	-1		6	0	test-op45	tools_right	reader	0:57/1.5 1.5:57/0.5 2:57/2
@@ -2684,7 +2683,6 @@ br-pvs/p-54/s01/t01/b02	br-pvs	p-54	1	1	2				G2	1		4	0	test-op45	tools_right	rea
 br-pvs/p-54/s01/t01/b03	br-pvs	p-54	1	1	3				G2	1		4	0	test-op45	tools_right	reader	0:76/1 0.5:67/0.5 1:72/1 1.5:79/0.5 2:76/1 2.5:67/0.5 3:71/1 3.5:79/0.5
 br-pvs/p-54/s01/t01/b04	br-pvs	p-54	1	1	4				G2	1		4	0	test-op45	corrected	reader+judge	0:69/0.5 0:78/1 2.5:60/0.5 3:66/0.5 3.5:67/0.5
 br-pvs/p-54/s01/t01/b05	br-pvs	p-54	1	1	5				G2	1		4	0	test-op45	tools_right	reader	0:66/2 0:69/2 2:64/2 2:67/2
-br-pvs/p-54/s01/t01/b06	br-pvs	p-54	1	1	6				G2	1		4	0	test-op45	corrected	reader+judge	0:62/0.5 0:66/0.5 0.5:62/0.5 1:66/0.5 1.5:67/0.5 2:69/0.5 2.5:72/1.5~ 3:78/0.5 3.5:81/0.5~
 br-pvs/p-54/s02/t00/b03	br-pvs	p-54	2	0	3				G2	1		4	0	test-op45	tools_right	reader	0:69/1 3:72/1~
 br-pvs/p-54/s02/t00/b04	br-pvs	p-54	2	0	4				G2	1		4	0	test-op45	tools_right	reader	0:72/0.5 0.5:66/0.5 1:66/1 3:78/1~
 br-pvs/p-54/s02/t01/b03	br-pvs	p-54	2	1	3				G2	1		4	0	test-op45	tools_right	reader	0:57/0.5 0:62/0.5 2.5:76/0.5 2.5:84/0.5 2.5:88/0.5 3:72/0.5 3:81/0.5 3:84/0.5 3.5:69/0.5 3.5:78/0.5 3.5:81/0.5

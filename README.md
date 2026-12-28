@@ -10,7 +10,7 @@ own file format, own `split` values, and a print is in one tier only.
 
 | tier | directory | what | rows | trust |
 |---|---|---|---|---|
-| **checked** | `labels/` | bars checked one by one (tools, blind reader, judge, further stages) | **78,320 bars**, 15 prints of 8 works (18 print ids) | the tier to score on; measured error rates per class below |
+| **checked** | `labels/` | bars checked one by one (tools, blind reader, judge, further stages) | **78,101 bars**, 15 prints of 8 works (18 print ids) | the tier to score on; measured error rates per class below |
 | **bwv248** | `bwv248/` | staves of Bach's Christmas Oratorio labelled from our checked text of the work, which was aligned to each print | **48,699 label bars**, 14 print ids (seven editions) | the text is checked, the single bar on the single print is not: see "BWV 248 from the text" |
 | **tools** | `tools/` | what our tools read on 12 more prints, in one tool state | 128,357 accepted bars, 56,280 open | **not labels.** Nobody checked a bar. For pretraining, pseudo-labels, or as the first step of your own checking |
 
@@ -53,25 +53,25 @@ files by hand, or wait between requests (we waited 90 s).
 
 | print | work | edition | pages read | checked bars | train | test | unchecked |
 |---|---|---|---|---|---|---|---|
-| `hay-pfs` | Haydn, Die Schöpfung | full score, Peters, ca. 1882 | 245 | 28,577 | 26,457 | 2,120 | 888 |
-| `hay-bkch-S` `-A` `-T` `-B` | Haydn, Die Schöpfung | choir parts, Breitkopf & Härtel, ca. 1895 | 4 x 11 | 2,601 | 2,601 | 0 | 361 |
-| `req-ama` | Mozart, Requiem K. 626 | full score, Alte Mozart-Ausgabe, Breitkopf & Härtel 1877 | 103 | 7,424 | 7,424 | 0 | 1,261 |
-| `req-bh` | Mozart, Requiem K. 626 | full score, Breitkopf & Härtel [1812] | 118 | 3,779 | 3,779 | 0 | 2,400 |
-| `br-bw17` | Brahms, Ein deutsches Requiem op. 45 | full score, Sämtliche Werke Bd. 17, Breitkopf & Härtel 1926-27 | 176 | 2,855 | 0 | 2,855 | 164 |
-| `br-rb` | Brahms, op. 45 | vocal score, Rieter-Biedermann | 86 | 4,732 | 0 | 4,732 | 546 |
-| `br-pvs` | Brahms, op. 45 | vocal score, Peters | 93 | 4,624 | 0 | 4,624 | 446 |
+| `hay-pfs` | Haydn, Die Schöpfung | full score, Peters, ca. 1882 | 245 | 28,509 | 26,391 | 2,118 | 956 |
+| `hay-bkch-S` `-A` `-T` `-B` | Haydn, Die Schöpfung | choir parts, Breitkopf & Härtel, ca. 1895 | 4 x 11 | 2,548 | 2,548 | 0 | 414 |
+| `req-ama` | Mozart, Requiem K. 626 | full score, Alte Mozart-Ausgabe, Breitkopf & Härtel 1877 | 103 | 7,413 | 7,413 | 0 | 1,272 |
+| `req-bh` | Mozart, Requiem K. 626 | full score, Breitkopf & Härtel [1812] | 118 | 3,763 | 3,763 | 0 | 2,416 |
+| `br-bw17` | Brahms, Ein deutsches Requiem op. 45 | full score, Sämtliche Werke Bd. 17, Breitkopf & Härtel 1926-27 | 176 | 2,847 | 0 | 2,847 | 172 |
+| `br-rb` | Brahms, op. 45 | vocal score, Rieter-Biedermann | 86 | 4,730 | 0 | 4,730 | 548 |
+| `br-pvs` | Brahms, op. 45 | vocal score, Peters | 93 | 4,622 | 0 | 4,622 | 448 |
 | `mes-pet` | Handel, Messiah | vocal score, Peters ca. 1877 | 166 | 2,896 | 2,680 | 216 | 202 |
-| `mes-lit` | Handel, Messiah | vocal score, Litolff | 210 | 3,844 | 3,655 | 189 | 260 |
-| `eli-pvs` | Mendelssohn, Elias | vocal score, Peters ca. 1890 | 186 | 2,801 | 2,614 | 187 | 254 |
-| `eli-nov` | Mendelssohn, Elijah | vocal score, Novello [1869] | 197 | 5,699 | 5,383 | 316 | 1,659 |
-| `fau-vs` | Fauré, Requiem | vocal score, Hamelle [1900] | 77 | 563 | 429 | 134 | 37 |
+| `mes-lit` | Handel, Messiah | vocal score, Litolff | 210 | 3,807 | 3,619 | 188 | 297 |
+| `eli-pvs` | Mendelssohn, Elias | vocal score, Peters ca. 1890 | 186 | 2,787 | 2,600 | 187 | 268 |
+| `eli-nov` | Mendelssohn, Elijah | vocal score, Novello [1869] | 197 | 5,696 | 5,381 | 315 | 1,662 |
+| `fau-vs` | Fauré, Requiem | vocal score, Hamelle [1900] | 77 | 559 | 425 | 134 | 41 |
 | `ver-esc` | Verdi, Requiem (1874 version) | vocal score, Escudier [1874] | 227 | 3,509 | 3,312 | 197 | 1,008 |
 | `dvo-sim` | Dvořák, Stabat Mater | vocal score, Simrock 1881 | 89 | 1,764 | 1,561 | 203 | 242 |
-| `dvo-nov` | Dvořák, Stabat Mater | vocal score, Novello [1883] | 101 | 2,652 | 2,379 | 273 | 346 |
-| all | | | 2,118 | 78,320 | 62,274 | 16,046 | 10,074 |
+| `dvo-nov` | Dvořák, Stabat Mater | vocal score, Novello [1883] | 101 | 2,651 | 2,378 | 273 | 347 |
+| all | | | 2,118 | 78,101 | 62,071 | 16,030 | 10,293 |
 
 "Pages read" are pages with at least one bar in `labels/` or `unchecked/` (2,118, on 19,560 staves); checked
-bars are on 2,061 of them (18,237 staves).
+bars are on 2,061 of them (18,226 staves).
 
 ### BWV 248 tier (`bwv248/`)
 
@@ -148,9 +148,11 @@ hay-pfs/p-001/y1/t01/b02    hay-pfs  p-001  1      1     2   1      fl          
   `omrdata.parse_word` does). Pitch is the MIDI
   number (60 = middle C) of the note as notated: clef, key signature and the accidentals in force applied; no
   transposition for transposing instruments (`transp` names the crook in `hay-pfs`). `~` after a note: tied to
-  the next note of that pitch. Several notes at one onset: a chord or two voices on the staff. A head shared
-  by two voices is written once by some readers and twice by others (540 bars carry one pitch twice at one
-  onset, 103 of them with the same duration): treat a doubled note as one head.
+  the next note of that pitch. Several notes at one onset: a chord or two voices on the staff. One head with two
+  stems of different lengths (two parts, or two texts that need different rhythms) is two notes: the pitch
+  stands twice at that onset, once per duration (`1.5:72/0.5 1.5:72/1`). With equal lengths it should stand
+  once, but some readers wrote it twice. 555 bars carry one pitch twice at one onset, 101 of them with the same
+  duration. Either way it is one head on the page. See "Known limits" for bars where the second note may be missing.
   `R`: no note in the bar.
 - **Not in the word:** rests (a gap is a rest; that is why `len` is there), enharmonic spelling, voices, stems,
   beams, slurs, articulation, dynamics, text, grace notes, trills and tremolo strokes (a note has the value of
@@ -191,14 +193,14 @@ repository) ran through the same queues; their numbers are the error rates below
    print does not repeat clef and key on every system).
 2. **Blind reader.** One agent transcribes each numbered bar of a staff from the image (the staff with 4.5
    staff spaces above and below, and the start of its system for clef and key) without seeing any tool
-   reading. Equal to the tools' word: state `tools_right`, by `reader` (43,637 bars) — in `hay-pfs` `agree`
-   (23,839) and `agree_regrouped` (1,122: the tool's notes regrouped by position equal the reader's word).
+   reading. Equal to the tools' word: state `tools_right`, by `reader` (43,557 bars) — in `hay-pfs` `agree`
+   (23,804) and `agree_regrouped` (1,122: the tool's notes regrouped by position equal the reader's word).
    Whole octaves apart counts as equal; the label is the reader's word, so its octave is the reader's alone.
    Controls: 4,816 such bars, 4,548 equal the truth, 258 equal it up to whole octaves, 10 differ (0.2 %).
 3. **Judge.** Where the reader differs from the tools, a second agent (not blind) sees the candidate words
    under letters, without knowing whose they are, and decides from the image. The reader's word is a label
-   only if the judge picks it with confidence ≥ 0.7: state `corrected`, by `reader+judge` (5,637;
-   `judged:corrected` 1,027 in `hay-pfs`). Controls: 167 such bars, 158 equal the truth, 5 up to octaves, 4
+   only if the judge picks it with confidence ≥ 0.7: state `corrected`, by `reader+judge` (5,572;
+   `judged:corrected` 1,002 in `hay-pfs`). Controls: 167 such bars, 158 equal the truth, 5 up to octaves, 4
    differ (2.4 %). Three kinds of error were shared by reader and judge: a key sign taken from an accidental
    on the first note, a breve rest read as a breve note, a damaged natural read as a sharp.
 4. **Stage 3**, for bars still disputed or open, bars with a key question, and every correction of a bar the
@@ -216,7 +218,7 @@ repository) ran through the same queues; their numbers are the error rates below
    and `edition check`).
 7. **`hay-pfs` only:** the readings were mapped onto a checked skeleton of the score (441 systems, parts, clef,
    key, metre), every bar without a tools' word was read a second time (`agree_readers`: two blind readings
-   agree, 2,239), and the engraving made from the labels was proofread against the print twice; the 781 bars a
+   agree, 2,235), and the engraving made from the labels was proofread against the print twice; the 781 bars a
    proofreader flagged are in `unchecked/`, as are 103 fixes that no independent reader confirmed.
 
 What this means for a user: most labels (`tools_right`, `agree`: 87 %) rest on the tools and one blind reading
@@ -234,14 +236,15 @@ All values of `state` / `by` in `labels/`:
 
 | state | by | bars | meaning |
 |---|---|---|---|
-| `tools_right` | `reader` | 43,637 | blind reader = tools |
-| `tools_right` | `reader+judge`, `stage3 high` / `medium` / `jury`, `edition check` | 324 | reader and tools differed; judge, stage 3 or the edition check decided for the tools' word |
-| `corrected` | `reader+judge` | 5,637 | the judge confirmed the reader's word against the tools |
-| `corrected` | `stage3 high` / `medium`, `stage3 jury +edition` | 145 | stage 3 (and the edition check) settled a word that differs from the tools |
-| `agree`, `agree_regrouped` | | 24,961 | `hay-pfs`: blind reader = tools (or = the tools' notes regrouped by position) |
-| `agree_readers` | | 2,239 | `hay-pfs`: two blind readers agree, no tool word |
-| `judged:corrected`, `judged:tools_right` | | 1,078 | `hay-pfs`: judge or stage 3 decided for the reader's / the tools' word |
-| `judged:second`, `judged:third`, `fix:third` | | 299 | `hay-pfs`: settled by the second or third blind reading |
+| `tools_right` | `reader` | 43,557 | blind reader = tools |
+| `tools_right` | `reader+judge`, `stage3 high` / `medium` / `jury`, `edition check` | 322 | reader and tools differed; judge, stage 3 or the edition check decided for the tools' word |
+| `corrected` | `reader+judge` | 5,572 | the judge confirmed the reader's word against the tools |
+| `corrected` | `stage3 high` / `medium`, `stage3 jury +edition` | 141 | stage 3 (and the edition check) settled a word that differs from the tools |
+| `agree`, `agree_regrouped` | | 24,926 | `hay-pfs`: blind reader = tools (or = the tools' notes regrouped by position) |
+| `agree_readers` | | 2,235 | `hay-pfs`: two blind readers agree, no tool word |
+| `judged:corrected`, `judged:tools_right` | | 1,053 | `hay-pfs`: judge or stage 3 decided for the reader's / the tools' word |
+| `judged:second`, `judged:third`, `fix:third` | | 278 | `hay-pfs`: settled by the second or third blind reading |
+| `confirmed:jury` | | 17 | `hay-pfs`: a missing note of a head with two stems added; three blind stem lists and a jury agree |
 
 In `unchecked/` the same values occur, and also `none`, `open`, `open:third`, `key_open` (reader and tools
 differ on the key and the key check did not settle it), `contradicted`, `bar_mark`, `misprint`,
@@ -252,7 +255,7 @@ confirmed).
 
 `unchecked/<print>.tsv` has the same columns plus `why`; `word` is filled where a reading exists, and `clef`,
 `key` or `len` is `?` where it is not known. `why` can hold a staff reason and a bar reason joined by `; `
-(992 rows), so the counts below add up to more than the 10,074 rows.
+(992 rows), so the counts below add up to more than the 10,293 rows.
 
 | why contains | bars | with a word |
 |---|---|---|
@@ -261,6 +264,7 @@ confirmed).
 | `state none` (the bar does not map one to one onto a tool bar, or has no clef: no comparison) | 2,327 | 0 |
 | `flagged by a proofreader` (`hay-pfs`) | 781 | 781 |
 | `state key_open` | 265 | 0 |
+| `under review: may lack a note of a head with two stems` (see "Known limits") | 219 | 0 |
 | `state open`, `state open:third` (checks did not settle it) | 170 | 1 |
 | `staff: system without a bar length` | 164 | 0 |
 | `fix not independently confirmed` (`hay-pfs`) | 103 | 103 |
@@ -620,9 +624,13 @@ classes from synthetic pages.
   change, with words that fit the G clef (`p-084/s01/t00`, `p-084/s01/t01`, `p-146/s00/t02`); one `br-pvs`
   staff labelled `C4` shows a G clef (`p-95/s02/t02`). In all of these the words fit the clef that is in force
   at the notes.
-- `len` outside `hay-pfs` is derived, not read: a few systems have odd values (`19/4`, `23/2`), and 272 bars
+- Heads with two stems of different lengths: our first instructions told the readers to write a shared head once, so
+  a label could lose one of the two notes. 17 such bars of `hay-pfs` are corrected (`confirmed:jury`). 219 more bars
+  where a reader's remark mentions a second stem or a second text are withheld (`under review` in `unchecked/`,
+  no word) until they are decided; many of them may have been right. Bars without such a remark were not searched.
+- `len` outside `hay-pfs` is derived, not read: a few systems have odd values (`19/4`, `23/2`), and 272 bars (counted on 27 Dec)
   hold a note that sounds past the next onset (two voices, or a misread value).
-- `req-bh`: most labels are corrections and 2,400 bars are unchecked; the print carries clef and key from
+- `req-bh`: most labels are corrections and 2,416 bars are unchecked; the print carries clef and key from
   earlier systems. `eli-nov`, `dvo-nov`: augmentation dots far from the heads were often missed by the tools;
   a dot that tools and reader both missed is still wrong in the label.
 - Coverage is not uniform: staves were picked for reading where the tools disagreed (first pass) and then
@@ -655,7 +663,8 @@ classes from synthetic pages.
 
 ## Version
 
-Export of 27 Dec 2026, second version (the first had the checked tier only, and `C3` on the 143 staves of the
+Export of 28 Dec 2026: 17 labels corrected and 219 withheld (heads with two stems, see "Known limits"). Before it,
+27 Dec 2026, second version (the first had the checked tier only, and `C3` on the 143 staves of the
 clef correction). The files under `labels/`, `unchecked/`, `misprints/`, `bwv248/`, `tools/`, `geometry/` and
 `sources/` are generated from our working data and are not edited by hand; a correction changes the source and all of them
 are written again, so compare versions by `bar_id`.

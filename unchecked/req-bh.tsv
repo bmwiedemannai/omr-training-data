@@ -2,6 +2,7 @@ bar_id	print	page	system	staff	bar	number	part	transp	clef	key	time	len	change	s
 req-bh/p-006/s00/t04/b04	req-bh	p-006	0	4	4				F4	?		4	0	train	corrected	stage3 high	0:57/1 0:60/1 1:58/1 1:69/1 2:60/0.5 2:67/1 2.5:58/0.5 3:57/0.5 3:69/1 3.5:62/0.5	staff: key not settled
 req-bh/p-006/s00/t04/b05	req-bh	p-006	0	4	5				F4	?		4	0	train	corrected	stage3 high	0:55/1 0:70/0.5 0.5:64/0.5 1:57/1 1:69/0.5 1.5:67/0.5 2:62/1 2:65/1.5 3:55/1 3.5:67/0.25 3.75:65/0.25	staff: key not settled
 req-bh/p-006/s00/t04/b06	req-bh	p-006	0	4	6				F4	?		4	0	train	corrected	stage3 high	0:60/1 0:64/1 1:65/0.5 1:72/1 1.5:64/0.5 2:62/0.5 2:70/2 2.5:60/0.25 2.75:58/0.25 3:64/0.5 3.5:62/0.5	staff: key not settled
+req-bh/p-006/s00/t10/b03	req-bh	p-006	0	10	3				F4	-1		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 req-bh/p-007/s00/t02/b01	req-bh	p-007	0	2	1				F4	?		4	0	train	corrected	reader+judge+keycheck	0:65/0.5 0.5:64/0.5 1:62/0.5 1.5:61/0.5 2:62/1 3:60/1	staff: key not settled
 req-bh/p-007/s00/t02/b02	req-bh	p-007	0	2	2				F4	?		4	0	train	corrected	reader+judge+keycheck	0:58/1 1:70/1 2:69/0.5 3:67/0.5	staff: key not settled
 req-bh/p-007/s00/t02/b03	req-bh	p-007	0	2	3				F4	?		4	0	train	corrected	reader+judge+keycheck	0:65/1 2.25:65/0.25 2.5:69/0.25 2.75:65/0.25 3:60/0.25 3.25:65/0.25 3.5:57/0.25 3.75:60/0.25	staff: key not settled
@@ -39,6 +40,7 @@ req-bh/p-007/s00/t11/b04	req-bh	p-007	0	11	4				F4	?		4	0	train	corrected	reader
 req-bh/p-008/s00/t04/b01	req-bh	p-008	0	4	1				F4	?		4	0	train	corrected	stage3 high	0:58/3 0:60/1 1:61/1 2:60/2 3:57/1	staff: key not settled
 req-bh/p-008/s00/t04/b02	req-bh	p-008	0	4	2				F4	?		5	0	train	corrected	stage3 high	0:58/1	staff: key not settled
 req-bh/p-008/s00/t04/b03	req-bh	p-008	0	4	3				F4	?		4	0	train	corrected	stage3 high	0:65/1~ 1:60/1 1:65/0.25 1.25:67/0.25 1.5:65/0.25 1.75:63/0.25 2:60/0.5 2:62/0.25 2.25:65/0.25 2.5:58/1 2.5:63/0.25 2.75:62/0.25 3:60/0.25 3.25:63/0.25 3.5:57/0.5 3.5:62/0.25 3.75:60/0.25	staff: key not settled
+req-bh/p-008/s00/t07/b05	req-bh	p-008	0	7	5				C1	-1		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-008/s00/t11/b06	req-bh	p-008	0	11	6				C4	-1		4	1	train	contradicted			state contradicted
 req-bh/p-009/s00/t00/b01	req-bh	p-009	0	0	1				G2	?		4	0	train	corrected	reader+judge+keycheck	0:72/1 1.5:84/0.5~ 2:84/0.25 2.25:86/0.25 2.5:84/0.25 2.75:82/0.25 3:81/0.25 3.25:82/0.25 3.5:81/0.25 3.75:79/0.25	staff: key not settled
 req-bh/p-009/s00/t00/b02	req-bh	p-009	0	0	2				G2	?		4	0	train	tools_right	reader	0:78/1 1:79/2 3:78/1	staff: key not settled
@@ -64,6 +66,8 @@ req-bh/p-012/s00/t00/b06	req-bh	p-012	0	0	6				G2	-1		2	0	train	bar_mark			state
 req-bh/p-012/s00/t01/b05	req-bh	p-012	0	1	5				G2	-1		4	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
 req-bh/p-012/s00/t01/b06	req-bh	p-012	0	1	6				G2	-1		2	0	train	none			state none
 req-bh/p-012/s00/t02/b06	req-bh	p-012	0	2	6				C3	-1		2	0	train	bar_mark			state bar_mark
+req-bh/p-012/s00/t04/b02	req-bh	p-012	0	4	2				F4	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+req-bh/p-012/s00/t04/b03	req-bh	p-012	0	4	3				F4	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-012/s00/t04/b06	req-bh	p-012	0	4	6				F4	0		2	0	train	bar_mark			state bar_mark
 req-bh/p-012/s00/t07/b05	req-bh	p-012	0	7	5				C1	-1		4	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
 req-bh/p-012/s00/t07/b06	req-bh	p-012	0	7	6				C1	-1		2	0	train	none			state none
@@ -298,6 +302,8 @@ req-bh/p-035/s01/t02/b01	req-bh	p-035	1	2	1				G2	?		4	0	train	corrected	reader+
 req-bh/p-035/s01/t02/b02	req-bh	p-035	1	2	2				G2	?		4	0	train	corrected	reader+judge+keycheck	0.5:60/0.5 1.5:60/0.5 2.5:57/0.5 3.5:53/0.5	staff: key not settled
 req-bh/p-035/s01/t02/b03	req-bh	p-035	1	2	3				G2	?		4	0	train	corrected	reader+judge+keycheck	0.5:65/0.5 1.5:70/0.5 2.5:70/0.5 3.5:70/0.5	staff: key not settled
 req-bh/p-035/s01/t02/b08	req-bh	p-035	1	2	8				G2	?		4	0	train	corrected	reader+judge+keycheck	0:65/2 3:65/1	staff: key not settled
+req-bh/p-035/s01/t04/b01	req-bh	p-035	1	4	1				G2	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+req-bh/p-035/s01/t05/b07	req-bh	p-035	1	5	7				F4-8	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-036/s00/t05/b08	req-bh	p-036	0	5	8				C1	-2		4	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
 req-bh/p-036/s00/t05/b09	req-bh	p-036	0	5	9				C1	-2		4	0	train	none			state none
 req-bh/p-036/s00/t07/b03	req-bh	p-036	0	7	3				C4	-2		4	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
@@ -1002,6 +1008,7 @@ req-bh/p-063/s00/t11/b03	req-bh	p-063	0	11	3				F4	?		6	0	train	corrected	reader
 req-bh/p-063/s00/t11/b04	req-bh	p-063	0	11	4				F4	?		6	0	train	tools_right	reader	0:49/1.5 1.5:45/1.5 3:50/1.5 4.5:45/1.5	staff: key not settled
 req-bh/p-063/s00/t11/b05	req-bh	p-063	0	11	5				F4	?		6	0	train	tools_right	reader	0:52/1 1.5:45/1 3:53/1 4.5:45/1	staff: key not settled
 req-bh/p-063/s00/t11/b06	req-bh	p-063	0	11	6				F4	?		6	0	train	tools_right	reader	0:55/1 1.5:43/1 3:44/1 4.5:56/1	staff: key not settled
+req-bh/p-064/s00/t04/b02	req-bh	p-064	0	4	2				F4	-1		6	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-064/s00/t06/b03	req-bh	p-064	0	6	3				?	?		6	0	train	none			staff: key not settled; odd neighbour: next to a bar space with no or two readings
 req-bh/p-064/s00/t06/b04	req-bh	p-064	0	6	4				?	?		6	0	train	none			staff: key not settled; odd neighbour: next to a bar space with no or two readings
 req-bh/p-064/s00/t11/b05	req-bh	p-064	0	11	5				F4	-1		6	0	train	tools_right	reader	0:52/1 1.5:53/1 3:54/1 4.5:54/1	odd neighbour: next to a bar space with no or two readings
@@ -1104,6 +1111,9 @@ req-bh/p-069/s00/t09/b07	req-bh	p-069	0	9	7				G2	?		4	0	train	corrected	reader+
 req-bh/p-069/s00/t11/b05	req-bh	p-069	0	11	5				F4	?		4	0	train	corrected	reader+judge+keycheck	0:43/2 2:43/2	staff: key not settled
 req-bh/p-069/s00/t11/b06	req-bh	p-069	0	11	6				F4	?		4	0	train	corrected	reader+judge+keycheck	0:48/0.5 0.5:60/0.5 1:63/0.5 1.5:60/0.5 2.5:58/0.5 3:61/0.5 3.5:58/0.5	staff: key not settled
 req-bh/p-069/s00/t11/b07	req-bh	p-069	0	11	7				F4	?		4	0	train	tools_right	reader	0.5:56/0.5 1:60/0.5 1.5:56/0.5 2.5:53/0.5 3:56/0.5 3.5:53/0.5	staff: key not settled
+req-bh/p-070/s00/t03/b01	req-bh	p-070	0	3	1				G2	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+req-bh/p-070/s00/t03/b04	req-bh	p-070	0	3	4				G2	0		4	0	train	corrected	stage3 high		under review: may lack a note of a head with two stems
+req-bh/p-070/s00/t04/b01	req-bh	p-070	0	4	1				F4	-2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-070/s00/t07/b03	req-bh	p-070	0	7	3				C1	-2		4	0	train	tools_right	reader	0:70/1 1:70/0.5 1.5:70/0.5 2:73/1 3:73/0.5 3.5:73/0.5	odd neighbour: next to a bar space with no or two readings
 req-bh/p-070/s00/t07/b04	req-bh	p-070	0	7	4				C1	-2		4	0	train	none			state none
 req-bh/p-071/s00/t00/b03	req-bh	p-071	0	0	3				G2	?		4	0	train	corrected	reader+judge+keycheck	0:60/0.25 0.25:63/0.25 0.5:67/0.25 0.75:65/0.25 1:64/0.25 1.25:67/0.25 1.5:60/0.25 1.75:64/0.25 2:65/0.25 2.25:69/0.25 2.5:62/0.25 2.75:65/0.25 3:67/0.25 3.25:70/0.25 3.5:65/0.25 3.75:74/0.25	staff: key not settled
@@ -1124,6 +1134,7 @@ req-bh/p-071/s00/t09/b05	req-bh	p-071	0	9	5				C3	?		4	0	train	corrected	reader+
 req-bh/p-071/s00/t11/b03	req-bh	p-071	0	11	3				G2	?		4	0	train	corrected	reader+judge+keycheck	0:48/0.25 0.25:51/0.25 0.5:55/0.25 0.75:53/0.25 1:52/0.25 1.25:55/0.25 1.5:48/0.25 1.75:52/0.25 2:53/0.25 2.25:57/0.25 2.5:50/0.25 2.75:53/0.25 3:55/0.25 3.25:58/0.25 3.5:53/0.25 3.75:62/0.25	staff: key not settled
 req-bh/p-071/s00/t11/b04	req-bh	p-071	0	11	4				G2	?		4	0	train	corrected	reader+judge+keycheck	0:52/0.25 0.25:55/0.25 0.5:48/0.25 0.75:52/0.25 1:53/0.25 1.25:57/0.25 1.5:52/0.25 1.75:60/0.25 2:50/0.25 2.25:53/0.25 2.5:46/0.25 2.75:50/0.25 3:52/0.25 3.25:55/0.25 3.5:48/0.25 3.75:52/0.25	staff: key not settled
 req-bh/p-071/s00/t11/b05	req-bh	p-071	0	11	5				G2	?		4	0	train	corrected	reader+judge+keycheck	0:53/0.25 0.25:57/0.25 0.5:62/0.25 0.75:60/0.25 1:58/0.25 1.25:62/0.25 1.5:57/0.25 1.75:65/0.25 2:55/0.25 2.25:58/0.25 2.5:53/0.25 2.75:62/0.25 3:52/0.25 3.25:55/0.25 3.5:50/0.25 3.75:58/0.25	staff: key not settled
+req-bh/p-072/s00/t05/b04	req-bh	p-072	0	5	4				C3	-2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-073/s00/t00/b01	req-bh	p-073	0	0	1				G2	?		4	0	train	corrected	reader+judge+keycheck	0:63/2 2:63/2	staff: key not settled
 req-bh/p-073/s00/t00/b02	req-bh	p-073	0	0	2				G2	?		4	0	train	bar_mark			staff: key not settled; odd neighbour: next to a bar space with no or two readings
 req-bh/p-073/s00/t00/b03	req-bh	p-073	0	0	3				G2	?		4	0	train	none			staff: key not settled; state none
@@ -1715,6 +1726,7 @@ req-bh/p-092/s00/t09/b06	req-bh	p-092	0	9	6				C4	-2		4	0	train	tools_right	read
 req-bh/p-092/s00/t09/b07	req-bh	p-092	0	9	7				C4	-2		4	0	train	none			state none
 req-bh/p-093/s00/t01/b01	req-bh	p-093	0	1	1				G2	2		4	0	train	none			odd neighbour: next to a bar space with no or two readings
 req-bh/p-093/s00/t01/b02	req-bh	p-093	0	1	2				G2	2		4	0	train	none			odd neighbour: next to a bar space with no or two readings
+req-bh/p-093/s00/t03/b01	req-bh	p-093	0	3	1				G2	0		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 req-bh/p-093/s00/t07/b03	req-bh	p-093	0	7	3				C1	2		4	0	train	none			state none
 req-bh/p-093/s00/t07/b04	req-bh	p-093	0	7	4				C1	2		4	0	train	tools_right	reader	0:79/1 1:78/0.5 1.5:78/0.5 2:76/1 3:74/1	odd neighbour: next to a bar space with no or two readings
 req-bh/p-093/s00/t09/b03	req-bh	p-093	0	9	3				C4	2		4	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
@@ -2137,6 +2149,7 @@ req-bh/p-115/s00/t02/b11	req-bh	p-115	0	2	11				C3	-1		3	0	train	bar_mark			odd 
 req-bh/p-115/s00/t02/b12	req-bh	p-115	0	2	12				C3	-1		3	0	train	none			state none
 req-bh/p-115/s00/t08/b11	req-bh	p-115	0	8	11				C3	-1		3	0	train	tools_right	reader	0:65/3	odd neighbour: next to a bar space with no or two readings
 req-bh/p-115/s00/t08/b12	req-bh	p-115	0	8	12				C3	-1		3	0	train	none			state none
+req-bh/p-115/s00/t10/b09	req-bh	p-115	0	10	9				F4	-1		3	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-115/s00/t10/b11	req-bh	p-115	0	10	11				F4	-1		3	0	train	tools_right	reader	0:53/3	odd neighbour: next to a bar space with no or two readings
 req-bh/p-115/s00/t10/b12	req-bh	p-115	0	10	12				F4	-1		3	0	train	none			state none
 req-bh/p-115/s00/t11/b07	req-bh	p-115	0	11	7				F4	-1		3	0	train	none			state none
@@ -2274,6 +2287,8 @@ req-bh/p-123/s00/t02/b01	req-bh	p-123	0	2	1				C3	-1		4	0	train	none			state non
 req-bh/p-123/s00/t02/b02	req-bh	p-123	0	2	2				C3	-1		4	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
 req-bh/p-123/s00/t02/b03	req-bh	p-123	0	2	3				C3	-1		4	0	train	none			state none
 req-bh/p-123/s00/t02/b04	req-bh	p-123	0	2	4				C3	-1		5	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
+req-bh/p-123/s00/t03/b01	req-bh	p-123	0	3	1				G2	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+req-bh/p-123/s00/t04/b05	req-bh	p-123	0	4	5				F4	-1		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-123/s00/t06/b03	req-bh	p-123	0	6	3				F4	0		4	0	train	none			state none
 req-bh/p-123/s00/t06/b04	req-bh	p-123	0	6	4				F4	0		5	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
 req-bh/p-124/s00/t00/b01	req-bh	p-124	0	0	1				F4	?		4	0	train	corrected	reader+judge+keycheck	0:76/0.5 0.5:77/0.25 0.75:76/0.25 1:74/0.25 1.25:72/0.25 1.5:71/0.25 1.75:69/0.25 2:68/0.5 2.5:71/0.5 3:76/0.5 3.5:74/0.5	staff: key not settled
@@ -2348,6 +2363,7 @@ req-bh/p-126/s00/t11/b01	req-bh	p-126	0	11	1				F4	?		4	0	train	tools_right	read
 req-bh/p-126/s00/t11/b02	req-bh	p-126	0	11	2				F4	?		4	0	train	tools_right	reader	0:51/0.5 0.5:50/0.25 0.75:51/0.25 1:53/0.5 1.5:51/0.25 1.75:53/0.25 2:55/0.5 2.5:53/0.5 3:51/0.5 3.5:50/0.5	staff: key not settled
 req-bh/p-126/s00/t11/b03	req-bh	p-126	0	11	3				F4	?		4	0	train	corrected	reader+judge+keycheck	0:48/0.5 0.5:50/0.25 0.75:51/0.25 1:53/1.5 2.5:51/0.5 3:50/0.5 3.5:48/0.5	staff: key not settled
 req-bh/p-126/s00/t11/b04	req-bh	p-126	0	11	4				F4	?		4	0	train	corrected	reader+judge+keycheck	0:46/0.5 0.5:55/0.25 0.75:53/0.25 1:51/0.25 1.25:48/0.25 1.5:50/0.25 1.75:51/0.25 2:53/0.5 2.5:53/0.5 3:53/0.5 3.5:53/0.5	staff: key not settled
+req-bh/p-127/s00/t03/b03	req-bh	p-127	0	3	3				G2	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 req-bh/p-128/s00/t01/b01	req-bh	p-128	0	1	1				G2	?		4	0	train	tools_right	reader	2.5:62/0.5 3:62/0.5 3.5:62/0.5	staff: key not settled
 req-bh/p-128/s00/t01/b02	req-bh	p-128	0	1	2				G2	?		4	0	train	tools_right	reader	0:63/0.25 0.25:65/0.25 0.5:63/0.25 0.75:62/0.25 1:64/0.25 1.25:65/0.25 1.5:62/0.25 1.75:64/0.25 2:65/0.25 2.25:67/0.25 2.5:65/0.25 2.75:64/0.25 3:66/0.25 3.25:67/0.25 3.5:64/0.25 3.75:66/0.25	staff: key not settled
 req-bh/p-128/s00/t01/b03	req-bh	p-128	0	1	3				G2	?		4	0	train	tools_right	reader	0:67/0.5 0.5:62/0.5 1:67/0.5 1.5:65/0.5 2:64/0.5 2.5:57/0.5 3:69/0.5 3.5:67/0.5	staff: key not settled

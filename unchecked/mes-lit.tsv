@@ -5,6 +5,7 @@ mes-lit/p-004/s04/t01/b04	mes-lit	p-004	4	1	4				F4	1		4	0	train	tools_right	rea
 mes-lit/p-005/s02/t01/b01	mes-lit	p-005	2	1	1				F4	1		4	0	train	tools_right	reader	0:55/1 1:43/1 2:55/1 3:54/1	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-005/s02/t01/b02	mes-lit	p-005	2	1	2				F4	1		4	0	train	none			state none
 mes-lit/p-005/s02/t01/b03	mes-lit	p-005	2	1	3				F4	1		4	0	train	tools_right	reader	0:52/2 2:40/2	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-005/s04/t01/b05	mes-lit	p-005	4	1	5				F4	1		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-006/s03/t00/b03	mes-lit	p-006	3	0	3				G2	4		4	0	train	none			state none
 mes-lit/p-006/s03/t00/b04	mes-lit	p-006	3	0	4				G2	4		4	0	train	tools_right	reader	0:73/0.75 0.75:71/0.25 1:69/1 3:73/0.75 3.75:73/0.25	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-008/s01/t01/b02	mes-lit	p-008	1	1	2				F4	4		4	0	train	tools_right	reader	3.5:59/0.5	odd neighbour: next to a bar space with no or two readings
@@ -33,6 +34,8 @@ mes-lit/p-013/s02/t00/b02	mes-lit	p-013	2	0	2				G2	3		3	0	train	tools_right	rea
 mes-lit/p-013/s02/t00/b05	mes-lit	p-013	2	0	5				G2	3		3	0	train	tools_right	reader	0:68/0.5 0.5:66/0.5 1:64/1 2:69/1	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-013/s02/t00/b06	mes-lit	p-013	2	0	6				G2	3		3	0	train	none			state none
 mes-lit/p-013/s02/t00/b07	mes-lit	p-013	2	0	7				G2	3		3	0	train	tools_right	reader	0:68/0.5 0.5:66/0.5 1:64/1	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-017/s00/t02/b04	mes-lit	p-017	0	2	4				G2	3		7/2	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+mes-lit/p-019/s00/t00/b05	mes-lit	p-019	0	0	5				G2	3		3	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 mes-lit/p-022/s02/t02/b02	mes-lit	p-022	2	2	2				F4	-1		3/2	0	train	tools_right	reader	0:48/1 1:53/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-022/s02/t02/b03	mes-lit	p-022	2	2	3				F4	-1		3/2	0	train	none			state none
 mes-lit/p-022/s02/t02/b04	mes-lit	p-022	2	2	4				F4	-1		3/2	0	train	tools_right	reader	0:57/1 1:62/0.5	odd neighbour: next to a bar space with no or two readings
@@ -49,6 +52,7 @@ mes-lit/p-025/s03/t02/b05	mes-lit	p-025	3	2	5				F4	-1		4	0	train	open			state o
 mes-lit/p-026/s00/t02/b01	mes-lit	p-026	0	2	1				F4	-1		4	0	train	none			state none
 mes-lit/p-026/s01/t00/b01	mes-lit	p-026	1	0	1				F4	-1		4	0	train	none			state none
 mes-lit/p-026/s01/t00/b02	mes-lit	p-026	1	0	2				F4	-1		4	0	train	tools_right	reader	0:50/1 1:50/1 3:55/1	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-032/s00/t03/b02	mes-lit	p-032	0	3	2				F4	-2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-032/s01/t00/b02	mes-lit	p-032	1	0	2				?	?		4	0	train	none			staff: key not settled; state none
 mes-lit/p-032/s01/t01/b02	mes-lit	p-032	1	1	2				G2	-2		4	0	train	none			state none
 mes-lit/p-032/s01/t02/b02	mes-lit	p-032	1	2	2				?	?		4	0	train	none			staff: key not settled; state none
@@ -58,23 +62,30 @@ mes-lit/p-035/s02/t02/b02	mes-lit	p-035	2	2	2				F4	?		3	0	train	tools_right	rea
 mes-lit/p-035/s02/t02/b03	mes-lit	p-035	2	2	3				F4	?		3	0	train	open			staff: key not settled; state open
 mes-lit/p-035/s02/t02/b04	mes-lit	p-035	2	2	4				F4	?		3	0	train	open			staff: key not settled; state open
 mes-lit/p-035/s02/t02/b05	mes-lit	p-035	2	2	5				F4	?		3	0	train	open			staff: key not settled; state open
+mes-lit/p-035/s04/t00/b05	mes-lit	p-035	4	0	5				G2	2		3	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-036/s04/t02/b01	mes-lit	p-036	4	2	1				F4	2		3	0	train	tools_right	reader	0:56/0.5 0.5:52/0.5 1:56/0.5 1.5:57/1	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-036/s04/t02/b02	mes-lit	p-036	4	2	2				F4	2		3	0	train	none			state none
+mes-lit/p-037/s02/t00/b01	mes-lit	p-037	2	0	1				G2	2		3	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-037/s02/t00/b02	mes-lit	p-037	2	0	2				G2	2		3	0	train	tools_right	reader	0:67/3~	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-037/s02/t00/b03	mes-lit	p-037	2	0	3				G2	2		3	0	train	none			state none
 mes-lit/p-038/s04/t02/b02	mes-lit	p-038	4	2	2				F4	2		3	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-038/s04/t02/b03	mes-lit	p-038	4	2	3				F4	2		3	0	train	none			state none
 mes-lit/p-039/s00/t03/b05	mes-lit	p-039	0	3	5				F4	2		3	0	train	open			state open
+mes-lit/p-039/s01/t05/b02	mes-lit	p-039	1	5	2				F4	2		3	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-042/s02/t01/b04	mes-lit	p-042	2	1	4				F4	2		3	0	train	tools_right	reader	0:58/1 1:46/0.5 1.5:47/0.5 2:50/0.5 2.5:47/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-042/s02/t01/b05	mes-lit	p-042	2	1	5				F4	2		3	0	train	none			state none
 mes-lit/p-043/s00/t01/b01	mes-lit	p-043	0	1	1				F4	2		4	0	train	tools_right	reader	0:59/0.25 0.25:58/0.25 0.5:59/0.25 0.75:58/0.25 1:59/0.25 1.25:58/0.25 1.5:59/0.25 1.75:58/0.25 2:59/0.5 2.5:47/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-043/s00/t01/b02	mes-lit	p-043	0	1	2				F4	2		4	0	train	none			state none
+mes-lit/p-043/s04/t00/b01	mes-lit	p-043	4	0	1				F4	2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-043/s04/t02/b01	mes-lit	p-043	4	2	1				F4	2		4	0	train	none			state none
 mes-lit/p-043/s04/t02/b02	mes-lit	p-043	4	2	2				F4	2		4	0	train	tools_right	reader	0:42/2 2:47/0.5 2.5:47/0.5 3:47/0.5 3.5:47/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-046/s04/t01/b03	mes-lit	p-046	4	1	3				G2	2		4	0	train	none			state none
 mes-lit/p-046/s04/t01/b04	mes-lit	p-046	4	1	4				G2	2		4	0	train	tools_right	reader	0:74/0.5 0.5:70/0.5 1:71/0.5 1.5:67/0.5 2:66/0.5 2.5:70/0.5 3:71/0.5 3.5:64/0.5	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-046/s04/t01/b05	mes-lit	p-046	4	1	5				G2	2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-046/s04/t02/b03	mes-lit	p-046	4	2	3				F4	2		4	0	train	none			state none
 mes-lit/p-046/s04/t02/b04	mes-lit	p-046	4	2	4				F4	2		4	0	train	tools_right	reader	0:59/0.5 0.5:54/0.5 1:55/0.5 1.5:52/0.5 2:54/0.5 2.5:52/0.5 3:50/0.5 3.5:52/0.5	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-049/s02/t02/b02	mes-lit	p-049	2	2	2				G2	1		11/2	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+mes-lit/p-055/s01/t01/b02	mes-lit	p-055	1	1	2				G2	1		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-058/s03/t01/b01	mes-lit	p-058	3	1	1				F4	1		4	0	train	tools_right	reader	0.5:59/0.5 1:60/0.5 1.5:62/0.5 2:64/1 3:52/0.5 3.5:55/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-058/s03/t01/b02	mes-lit	p-058	3	1	2				F4	1		4	0	train	none			state none
 mes-lit/p-059/s00/t01/b05	mes-lit	p-059	0	1	5				F4	0		6	0	train	tools_right	reader	0:43/6	odd neighbour: next to a bar space with no or two readings
@@ -103,6 +114,7 @@ mes-lit/p-059/s06/t01/b03	mes-lit	p-059	6	1	3				F4	0		6	0	train	none			state no
 mes-lit/p-059/s06/t01/b04	mes-lit	p-059	6	1	4				F4	0		6	0	train	tools_right	reader	0:58/1.5 1.5:55/1.5 3:53/1.5 5.5:50/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-060/s01/t00/b01	mes-lit	p-060	1	0	1				G2	?		4	0	train	tools_right	reader	0:72/1	staff: key not settled
 mes-lit/p-060/s01/t00/b02	mes-lit	p-060	1	0	2				G2	?		4	0	train	tools_right	reader	3.5:65/0.5	staff: key not settled
+mes-lit/p-061/s02/t00/b01	mes-lit	p-061	2	0	1				G2	0		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-061/s02/t02/b01	mes-lit	p-061	2	2	1				F4	?		4	0	train	tools_right	reader	0:47/2 3:49/1	staff: key not settled
 mes-lit/p-061/s02/t02/b02	mes-lit	p-061	2	2	2				F4	?		4	0	train	tools_right	reader	0:54/1	staff: key not settled
 mes-lit/p-061/s02/t02/b03	mes-lit	p-061	2	2	3				F4	?		4	0	train	tools_right	reader	0:62/0.5 0.5:62/0.5 1:62/0.5 1.5:62/0.5 2:62/0.5 2.5:62/0.5 3:62/0.5 3.5:62/0.5	staff: key not settled
@@ -117,8 +129,11 @@ mes-lit/p-067/s02/t02/b02	mes-lit	p-067	2	2	2				F4	?		4	0	train	tools_right	rea
 mes-lit/p-067/s02/t02/b03	mes-lit	p-067	2	2	3				F4	?		4	0	train	tools_right	reader	0:46/1 1:53/2 3:52/1	staff: key not settled
 mes-lit/p-069/s02/t02/b03	mes-lit	p-069	2	2	3				F4	-2		4	0	train	none			state none
 mes-lit/p-069/s02/t02/b04	mes-lit	p-069	2	2	4				F4	-2		4	0	train	tools_right	reader	0:48/4	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-070/s03/t00/b03	mes-lit	p-070	3	0	3				G2	-2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
+mes-lit/p-072/s00/t00/b01	mes-lit	p-072	0	0	1				G2	-2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 mes-lit/p-072/s01/t01/b01	mes-lit	p-072	1	1	1				F4	-2		4	0	train	none			state none
 mes-lit/p-072/s01/t01/b02	mes-lit	p-072	1	1	2				F4	-2		4	0	train	tools_right	reader	0:53/1 1:51/1 2:50/1 3:45/1	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-072/s03/t00/b02	mes-lit	p-072	3	0	2				G2	0		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-073/s04/t00/b01	mes-lit	p-073	4	0	1				G2	-2		6	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-073/s04/t00/b02	mes-lit	p-073	4	0	2				G2	-2		6	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-074/s00/t02/b03	mes-lit	p-074	0	2	3				F4	-2		6	0	test-np	none			state none
@@ -129,6 +144,7 @@ mes-lit/p-079/s00/t02/b03	mes-lit	p-079	0	2	3				G2	-2		4	0	train	tools_right	re
 mes-lit/p-082/s00/t05/b01	mes-lit	p-082	0	5	1				F4	-2		4	0	train	open			state open
 mes-lit/p-083/s00/t02/b03	mes-lit	p-083	0	2	3				G2	-2		4	0	train	open			state open
 mes-lit/p-083/s01/t03/b04	mes-lit	p-083	1	3	4				F4	-2		4	0	train	open			state open
+mes-lit/p-084/s00/t01/b03	mes-lit	p-084	0	1	3				G2	-2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-084/s00/t03/b03	mes-lit	p-084	0	3	3				F4	-2		4	0	train	none			state none
 mes-lit/p-084/s00/t03/b04	mes-lit	p-084	0	3	4				F4	-2		2	0	train	tools_right	reader	0:51/0.75 0.75:55/0.25 1:53/0.75 1.75:56/0.25	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-086/s03/t00/b03	mes-lit	p-086	3	0	3				G2	-3		4	0	train	tools_right	reader	0:65/1 1.5:65/0.5 2:63/1.5 3.5:63/0.5	odd neighbour: next to a bar space with no or two readings
@@ -136,6 +152,7 @@ mes-lit/p-086/s03/t00/b04	mes-lit	p-086	3	0	4				G2	-3		4	0	train	none			state n
 mes-lit/p-087/s02/t02/b01	mes-lit	p-087	2	2	1				F4	-3		4	0	train	none			state none
 mes-lit/p-087/s02/t02/b02	mes-lit	p-087	2	2	2				F4	-3		4	0	train	open			state open
 mes-lit/p-089/s03/t02/b02	mes-lit	p-089	3	2	2				F4	-3		4	0	train	open			state open
+mes-lit/p-090/s02/t02/b01	mes-lit	p-090	2	2	1				G2	-3		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-091/s00/t02/b01	mes-lit	p-091	0	2	1				?	?		4	0	train	none			staff: key not settled; state none
 mes-lit/p-091/s01/t00/b02	mes-lit	p-091	1	0	2				G2	-3		4	0	train	none			state none
 mes-lit/p-091/s01/t00/b03	mes-lit	p-091	1	0	3				G2	-3		4	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
@@ -178,18 +195,22 @@ mes-lit/p-121/s02/t02/b04	mes-lit	p-121	2	2	4				F4	3		4	0	train	tools_right	rea
 mes-lit/p-121/s02/t02/b05	mes-lit	p-121	2	2	5				F4	3		4	0	train	none			state none
 mes-lit/p-123/s00/t02/b01	mes-lit	p-123	0	2	1				F4	3		4	0	train	none			state none
 mes-lit/p-124/s02/t00/b01	mes-lit	p-124	2	0	1				G2	-1		4	0	train	open			state open
+mes-lit/p-124/s02/t01/b01	mes-lit	p-124	2	1	1				F4	-1		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
+mes-lit/p-126/s01/t02/b01	mes-lit	p-126	1	2	1				G2	-1		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 mes-lit/p-128/s01/t03/b03	mes-lit	p-128	1	3	3				F4	-1		4	0	train	none			state none
 mes-lit/p-128/s01/t03/b04	mes-lit	p-128	1	3	4				F4	-1		4	0	train	tools_right	reader	0.5:53/0.5 1:53/0.5 1.5:53/0.5 2:58/1 3.5:58/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-132/s00/t01/b05	mes-lit	p-132	0	1	5				G2	-1		4	0	train	tools_right	reader	2:69/2	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-132/s00/t01/b06	mes-lit	p-132	0	1	6				G2	-1		4	0	train	none			state none
 mes-lit/p-132/s00/t02/b05	mes-lit	p-132	0	2	5				G2	-1		4	0	train	tools_right	reader	2:77/2	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-132/s00/t02/b06	mes-lit	p-132	0	2	6				G2	-1		4	0	train	none			state none
+mes-lit/p-132/s01/t00/b02	mes-lit	p-132	1	0	2				G2	0		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-138/s04/t00/b03	mes-lit	p-138	4	0	3				G2	-1		3	0	train	none			state none
 mes-lit/p-138/s04/t00/b04	mes-lit	p-138	4	0	4				G2	-1		3	0	train	tools_right	reader	0:65/1 1:74/0.5 1.5:72/0.5 2:70/0.5 2.5:69/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-139/s00/t00/b03	mes-lit	p-139	0	0	3				G2	-1		3	0	train	none			state none
 mes-lit/p-139/s00/t00/b04	mes-lit	p-139	0	0	4				G2	-1		3	0	train	tools_right	reader	0:68/0.5 0.5:67/0.5 1:70/0.5 1.5:68/0.5 2:67/0.5 2.5:65/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-139/s00/t02/b03	mes-lit	p-139	0	2	3				F4	-1		3	0	train	none			state none
 mes-lit/p-139/s00/t02/b04	mes-lit	p-139	0	2	4				F4	-1		3	0	train	tools_right	reader	0:46/1 2:58/1	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-142/s00/t01/b04	mes-lit	p-142	0	1	4				G2	-2		4	0	test-np	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-147/s04/t01/b02	mes-lit	p-147	4	1	2				F4	-2		6	0	train	tools_right	reader	0:50/1 1.5:54/1 3:55/1.5 5.5:60/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-147/s04/t01/b03	mes-lit	p-147	4	1	3				F4	-2		6	0	train	none			state none
 mes-lit/p-147/s04/t01/b04	mes-lit	p-147	4	1	4				F4	-2		6	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
@@ -205,28 +226,35 @@ mes-lit/p-156/s03/t02/b02	mes-lit	p-156	3	2	2				F4	0		4	0	train	tools_right	rea
 mes-lit/p-156/s04/t00/b02	mes-lit	p-156	4	0	2				?	?		4	0	train	none			staff: key not settled; state none
 mes-lit/p-156/s04/t02/b02	mes-lit	p-156	4	2	2				F4	0		4	0	train	none			state none
 mes-lit/p-157/s00/t00/b01	mes-lit	p-157	0	0	1				F4	?		6	0	train	tools_right	reader	0:54/0.5 0.5:55/0.5 1:54/0.5 1.5:52/0.5 2:54/0.5 2.5:50/0.5 3:56/0.5 3.5:57/0.5 4:56/0.5 4.5:54/0.5 5:56/0.5 5.5:52/0.5	staff: key not settled
+mes-lit/p-157/s01/t00/b01	mes-lit	p-157	1	0	1				F4	0		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 mes-lit/p-157/s03/t00/b01	mes-lit	p-157	3	0	1				F4	0		4	0	train	open			state open
+mes-lit/p-157/s03/t00/b02	mes-lit	p-157	3	0	2				F4	0		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-159/s00/t05/b04	mes-lit	p-159	0	5	4				F4	?		3	0	train	key_open			staff: key not settled; state key_open
 mes-lit/p-159/s00/t05/b05	mes-lit	p-159	0	5	5				F4	?		3	0	train	tools_right	reader	0:55/1 1.5:55/0.5 2:55/0.5 2.5:55/0.5	staff: key not settled
 mes-lit/p-159/s00/t05/b06	mes-lit	p-159	0	5	6				F4	?		3	0	train	tools_right	reader	0:57/1 1.5:57/0.5 2:57/0.5 2.5:57/0.5	staff: key not settled
 mes-lit/p-161/s00/t01/b01	mes-lit	p-161	0	1	1				?	?		3	0	train	none			staff: key not settled; odd neighbour: next to a bar space with no or two readings
 mes-lit/p-161/s00/t01/b02	mes-lit	p-161	0	1	2				?	?		3	0	train	none			staff: key not settled; odd neighbour: next to a bar space with no or two readings
 mes-lit/p-164/s03/t00/b03	mes-lit	p-164	3	0	3				G2	0		5/2	0	test-np	open			state open
+mes-lit/p-165/s00/t00/b07	mes-lit	p-165	0	0	7				G2	0		3	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-165/s04/t00/b01	mes-lit	p-165	4	0	1				G2	0		3	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-165/s04/t00/b02	mes-lit	p-165	4	0	2				G2	0		3	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-165/s04/t00/b03	mes-lit	p-165	4	0	3				G2	0		3	0	train	tools_right	reader	1:69/1 2:71/1	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-167/s01/t00/b06	mes-lit	p-167	1	0	6				G2	2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 mes-lit/p-172/s00/t01/b03	mes-lit	p-172	0	1	3				G2	2		4	0	train	open			state open
 mes-lit/p-177/s01/t01/b04	mes-lit	p-177	1	1	4				F4	4		3	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-177/s01/t01/b05	mes-lit	p-177	1	1	5				F4	4		3	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-177/s01/t01/b06	mes-lit	p-177	1	1	6				F4	4		3	0	train	tools_right	reader	0:49/1 1:47/1 2:45/1	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-177/s03/t02/b03	mes-lit	p-177	3	2	3				F4	4		3	0	train	tools_right	reader	1.5:52/0.5 2:51/0.5 2.5:49/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-177/s03/t02/b04	mes-lit	p-177	3	2	4				F4	4		3	0	train	none			state none
+mes-lit/p-177/s04/t00/b07	mes-lit	p-177	4	0	7				G2	4		3	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-178/s02/t00/b06	mes-lit	p-178	2	0	6				G2	4		3	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-178/s02/t00/b07	mes-lit	p-178	2	0	7				G2	4		3	0	train	none			state none
 mes-lit/p-178/s03/t00/b04	mes-lit	p-178	3	0	4				G2	4		3	0	train	none			state none
 mes-lit/p-178/s03/t00/b05	mes-lit	p-178	3	0	5				G2	4		3	0	train	tools_right	reader	1:64/1 2:68/1	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-186/s01/t00/b04	mes-lit	p-186	1	0	4				F4	2		3	0	train	open			state open
+mes-lit/p-186/s04/t00/b05	mes-lit	p-186	4	0	5				G2	-2		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-188/s01/t00/b01	mes-lit	p-188	1	0	1				G2	-3		4	0	train	open			state open
+mes-lit/p-188/s03/t00/b02	mes-lit	p-188	3	0	2				G2	-3		4	0	train	tools_right	reader		under review: may lack a note of a head with two stems
 mes-lit/p-191/s00/t01/b02	mes-lit	p-191	0	1	2				G2	-3		4	0	train	none			state none
 mes-lit/p-191/s00/t01/b03	mes-lit	p-191	0	1	3				G2	-3		4	0	train	tools_right	reader	0:67/1.5 1.5:65/0.5 2:63/1 3.5:63/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-191/s00/t03/b02	mes-lit	p-191	0	3	2				F4	-3		4	0	train	none			state none
@@ -252,10 +280,19 @@ mes-lit/p-197/s03/t00/b04	mes-lit	p-197	3	0	4				G2	-2		3	0	train	none			odd nei
 mes-lit/p-199/s04/t01/b01	mes-lit	p-199	4	1	1				F4	-2		3	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-199/s04/t01/b02	mes-lit	p-199	4	1	2				F4	-2		3	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-199/s04/t01/b03	mes-lit	p-199	4	1	3				F4	-2		3	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-203/s00/t01/b03	mes-lit	p-203	0	1	3				G2	2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+mes-lit/p-203/s01/t03/b01	mes-lit	p-203	1	3	1				F4	2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+mes-lit/p-204/s01/t00/b02	mes-lit	p-204	1	0	2				G2	2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+mes-lit/p-204/s01/t03/b01	mes-lit	p-204	1	3	1				F4	2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+mes-lit/p-206/s00/t02/b04	mes-lit	p-206	0	2	4				G2	2		2	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+mes-lit/p-206/s00/t03/b01	mes-lit	p-206	0	3	1				F4	2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 mes-lit/p-206/s01/t01/b01	mes-lit	p-206	1	1	1				G2	2		2	0	train	none			state none
 mes-lit/p-206/s01/t01/b02	mes-lit	p-206	1	1	2				G2	2		4	0	train	tools_right	reader	0:69/0.5 0.5:69/0.5 1:67/0.5 1.5:66/0.5 2:64/1 3:57/0.5 3.5:59/0.25 3.75:61/0.25	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-206/s01/t02/b03	mes-lit	p-206	1	2	3				G2	2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
+mes-lit/p-206/s01/t03/b03	mes-lit	p-206	1	3	3				F4	2		4	0	train	corrected	reader+judge		under review: may lack a note of a head with two stems
 mes-lit/p-208/s00/t00/b01	mes-lit	p-208	0	0	1				G2	2		2	0	train	none			state none
 mes-lit/p-208/s00/t00/b02	mes-lit	p-208	0	0	2				G2	2		4	0	train	bar_mark			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-210/s02/t01/b01	mes-lit	p-210	2	1	1				G2	2		4	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-210/s02/t01/b02	mes-lit	p-210	2	1	2				G2	2		4	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-lit/p-210/s02/t01/b03	mes-lit	p-210	2	1	3				G2	2		4	0	train	tools_right	reader	0:64/1	odd neighbour: next to a bar space with no or two readings
+mes-lit/p-210/s02/t05/b06	mes-lit	p-210	2	5	6				F4	2		4	1	train	tools_right	reader		under review: may lack a note of a head with two stems

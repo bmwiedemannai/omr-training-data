@@ -1902,7 +1902,6 @@ eli-nov/p-076/s00/t00/b01	eli-nov	p-076	0	0	1				G2	3		3	0	test-np	corrected	rea
 eli-nov/p-076/s00/t00/b02	eli-nov	p-076	0	0	2				G2	3		3	0	test-np	corrected	reader+judge	0:73/1.5 1.5:73/1 2.5:73/0.5
 eli-nov/p-076/s00/t00/b03	eli-nov	p-076	0	0	3				G2	3		3	0	test-np	tools_right	reader	0:78/1.5 1.5:76/1 2.5:76/0.5
 eli-nov/p-076/s00/t00/b04	eli-nov	p-076	0	0	4				G2	3		3	0	test-np	corrected	reader+judge	0:74/1.5 1.5:73/1.5
-eli-nov/p-076/s00/t01/b01	eli-nov	p-076	0	1	1				G2	3		3	0	test-np	corrected	reader+judge	0:64/1.5 1.5:67/1.5
 eli-nov/p-076/s00/t01/b02	eli-nov	p-076	0	1	2				G2	3		3	0	test-np	tools_right	reader	0:73/3
 eli-nov/p-076/s00/t01/b03	eli-nov	p-076	0	1	3				G2	3		3	0	test-np	tools_right	reader	0:66/1.5 1.5:66/1 2.5:66/0.5
 eli-nov/p-076/s00/t01/b04	eli-nov	p-076	0	1	4				G2	3		3	0	test-np	tools_right	reader	0:71/1.5 1.5:66/1 2.5:66/0.5
@@ -2050,7 +2049,6 @@ eli-nov/p-078/s01/t00/b02	eli-nov	p-078	1	0	2				G2	3		3	0	train	corrected	reade
 eli-nov/p-078/s01/t00/b03	eli-nov	p-078	1	0	3				G2	3		3	0	train	corrected	reader+judge	0:73/1.5 1.5:73/1.5
 eli-nov/p-078/s01/t00/b04	eli-nov	p-078	1	0	4				G2	3		3	0	train	corrected	reader+judge	0:66/1.5 1.5:66/1 2.5:66/0.5
 eli-nov/p-078/s01/t00/b05	eli-nov	p-078	1	0	5				G2	3		3	0	train	corrected	reader+judge	0:69/1.5 1.5:66/1.5
-eli-nov/p-078/s01/t01/b01	eli-nov	p-078	1	1	1				G2	3		3	0	train	corrected	reader+judge	0:74/1.5 1.5:71/1.5
 eli-nov/p-078/s01/t01/b02	eli-nov	p-078	1	1	2				G2	3		3	0	train	corrected	reader+judge	0:69/1.5 1.5:69/1.5
 eli-nov/p-078/s01/t01/b03	eli-nov	p-078	1	1	3				G2	3		3	0	train	corrected	reader+judge	0:68/1.5 1.5:67/1.5
 eli-nov/p-078/s01/t01/b04	eli-nov	p-078	1	1	4				G2	3		3	0	train	corrected	reader+judge	0:66/1.5 1.5:62/1 2.5:62/0.5
@@ -4147,7 +4145,6 @@ eli-nov/p-157/s00/t00/b02	eli-nov	p-157	0	0	2				G2	0		4	0	train	tools_right	rea
 eli-nov/p-157/s00/t00/b03	eli-nov	p-157	0	0	3				G2	0		4	0	train	corrected	reader+judge	0:71/1.5 1.5:64/0.5 2:67/0.5 2.5:67/0.5 3:66/0.75 3.75:64/0.25
 eli-nov/p-157/s01/t00/b02	eli-nov	p-157	1	0	2				G2	0		4	0	train	corrected	reader+judge	0:64/1.5 1.5:60/0.5 2:64/1 3:65/0.5 3.5:62/0.5
 eli-nov/p-157/s01/t00/b03	eli-nov	p-157	1	0	3				G2	0		4	0	train	tools_right	reader	0:60/1.5 1.5:60/0.5 2:69/0.5 2.5:69/0.5 3:71/0.5 3.5:72/0.5
-eli-nov/p-157/s01/t02/b01	eli-nov	p-157	1	2	1				F4	0		7/2	0	train	corrected	reader+judge	0:48/1.5 0.5:55/0.5 1.5:45/0.5 2:47/0.5 3:47/0.5
 eli-nov/p-157/s02/t00/b01	eli-nov	p-157	2	0	1				G2	0		4	0	train	tools_right	reader	0:67/1.5 1.5:67/0.5 2:67/1 3:65/0.5 3.5:64/0.5
 eli-nov/p-157/s02/t00/b02	eli-nov	p-157	2	0	2				G2	0		4	0	train	tools_right	reader	0:64/1 1:65/0.5 1.5:65/0.5 2:70/1 3:69/0.5 3.5:67/0.5
 eli-nov/p-157/s02/t00/b03	eli-nov	p-157	2	0	3				G2	0		4	0	train	tools_right	reader	0:67/1 1:69/1 2:74/1 3:72/0.5 3.5:71/0.5

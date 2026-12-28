@@ -274,7 +274,6 @@ req-ama/p-010/s00/t00/b02	req-ama	p-010	0	0	2				G2	0		4	0	train	tools_right	rea
 req-ama/p-010/s00/t00/b03	req-ama	p-010	0	0	3				G2	0		4	0	train	tools_right	reader	2.5:76/0.5~ 3:76/0.25 3.25:77/0.25 3.5:76/0.25 3.75:74/0.25
 req-ama/p-010/s00/t01/b01	req-ama	p-010	0	1	1				C4	-1		4	1	train	tools_right	reader	0:43/1 2:63/1 3:62/1
 req-ama/p-010/s00/t01/b02	req-ama	p-010	0	1	2				C4	-1		4	1	train	tools_right	stage3 high	0:62/1~ 1:57/1~ 1:62/0.25 1.25:63/0.25 1.5:62/0.25 1.75:60/0.25 2:57/0.5 2:58/0.25 2.25:62/0.25 2.5:55/1 2.5:60/0.25 2.75:58/0.25 3:57/0.25 3.25:60/0.25 3.5:54/0.5 3.5:58/0.25 3.75:57/0.25
-req-ama/p-010/s00/t01/b03	req-ama	p-010	0	1	3				C4	-1		4	1	train	tools_right	reader	0:55/0.5 1:50/2 3:49/1
 req-ama/p-010/s00/t03/b03	req-ama	p-010	0	3	3				F4	0		4	0	train	tools_right	reader	R
 req-ama/p-010/s00/t04/b01	req-ama	p-010	0	4	1				G2	-1		4	0	train	tools_right	reader	0:79/0.5 0.5:67/0.5 1.5:67/0.5 2.5:67/0.5 3.5:66/0.5
 req-ama/p-010/s00/t04/b02	req-ama	p-010	0	4	2				G2	-1		4	0	train	tools_right	reader	0:74/1~ 1:74/0.25 1.25:75/0.25 1.5:74/0.25 1.75:72/0.25 2:70/0.25 2.25:74/0.25 2.5:72/0.25 2.75:70/0.25 3:69/0.25 3.25:72/0.25 3.5:70/0.25 3.75:69/0.25
@@ -870,12 +869,10 @@ req-ama/p-020/s01/t00/b03	req-ama	p-020	1	0	3				G2	0		4	0	train	tools_right	rea
 req-ama/p-020/s01/t00/b04	req-ama	p-020	1	0	4				G2	0		4	0	train	tools_right	reader	2:67/0.5 2:79/0.5 2.5:72/1 2.5:80/0.5 3:81/0.5 3.5:77/0.5 3.5:83/0.5
 req-ama/p-020/s01/t00/b05	req-ama	p-020	1	0	5				G2	0		4	0	train	tools_right	reader	0:76/4 0:84/3 3:79/1
 req-ama/p-020/s01/t00/b06	req-ama	p-020	1	0	6				G2	0		4	0	train	tools_right	reader	0:72/1 0:76/1 1:67/1 1:72/1 2:72/1 2:76/1 3:76/1 3:79/1
-req-ama/p-020/s01/t01/b01	req-ama	p-020	1	1	1				F4	-1		4	0	train	tools_right	stage3 high	0:49/1 0:64/1 1:50/1 1:62/1 3:62/0.5 3:65/1 3.5:60/0.5
 req-ama/p-020/s01/t01/b02	req-ama	p-020	1	1	2				F4	-1		4	0	train	tools_right	reader	0:58/1 0:67/1 1:57/1 1:65/1 2:55/1 2:61/1 3:53/1 3:62/1
 req-ama/p-020/s01/t01/b06	req-ama	p-020	1	1	6				F4	-1		4	0	train	tools_right	stage3 high	0:53/1 0:65/3 1:53/1 2:53/1 3:53/1 3:60/1
 req-ama/p-020/s01/t02/b01	req-ama	p-020	1	2	1				G2	0		4	0	train	tools_right	reader	1:60/0.5 1:67/0.5 1.5:60/0.5 1.5:67/0.5 2:60/1 2:67/1
 req-ama/p-020/s01/t02/b02	req-ama	p-020	1	2	2				G2	0		4	0	train	tools_right	reader	0:60/2 0:72/2 2:67/1 2:74/1 3:60/1 3:72/1
-req-ama/p-020/s01/t02/b03	req-ama	p-020	1	2	3				G2	0		4	0	train	corrected	reader+judge	0:55/1 0:67/1 1:55/0.5 1:67/0.5 1.5:55/0.5 1.5:67/0.5 2:67/0.5 2.5:67/0.5 3:67/0.5 3.5:67/0.5
 req-ama/p-020/s01/t02/b04	req-ama	p-020	1	2	4				G2	0		4	0	train	tools_right	reader	0:55/1 0:67/1
 req-ama/p-020/s01/t02/b05	req-ama	p-020	1	2	5				G2	0		4	0	train	tools_right	reader	R
 req-ama/p-020/s01/t02/b06	req-ama	p-020	1	2	6				G2	0		4	0	train	tools_right	reader	R
@@ -1054,7 +1051,6 @@ req-ama/p-022/s00/t00/b01	req-ama	p-022	0	0	1				G2	0		4	0	train	tools_right	rea
 req-ama/p-022/s00/t00/b02	req-ama	p-022	0	0	2				G2	0		4	0	train	tools_right	reader	0:78/2 0:81/2 2:78/2 2:81/2
 req-ama/p-022/s00/t00/b03	req-ama	p-022	0	0	3				G2	0		4	0	train	tools_right	reader	0:76/4 0:79/4
 req-ama/p-022/s00/t00/b04	req-ama	p-022	0	0	4				G2	0		4	0	train	tools_right	reader	0:76/1 0:84/1 1:79/1 1:83/1 3:79/1 3:83/1
-req-ama/p-022/s00/t00/b05	req-ama	p-022	0	0	5				G2	0		4	0	train	tools_right	reader	0:75/1 0:81/1 1:76/1 1:79/1 3:79/0.5 3:83/1 3.5:78/0.5
 req-ama/p-022/s00/t00/b06	req-ama	p-022	0	0	6				G2	0		4	0	train	tools_right	reader	0:76/1 0:81/1 1:74/1 1:79/1 2:72/1 2:77/1 3:71/1 3:76/1
 req-ama/p-022/s00/t01/b01	req-ama	p-022	0	1	1				F4	-1		4	0	train	tools_right	reader	0:45/1 1:59/2 1:62/2 3:59/1 3:62/1
 req-ama/p-022/s00/t01/b02	req-ama	p-022	0	1	2				F4	-1		4	0	train	tools_right	reader	0:44/0.5 0.5:47/0.5 1:52/0.5 1.5:56/0.5 2:44/0.5 2.5:47/0.5 3:52/0.5 3.5:56/0.5
@@ -4374,7 +4370,6 @@ req-ama/p-068/s01/t00/b03	req-ama	p-068	1	0	3				G2	-2		3	0	train	tools_right	re
 req-ama/p-068/s01/t00/b04	req-ama	p-068	1	0	4				G2	-2		3	0	train	tools_right	reader	0:72/3~ 0:82/2 2:81/1~
 req-ama/p-068/s01/t00/b05	req-ama	p-068	1	0	5				G2	-2		3	0	train	tools_right	reader	0:72/1 0:81/1 1:72/2 1:79/1.5 2.5:79/0.5
 req-ama/p-068/s01/t00/b06	req-ama	p-068	1	0	6				G2	-2		3	0	train	tools_right	reader	0:72/1 0:77/1
-req-ama/p-068/s01/t01/b01	req-ama	p-068	1	1	1				F4	-3		3	0	train	tools_right	reader	0:60/1 1:48/1 1:60/1 2:60/1
 req-ama/p-068/s01/t01/b02	req-ama	p-068	1	1	2				F4	-3		3	0	train	tools_right	reader	0:56/1 0:60/1.5 1:44/1 1.5:60/0.5 2:56/1 2:60/1
 req-ama/p-068/s01/t01/b03	req-ama	p-068	1	1	3				F4	-3		3	0	train	tools_right	reader	0:55/1 0:61/1.5 1:51/1 1.5:61/0.5 2:56/1 2:60/0.5 2.5:60/0.5
 req-ama/p-068/s01/t01/b04	req-ama	p-068	1	1	4				F4	-3		3	0	train	tools_right	reader	0:57/1 0:60/2 1:53/1 2:58/1~
@@ -5965,7 +5960,6 @@ req-ama/p-091/s00/t00/b08	req-ama	p-091	0	0	8				G2	-1		3	0	train	tools_right	st
 req-ama/p-091/s00/t00/b09	req-ama	p-091	0	0	9				G2	-1		3	0	train	tools_right	reader	0:77/2 0:81/1 1:79/2 2:76/1
 req-ama/p-091/s00/t01/b01	req-ama	p-091	0	1	1				F4	-2		3	0	train	corrected	reader+judge	0:50/1 0:62/0.5 0.5:63/0.5 1:58/2 1:65/0.5 1.5:67/0.5 2:62/0.5 2.5:64/0.5
 req-ama/p-091/s00/t01/b02	req-ama	p-091	0	1	2				F4	-2		3	0	train	tools_right	reader	0:57/1 0:65/2 1:53/1 2:60/1 2:63/1
-req-ama/p-091/s00/t01/b03	req-ama	p-091	0	1	3				F4	-2		3	0	train	tools_right	reader	0:62/1.5 1.5:60/0.5 2:58/0.5 2.5:57/0.5
 req-ama/p-091/s00/t01/b04	req-ama	p-091	0	1	4				F4	-2		3	0	train	tools_right	reader	0:55/0.5 0.5:53/0.5 1:52/0.5 1:58/2 1.5:53/0.5 2:50/0.5 2.5:52/0.5
 req-ama/p-091/s00/t01/b05	req-ama	p-091	0	1	5				F4	-2		3	0	train	tools_right	reader	0:53/0.5 0:57/1 0.5:51/0.5 1:50/0.5 1:63/2 1.5:51/0.5 2:48/0.5 2.5:50/0.5
 req-ama/p-091/s00/t01/b06	req-ama	p-091	0	1	6				F4	-2		3	0	train	tools_right	reader	0:46/2 0:62/1 1:58/1 2:58/1 2:65/1
@@ -6814,7 +6808,6 @@ req-ama/p-101/s00/t00/b03	req-ama	p-101	0	0	3				G2	0		4	0	train	tools_right	rea
 req-ama/p-101/s00/t00/b04	req-ama	p-101	0	0	4				G2	0		4	0	train	tools_right	reader	0:74/1 0:76/2 1:73/1 2:74/1 2:81/2~ 3:76/1
 req-ama/p-101/s00/t01/b01	req-ama	p-101	0	1	1				F4	-1		4	0	train	tools_right	reader	0:50/1 1:52/1 2:53/1 3:50/1 3:57/1~
 req-ama/p-101/s00/t01/b02	req-ama	p-101	0	1	2				F4	-1		4	0	train	tools_right	reader	0:52/1 0:57/1 1:56/1 2:57/1 3:59/1
-req-ama/p-101/s00/t01/b03	req-ama	p-101	0	1	3				F4	-1		4	0	train	tools_right	reader	0:60/0.5 0.5:57/0.5 1:54/0.5 1.5:50/0.5 2:55/0.75 2.75:57/0.25 3:58/0.5 3.5:55/0.5
 req-ama/p-101/s00/t01/b04	req-ama	p-101	0	1	4				F4	-1		4	0	train	corrected	stage3 jury +edition	0:50/0.5 0:50/1 0.5:62/0.5 1:62/0.25 1.25:63/0.25 1.5:62/0.25 1.75:60/0.25 2:58/0.25 2.25:62/0.25 2.5:55/1 2.5:60/0.25 2.75:58/0.25 3:57/0.25 3.25:60/0.25 3.5:54/0.5 3.5:58/0.25 3.75:57/0.25
 req-ama/p-101/s00/t03/b01	req-ama	p-101	0	3	1				F4	0		4	0	train	tools_right	reader	R
 req-ama/p-101/s00/t03/b02	req-ama	p-101	0	3	2				F4	0		4	0	train	tools_right	reader	R
@@ -6854,7 +6847,6 @@ req-ama/p-101/s01/t00/b01	req-ama	p-101	1	0	1				G2	0		4	0	train	corrected	reade
 req-ama/p-101/s01/t00/b02	req-ama	p-101	1	0	2				G2	0		4	0	train	tools_right	reader	0:74/2 0:84/1 1:83/1 2:79/1 2:84/0.5 2.5:79/1 3:71/1 3.5:77/0.5
 req-ama/p-101/s01/t00/b03	req-ama	p-101	1	0	3				G2	0		4	0	train	tools_right	reader	0:72/1 0:76/1 1:71/1 1:80/1 2:81/1 2.5:76/1 3:83/1 3.5:74/0.5
 req-ama/p-101/s01/t00/b04	req-ama	p-101	1	0	4				G2	0		4	0	train	tools_right	reader	0:72/1 0:84/1 1:67/1 1:76/1 2:72/1.5 2:77/1 3:79/1 3.5:70/0.5
-req-ama/p-101/s01/t01/b01	req-ama	p-101	1	1	1				F4	-1		4	0	train	corrected	reader+judge	0:55/0.75 0.75:57/0.25 1:43/0.5 1:58/0.25 1.25:57/0.25 1.5:55/0.25 1.75:58/0.25 2:57/0.25 2.25:55/0.25 2.5:53/0.25 2.75:55/0.25 3:57/0.25 3.25:55/0.25 3.5:57/0.25 3.75:53/0.25
 req-ama/p-101/s01/t01/b02	req-ama	p-101	1	1	2				F4	-1		4	0	train	tools_right	reader	0:60/1~ 1:60/0.25 1.25:62/0.25 1.5:60/0.25 1.75:58/0.25 2:57/0.25 2:60/1 2.25:60/0.25 2.5:58/0.25 2.75:57/0.25 3:55/0.25 3:64/1 3.25:58/0.25 3.5:57/0.25 3.75:55/0.25
 req-ama/p-101/s01/t01/b03	req-ama	p-101	1	1	3				F4	-1		4	0	train	tools_right	reader	0:53/0.25 0:65/1 0.25:55/0.25 0.5:57/0.5~ 1:57/0.25 1.25:58/0.25 1.5:57/0.25 1.75:55/0.25 2:53/0.25 2:57/1 2.25:57/0.25 2.5:55/0.25 2.75:53/0.25 3:52/0.25 3:61/1 3.25:55/0.25 3.5:53/0.25 3.75:52/0.25
 req-ama/p-101/s01/t01/b04	req-ama	p-101	1	1	4				F4	-1		4	0	train	tools_right	reader	0:50/0.25 0:62/1 0.25:51/0.25 0.5:53/0.5~ 1:53/0.25 1.25:55/0.25 1.5:53/0.25 1.75:51/0.25 2:50/0.25 2:53/1 2.25:53/0.25 2.5:51/0.25 2.75:50/0.25 3:48/0.25 3:57/1 3.25:51/0.25 3.5:50/0.25 3.75:48/0.25
@@ -6895,7 +6887,6 @@ req-ama/p-101/s01/t11/b04	req-ama	p-101	1	11	4				F4	-1		4	0	train	tools_right	r
 req-ama/p-102/s00/t00/b01	req-ama	p-102	0	0	1				G2	0		4	0	train	tools_right	reader	0:69/0.5 0:81/0.5 0.5:77/0.5 0.5:84/0.5 1:77/0.5 1:84/0.5 1.5:77/0.5 1.5:84/0.5 2:77/1 2:84/1
 req-ama/p-102/s00/t00/b02	req-ama	p-102	0	0	2				G2	0		4	0	train	tools_right	reader	0.5:81/0.5 0.5:84/0.5 1:81/0.5 1:84/0.5 1.5:81/0.5 1.5:84/0.5 2:81/1 2:84/1
 req-ama/p-102/s00/t00/b03	req-ama	p-102	0	0	3				G2	0		4	0	train	tools_right	reader	0:78/4 0:84/3 3:83/0.5 3.5:81/0.5
-req-ama/p-102/s00/t00/b04	req-ama	p-102	0	0	4				G2	0		4	0	train	tools_right	reader	0:76/1 0:81/0.5 0.5:80/0.5
 req-ama/p-102/s00/t01/b01	req-ama	p-102	0	1	1				F4	-1		4	0	train	tools_right	reader	0:46/0.5 0:58/0.5 0.5:58/0.5 0.5:65/0.5 1:58/0.5 1:65/0.5 1.5:58/0.5 1.5:65/0.5 2:58/1 2:65/1
 req-ama/p-102/s00/t01/b02	req-ama	p-102	0	1	2				F4	-1		4	0	train	tools_right	reader	0.5:62/0.5 0.5:65/0.5 1:62/0.5 1:65/0.5 1.5:62/0.5 1.5:65/0.5 2:62/1 2:65/1
 req-ama/p-102/s00/t01/b03	req-ama	p-102	0	1	3				F4	-1		4	0	train	corrected	reader+judge	0:56/4 0:62/3 3:64/0.5 3.5:65/0.5
@@ -7012,7 +7003,6 @@ req-ama/p-103/s00/t11/b04	req-ama	p-103	0	11	4				C4	-1		4	1	train	corrected	rea
 req-ama/p-103/s01/t00/b01	req-ama	p-103	1	0	1				G2	0		4	0	train	corrected	reader+judge	0:76/0.5 0:76/2 0.5:86/0.5 1:84/0.5 1.5:83/0.5 2:72/1 2:81/1 3:77/1 3.5:69/0.5
 req-ama/p-103/s01/t00/b03	req-ama	p-103	1	0	3				G2	0		4	0	train	tools_right	reader	0:76/0.5 0:83/1 0.5:74/0.5 1:72/0.5 1:81/0.5 1.5:71/0.5 1.5:80/0.5 2:69/0.75 2:81/1 2.75:71/0.25 3:73/0.5 3.5:75/0.5
 req-ama/p-103/s01/t01/b01	req-ama	p-103	1	1	1				F4	-1		4	0	train	tools_right	reader	0:57/0.5 0:60/0.5 0.5:45/0.5 0.5:61/0.5 1:47/0.5 1:62/0.5 1.5:49/0.5 1.5:64/0.5 2:50/1 2:57/0.5 2.5:50/0.5 3:55/0.5 3.5:53/0.5
-req-ama/p-103/s01/t01/b03	req-ama	p-103	1	1	3				F4	-1		4	0	train	tools_right	reader	0:49/0.5 0.5:52/0.5 1:57/0.5 1.5:55/0.5 2:53/0.25 2:62/2 2.25:52/0.25 2.5:50/0.25 2.75:48/0.25 3:47/1
 req-ama/p-103/s01/t02/b01	req-ama	p-103	1	2	1				G2	0		4	0	train	tools_right	reader	0:55/1 0:67/1 1:55/0.5 1:67/0.5 1.5:55/0.5 1.5:67/0.5 2:60/1 2:67/1
 req-ama/p-103/s01/t02/b03	req-ama	p-103	1	2	3				G2	0		4	0	train	tools_right	reader	0.5:55/0.5 0.5:67/0.5 1:55/0.5 1:67/0.5 1.5:55/0.5 1.5:67/0.5 2:60/1 2:67/1
 req-ama/p-103/s01/t03/b01	req-ama	p-103	1	3	1				F4	0		4	0	train	tools_right	reader	0:45/0.5 0.5:45/0.25 0.75:45/0.25 1:45/0.5 1.5:45/0.5 2:50/1
@@ -7308,7 +7298,6 @@ req-ama/p-107/s00/t11/b01	req-ama	p-107	0	11	1				C4	-1		4	1	train	tools_right	r
 req-ama/p-107/s00/t11/b02	req-ama	p-107	0	11	2				C4	-1		4	1	train	tools_right	reader	0:58/0.5 0.5:62/0.5 1:67/0.5 1.5:65/0.5 2:64/0.5 2.5:52/0.5 3:52/0.5 3.5:52/0.5
 req-ama/p-107/s00/t11/b03	req-ama	p-107	0	11	3				C4	-1		4	1	train	tools_right	reader	0:53/0.25 0.25:55/0.25 0.5:53/0.25 0.75:52/0.25 1:54/0.25 1.25:55/0.25 1.5:52/0.25 1.75:54/0.25 2:55/0.25 2.25:57/0.25 2.5:55/0.25 2.75:54/0.25 3:56/0.25 3.25:57/0.25 3.5:54/0.25 3.75:56/0.25
 req-ama/p-107/s00/t11/b04	req-ama	p-107	0	11	4				C4	-1		4	1	train	tools_right	reader	0:57/1 1:57/1 2:53/1 3:58/1
-req-ama/p-107/s01/t00/b01	req-ama	p-107	1	0	1				G2	0		4	0	train	tools_right	reader	0:76/0.5 0.5:77/0.5 1:76/0.5 1.5:74/0.5 2:72/0.5 2.5:76/0.5 3:81/1~
 req-ama/p-107/s01/t00/b02	req-ama	p-107	1	0	2				G2	0		4	0	train	tools_right	reader	0:81/1 1:80/1
 req-ama/p-107/s01/t00/b03	req-ama	p-107	1	0	3				G2	0		4	0	train	tools_right	reader	0:80/0.5 0.5:81/0.5 1:77/1 1:83/1.5 2:77/1 2.5:86/0.5 3:76/1~ 3:84/0.5 3.5:83/0.5
 req-ama/p-107/s01/t00/b04	req-ama	p-107	1	0	4				G2	0		4	0	train	tools_right	reader	0:76/1 0:81/2 1:75/1 2:76/1 2:80/1 3:76/1 3:81/0.5 3.5:83/0.5
