@@ -11,7 +11,7 @@ own file format, own `split` values, and a print is in one tier only.
 | tier | directory | what | rows | trust |
 |---|---|---|---|---|
 | **checked** | `labels/` | bars checked one by one (tools, blind reader, judge, further stages) | **78,320 bars**, 15 prints of 8 works (18 print ids) | the tier to score on; measured error rates per class below |
-| **bwv248** | `bwv248/` | staves of Bach's Christmas Oratorio labelled from our checked text of the work, which was aligned to each print | **48,701 label bars**, 14 print ids (seven editions) | the text is checked, the single bar on the single print is not: see "BWV 248 from the text" |
+| **bwv248** | `bwv248/` | staves of Bach's Christmas Oratorio labelled from our checked text of the work, which was aligned to each print | **48,699 label bars**, 14 print ids (seven editions) | the text is checked, the single bar on the single print is not: see "BWV 248 from the text" |
 | **tools** | `tools/` | what our tools read on 12 more prints, in one tool state | 128,357 accepted bars, 56,280 open | **not labels.** Nobody checked a bar. For pretraining, pseudo-labels, or as the first step of your own checking |
 
 ```
@@ -93,9 +93,9 @@ edition and not two witnesses).
 | `bwv-bhvs` | vocal score, Breitkopf & Härtel (1876) | 134 | 718 | 3,607 | 3,173 | 3,099 | 0 | 74 | 434 |
 | `bwv-chvs` | vocal score with French text, Choudens | 124 | 630 | 3,283 | 2,909 | 2,835 | 0 | 74 | 374 |
 | `bwv-franz` | Sinfonia of Part II arranged by R. Franz, full score, Leuckart ca. 1882 | 16 | 93 | 365 | 268 | 262 | 0 | 6 | 97 |
-| `bwv-nba` | full score, Neue Bach-Ausgabe II/6, Bärenreiter 1960 | 260 | 3,585 | 19,859 | 19,724 | 19,008 | 466 | 250 | 135 |
+| `bwv-nba` | full score, Neue Bach-Ausgabe II/6, Bärenreiter 1960 | 260 | 3,585 | 19,859 | 19,722 | 19,006 | 466 | 250 | 137 |
 | `bwv-sib` | vocal score, Bote & Bock [1857] | 121 | 565 | 3,166 | 2,501 | 2,439 | 0 | 62 | 665 |
-| all | | 1,201 | 8,714 | 51,710 | 48,701 | 46,893 | 1,116 | 692 | 3,009 |
+| all | | 1,201 | 8,714 | 51,710 | 48,699 | 46,891 | 1,116 | 692 | 3,011 |
 
 ### Tools tier (`tools/`)
 
@@ -274,14 +274,14 @@ most six bars, and in the first pass only pieces with an open or disputed bar we
 in `geometry/`. 105,420 bar spaces are in `geometry/`, 88,394 have a row.
 
 **Misprints.** Where the print itself is wrong (a missing dot, a wrong rest, filled heads for half notes), a
-reader should output what is printed and an edition what is meant; one label cannot be both. These five bars
-have no label, and `misprints/misprints.jsonl` gives the printed and the intended reading with the witnesses.
+reader should output what is printed and an edition what is meant; one label cannot be both. These seven bars
+(five of the checked tier, two of `bwv-nba`) have no label, and `misprints/misprints.jsonl` gives the printed and the intended reading with the witnesses.
 Its notes name other prints by our short ids: `hay-bk` = Schöpfung, Breitkopf & Härtel full score ca. 1895;
 `hay-pvs` = Peters vocal score; `fe1800` = first edition, Vienna 1800; `bkp-fl` = Breitkopf flute part;
 `br-eul` = Brahms op. 45, Eulenburg score. "homr's word" is the tools' reading, "jury's word" the stage 3 reading. `printed` and `intended` are words as
 above; `intended_notes` is used where the intended bar cannot be written as such a word and is in the
 readers' own notation (`onset:pitch name/duration` with fractions, `0:E4/1/2` = E4 eighth at the start),
-with a remark. The entries are the checkers' notes, unedited.
+with a remark. The entries of the checked tier are the checkers' notes, unedited.
 
 ## Splits: what not to train on
 
@@ -338,7 +338,7 @@ from the page bar by bar. They are **our checked text of the work, placed on eac
    tie the readers did not read (the label's ties are the text's).
 
 What we measured, and what not (the numbers are over all our label sets of this kind, 69,594 bars, of which
-the 48,701 label bars here are a part):
+the 48,699 label bars here are a part):
 
 - Before the print rules, 3 of 50 random label bars were wrong (6 %; 95 % interval 2.1-16.2 %), and a reading
   of all bars by five readers put the share at about 5 %: mostly ties over the bar line that the label lacked.
@@ -389,7 +389,7 @@ bwv-sib/p-016/t12/b01  bwv-sib  p-016  12    1   9      3        A    0      G2 
   `no text bar for this bar`, `registration: differ`, `no target (…)`, a rule that could not decide
   (`tie_text: …`, `rest_form: …`, `heads_print: …`, `ferm_print: …`, `reg_rest: …`), `override: checked:
   unclear` (the separate check of the bar ended without a reading) or `screen: <kind>: readers … agree with
-  each other, not with the label`. **Mask these bars in training; do not read them as empty.** 3,009 of
+  each other, not with the label`. **Mask these bars in training; do not read them as empty.** 3,011 of
   51,710 bars are masked.
 - `word`: the notes, in the same form as in `labels/`. Grace notes are not in the word.
 - `tokens`: the bar as printed, the label our own readers train on. One note is `[g] [acc:X] pP dD [.] [t3] [~]
@@ -419,7 +419,7 @@ Labels by `by`:
 
 | by | label bars | meaning |
 |---|---|---|
-| `text` | 46,091 | the text's bar as decoded, no rule changed it |
+| `text` | 46,089 | the text's bar as decoded, no rule changed it |
 | `text+tie_text` | 2,238 | a tie set or removed by the text's ties and the detected arcs |
 | `text+ferm_print` | 99 | a fermata set or dropped by what is detected |
 | `text+checked` | 93 | the reading checked by eye replaces the label |

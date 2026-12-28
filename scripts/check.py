@@ -382,6 +382,8 @@ def main():
                         err("%s: unchecked row without a reason" % bid)
                     if bid in mis_ids and (r["word"] or not r["why"].startswith("misprint")):
                         err("%s: misprint bar with a word" % bid)
+        if e["tier"] == "bwv248":
+            seen = {r["bar_id"] for r in omrdata.bwv248(pid) if r["why"].startswith("misprint")}   # masked, with this reason
         for m in mis:
             if m["print"] == pid and m["bar_id"] not in seen:
                 err("%s: misprint bar is in no table" % m["bar_id"])
