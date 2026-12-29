@@ -461,7 +461,7 @@ hay-pfs/p-004/y1/t03/b02	hay-pfs	p-004	1	3	2	1	cl	in b	G2	-1	2/2	4	0	train	agree
 hay-pfs/p-004/y1/t03/b03	hay-pfs	p-004	1	3	3	1	cl	in b	G2	-1	2/2	4	0	train	judged:corrected		2:77/1.75 3.75:79/0.25
 hay-pfs/p-004/y1/t03/b04	hay-pfs	p-004	1	3	4	1	cl	in b	G2	-1	2/2	4	0	train	agree_regrouped		0:80/1 2:77/1.75 3.75:79/0.25
 hay-pfs/p-004/y1/t03/b05	hay-pfs	p-004	1	3	5	1	cl	in b	G2	-1	2/2	4	0	train	agree		0:80/1 2:77/1.75 3.75:75/0.25
-hay-pfs/p-004/y1/t03/b06	hay-pfs	p-004	1	3	6	1	cl	in b	G2	-1	2/2	4	0	train	agree		0:74/4
+hay-pfs/p-004/y1/t03/b06	hay-pfs	p-004	1	3	6	1	cl	in b	G2	-1	2/2	4	0	train	confirmed:edition		0:74/4~
 hay-pfs/p-004/y1/t04/b01	hay-pfs	p-004	1	4	1	1	fag		F4	-3	2/2	4	0	train	agree_readers		R
 hay-pfs/p-004/y1/t04/b02	hay-pfs	p-004	1	4	2	1	fag		F4	-3	2/2	4	0	train	agree_readers		2:63/1.75 3.75:65/0.25
 hay-pfs/p-004/y1/t04/b03	hay-pfs	p-004	1	4	3	1	fag		F4	-3	2/2	4	0	train	agree_readers		0:66/1
@@ -939,7 +939,6 @@ hay-pfs/p-007/y1/t11/b07	hay-pfs	p-007	1	11	7	1	vl2		G2	-3	2/2	4	0	train	judged:
 hay-pfs/p-007/y1/t12/b01	hay-pfs	p-007	1	12	1	1	vla		C3	-3	2/2	4	0	train	agree		0:60/2
 hay-pfs/p-007/y1/t12/b02	hay-pfs	p-007	1	12	2	1	vla		C3	-3	2/2	4	0	train	agree_regrouped		2:65/1
 hay-pfs/p-007/y1/t12/b03	hay-pfs	p-007	1	12	3	1	vla		C3	-3	2/2	4	0	train	agree_regrouped		R
-hay-pfs/p-007/y1/t12/b05	hay-pfs	p-007	1	12	5	1	vla		C3	-3	2/2	4	0	train	agree		0:55/0.5 0:63/0.5 0.5:55/0.5 0.5:63/0.5 1:55/0.5 1:63/0.5 1.5:55/0.5 1.5:63/0.5 2:55/0.5 2:63/0.5 2.5:55/0.5 2.5:63/0.5 3:55/0.5 3:63/0.5 3.5:55/0.5 3.5:63/0.5
 hay-pfs/p-007/y1/t12/b06	hay-pfs	p-007	1	12	6	1	vla		C3	-3	2/2	4	0	train	agree		0:55/2 0:67/2 2:55/2 2:65/2
 hay-pfs/p-007/y1/t12/b07	hay-pfs	p-007	1	12	7	1	vla		C3	-3	2/2	4	0	train	agree_regrouped		0:55/2 0:64/2
 hay-pfs/p-007/y1/t13/b01	hay-pfs	p-007	1	13	1	1	Raphael		F4	-3	2/2	4	1	train	agree		2.5:60/0.5 3:60/0.5 3.5:60/0.5
@@ -1653,7 +1652,6 @@ hay-pfs/p-012/y1/t08/b04	hay-pfs	p-012	1	8	4	2	Uriel		G2	3	2/2	4	0	train	agree		
 hay-pfs/p-012/y1/t08/b05	hay-pfs	p-012	1	8	5	2	Uriel		G2	3	2/2	4	0	train	agree		0:74/3 3:75/1
 hay-pfs/p-012/y1/t08/b06	hay-pfs	p-012	1	8	6	2	Uriel		G2	3	2/2	4	0	train	judged:corrected		0:74/2 2:67/1 2:67/2 3:67/1
 hay-pfs/p-012/y1/t08/b07	hay-pfs	p-012	1	8	7	2	Uriel		G2	3	2/2	4	0	train	agree		0:67/2 2:63/1 3:60/1
-hay-pfs/p-012/y1/t09/b01	hay-pfs	p-012	1	9	1	2	vc+cb		F4	3	2/2	4	0	train	agree		0:38/0.5 0:50/0.5 0.5:38/0.5 0.5:50/0.5 1:38/0.5 1:50/0.5 1.5:38/0.5 1.5:50/0.5 2:36/0.5 2:49/0.5 2.5:36/0.5 2.5:49/0.5 3:36/0.5 3:49/0.5 3.5:36/0.5 3.5:49/0.5
 hay-pfs/p-012/y1/t09/b02	hay-pfs	p-012	1	9	2	2	vc+cb		F4	3	2/2	4	0	train	judged:corrected		0:41/0.5 0.5:41/0.5 1:41/0.5 1.5:41/0.5 2:42/0.5 2.5:42/0.5 3:42/0.5 3.5:42/0.5
 hay-pfs/p-012/y1/t09/b03	hay-pfs	p-012	1	9	3	2	vc+cb		F4	3	2/2	4	0	train	agree		0:43/1
 hay-pfs/p-012/y1/t09/b06	hay-pfs	p-012	1	9	6	2	vc+cb		F4	3	2/2	4	0	train	agree		0:43/2
@@ -4209,8 +4207,8 @@ hay-pfs/p-039/y2/t11/b02	hay-pfs	p-039	2	11	2	6	cb		F4	-1	4/4	4	0	train	agree_re
 hay-pfs/p-039/y2/t11/b03	hay-pfs	p-039	2	11	3	6	cb		F4	-1	4/4	4	0	train	agree_regrouped		0:50/1 2:45/1
 hay-pfs/p-039/y2/t11/b04	hay-pfs	p-039	2	11	4	6	cb		F4	-1	4/4	4	0	train	agree		0:50/1 2:57/1
 hay-pfs/p-040/y1/t01/b01	hay-pfs	p-040	1	1	1	6	fl		G2	-1	4/4	4	0	train	agree		3:62/1
-hay-pfs/p-040/y1/t01/b02	hay-pfs	p-040	1	1	2	6	fl		G2	-1	4/4	4	0	train	agree		0:63/4
-hay-pfs/p-040/y1/t01/b03	hay-pfs	p-040	1	1	3	6	fl		G2	-1	4/4	4	0	train	agree_readers		0:64/4
+hay-pfs/p-040/y1/t01/b02	hay-pfs	p-040	1	1	2	6	fl		G2	-1	4/4	4	0	train	confirmed:edition		0:63/4~
+hay-pfs/p-040/y1/t01/b03	hay-pfs	p-040	1	1	3	6	fl		G2	-1	4/4	4	0	train	confirmed:edition		0:63/4
 hay-pfs/p-040/y1/t01/b04	hay-pfs	p-040	1	1	4	6	fl		G2	-1	4/4	4	0	train	agree		0:62/1
 hay-pfs/p-040/y1/t01/b05	hay-pfs	p-040	1	1	5	6	fl		G2	-1	4/4	4	0	train	agree		R
 hay-pfs/p-040/y1/t02/b01	hay-pfs	p-040	1	2	1	6	ob		G2	-1	4/4	4	0	train	agree		R
@@ -5382,11 +5380,11 @@ hay-pfs/p-049/y2/t09/b02	hay-pfs	p-049	2	9	2	8	vc+cb		F4	-2	6/8	3	0	test-ho	agre
 hay-pfs/p-049/y2/t09/b03	hay-pfs	p-049	2	9	3	8	vc+cb		F4	-2	6/8	3	0	test-ho	agree		0:53/1 1.5:53/1
 hay-pfs/p-049/y2/t09/b04	hay-pfs	p-049	2	9	4	8	vc+cb		F4	-2	6/8	3	0	test-ho	agree		0:46/0.5 0.5:50/0.5 1:53/0.5 1.5:58/0.5 2:62/0.5
 hay-pfs/p-049/y2/t09/b06	hay-pfs	p-049	2	9	6	8	vc+cb		F4	-2	6/8	3	0	test-ho	agree		0:46/0.5 0.5:50/0.5 1:53/0.5 1.5:58/0.5 2:62/0.5
-hay-pfs/p-049/y3/t01/b02	hay-pfs	p-049	3	1	2	8	cl	in b alto	G2	0	6/8	3	0	test-ho	agree_readers		R
-hay-pfs/p-049/y3/t01/b03	hay-pfs	p-049	3	1	3	8	cl	in b alto	G2	0	6/8	3	0	test-ho	agree		R
-hay-pfs/p-049/y3/t01/b04	hay-pfs	p-049	3	1	4	8	cl	in b alto	G2	0	6/8	3	0	test-ho	agree		R
-hay-pfs/p-049/y3/t01/b05	hay-pfs	p-049	3	1	5	8	cl	in b alto	G2	0	6/8	3	0	test-ho	agree		R
-hay-pfs/p-049/y3/t01/b06	hay-pfs	p-049	3	1	6	8	cl	in b alto	G2	0	6/8	3	0	test-ho	agree		R
+hay-pfs/p-049/y3/t01/b02	hay-pfs	p-049	3	1	2	8	cor	in b alto	G2	0	6/8	3	0	test-ho	agree_readers		R
+hay-pfs/p-049/y3/t01/b03	hay-pfs	p-049	3	1	3	8	cor	in b alto	G2	0	6/8	3	0	test-ho	agree		R
+hay-pfs/p-049/y3/t01/b04	hay-pfs	p-049	3	1	4	8	cor	in b alto	G2	0	6/8	3	0	test-ho	agree		R
+hay-pfs/p-049/y3/t01/b05	hay-pfs	p-049	3	1	5	8	cor	in b alto	G2	0	6/8	3	0	test-ho	agree		R
+hay-pfs/p-049/y3/t01/b06	hay-pfs	p-049	3	1	6	8	cor	in b alto	G2	0	6/8	3	0	test-ho	agree		R
 hay-pfs/p-049/y3/t02/b01	hay-pfs	p-049	3	2	1	8	vl1		G2	-2	6/8	3	0	test-ho	agree		0:69/1.5~ 1.5:69/0.5 2:70/0.5 2.5:72/0.5
 hay-pfs/p-049/y3/t02/b02	hay-pfs	p-049	3	2	2	8	vl1		G2	-2	6/8	3	0	test-ho	agree		0:74/0.5 0.5:70/0.5 1:70/0.5 1.5:70/0.5 2:70/0.5 2.5:77/0.5
 hay-pfs/p-049/y3/t02/b03	hay-pfs	p-049	3	2	3	8	vl1		G2	-2	6/8	3	0	test-ho	agree		0:77/0.5 0.5:76/0.5 1:74/0.5 1.5:74/0.5 2:72/0.5 2.5:71/0.5
@@ -5485,7 +5483,6 @@ hay-pfs/p-050/y3/t05/b02	hay-pfs	p-050	3	5	2	8	vl1		G2	-2	6/8	3	0	test-ho	judged
 hay-pfs/p-050/y3/t05/b03	hay-pfs	p-050	3	5	3	8	vl1		G2	-2	6/8	3	0	test-ho	agree		0:70/0.25 0.25:77/0.25 0.5:76/0.25 0.75:77/0.25 1:73/0.25 1.25:70/0.25 1.5:69/0.25 1.75:77/0.25 2:76/0.25 2.25:77/0.25 2.5:72/0.25 2.75:69/0.25
 hay-pfs/p-050/y3/t05/b04	hay-pfs	p-050	3	5	4	8	vl1		G2	-2	6/8	3	0	test-ho	agree		0:70/0.25 0.25:77/0.25 0.5:76/0.25 0.75:77/0.25 1:73/0.25 1.25:70/0.25 1.5:69/0.25 1.75:77/0.25 2:72/0.25 2.25:69/0.25 2.5:70/0.25 2.75:73/0.25
 hay-pfs/p-050/y3/t05/b05	hay-pfs	p-050	3	5	5	8	vl1		G2	-2	6/8	3	0	test-ho	agree		0:75/0.25 0.25:70/0.25 0.5:77/0.25 0.75:70/0.25 1:78/0.25 1.25:75/0.25 1.5:73/0.25 1.75:68/0.25 2:65/0.25 2.25:73/0.25 2.5:63/0.25 2.75:72/0.25
-hay-pfs/p-050/y3/t05/b06	hay-pfs	p-050	3	5	6	8	vl1		G2	-2	6/8	3	0	test-ho	agree		0:73/0.25 0.25:65/0.25 0.5:64/0.25 0.75:65/0.25 1:69/0.25 1.25:73/0.25 1.5:77/0.5 2:77/0.5 2.5:77/0.5
 hay-pfs/p-050/y3/t06/b01	hay-pfs	p-050	3	6	1	8	vl2		G2	-2	6/8	3	0	test-ho	agree		0:57/0.5 0.5:57/0.5 0.5:65/0.5 1:57/0.5 1:65/0.5 1.5:57/0.5 1.5:65/0.5 2:57/0.5 2:65/0.5 2.5:57/0.5 2.5:65/0.5
 hay-pfs/p-050/y3/t06/b02	hay-pfs	p-050	3	6	2	8	vl2		G2	-2	6/8	3	0	test-ho	agree		0:57/0.5 0:65/0.5 0.5:57/0.5 0.5:65/0.5 1:57/0.5 1:65/0.5 1.5:63/1.5
 hay-pfs/p-050/y3/t06/b03	hay-pfs	p-050	3	6	3	8	vl2		G2	-2	6/8	3	0	test-ho	agree		0:61/1.5 1.5:63/1.5
@@ -9659,7 +9656,7 @@ hay-pfs/p-086/y1/t14/b05	hay-pfs	p-086	1	14	5	13	T		C4	0	2/2	4	0	train	agree		0:
 hay-pfs/p-086/y1/t14/b06	hay-pfs	p-086	1	14	6	13	T		C4	0	2/2	4	0	train	agree		0:55/2 3:55/1
 hay-pfs/p-086/y1/t14/b07	hay-pfs	p-086	1	14	7	13	T		C4	0	2/2	4	0	train	agree		0:60/2 2:60/1 3:60/1
 hay-pfs/p-086/y1/t14/b08	hay-pfs	p-086	1	14	8	13	T		C4	0	2/2	4	0	train	agree		0:60/2 2:60/1 3:60/1
-hay-pfs/p-086/y1/t14/b09	hay-pfs	p-086	1	14	9	13	T		C4	0	2/2	4	0	train	agree		0:64/4
+hay-pfs/p-086/y1/t14/b09	hay-pfs	p-086	1	14	9	13	T		C4	0	2/2	4	0	train	confirmed:edition		0:64/4~
 hay-pfs/p-086/y1/t15/b01	hay-pfs	p-086	1	15	1	13	B		F4	0	2/2	4	0	train	agree		0:48/3 3:60/1
 hay-pfs/p-086/y1/t15/b02	hay-pfs	p-086	1	15	2	13	B		F4	0	2/2	4	0	train	agree		0:59/1 1:58/1 2:57/1 3:55/1
 hay-pfs/p-086/y1/t15/b03	hay-pfs	p-086	1	15	3	13	B		F4	0	2/2	4	0	train	agree		0:53/3 3:53/1
@@ -13056,10 +13053,10 @@ hay-pfs/p-113/y2/t03/b01	hay-pfs	p-113	2	3	1	19	fag		F4	3	4/4	4	0	train	agree		R
 hay-pfs/p-113/y2/t03/b02	hay-pfs	p-113	2	3	2	19	fag		F4	3	4/4	4	0	train	agree		2.5:64/1 3.5:62/0.5
 hay-pfs/p-113/y2/t03/b03	hay-pfs	p-113	2	3	3	19	fag		F4	3	4/4	4	0	train	agree		0:61/1
 hay-pfs/p-113/y2/t03/b04	hay-pfs	p-113	2	3	4	19	fag		F4	3	4/4	4	0	train	agree		0:54/1
-hay-pfs/p-113/y2/t04/b01	hay-pfs	p-113	2	4	1	19	clno	in a	G2	0	4/4	4	0	train	agree		R
-hay-pfs/p-113/y2/t04/b02	hay-pfs	p-113	2	4	2	19	clno	in a	G2	0	4/4	4	0	train	agree		R
-hay-pfs/p-113/y2/t04/b03	hay-pfs	p-113	2	4	3	19	clno	in a	G2	0	4/4	4	0	train	agree		0:64/1 0:72/1
-hay-pfs/p-113/y2/t04/b04	hay-pfs	p-113	2	4	4	19	clno	in a	G2	0	4/4	4	0	train	agree		0:64/1 0:72/1
+hay-pfs/p-113/y2/t04/b01	hay-pfs	p-113	2	4	1	19	cor	in a	G2	0	4/4	4	0	train	agree		R
+hay-pfs/p-113/y2/t04/b02	hay-pfs	p-113	2	4	2	19	cor	in a	G2	0	4/4	4	0	train	agree		R
+hay-pfs/p-113/y2/t04/b03	hay-pfs	p-113	2	4	3	19	cor	in a	G2	0	4/4	4	0	train	agree		0:64/1 0:72/1
+hay-pfs/p-113/y2/t04/b04	hay-pfs	p-113	2	4	4	19	cor	in a	G2	0	4/4	4	0	train	agree		0:64/1 0:72/1
 hay-pfs/p-113/y2/t05/b01	hay-pfs	p-113	2	5	1	19	timp	in d a	F4	0	4/4	4	0	train	agree		R
 hay-pfs/p-113/y2/t05/b02	hay-pfs	p-113	2	5	2	19	timp	in d a	F4	0	4/4	4	0	train	agree		R
 hay-pfs/p-113/y2/t05/b03	hay-pfs	p-113	2	5	3	19	timp	in d a	F4	0	4/4	4	0	train	agree		0:45/1
@@ -14159,7 +14156,6 @@ hay-pfs/p-127/y3/t05/b03	hay-pfs	p-127	3	5	3	21	vl1		G2	0	4/4	4	0	train	agree		0
 hay-pfs/p-127/y3/t05/b04	hay-pfs	p-127	3	5	4	21	vl1		G2	0	4/4	4	0	train	agree		0:65/4
 hay-pfs/p-127/y3/t06/b01	hay-pfs	p-127	3	6	1	21	vl2		G2	0	4/4	4	0	train	agree		0:58/1.5 1.5:60/0.25 1.75:62/0.25 2:63/0.5 2.5:65/0.5 3:67/0.5 3.5:69/0.5
 hay-pfs/p-127/y3/t06/b02	hay-pfs	p-127	3	6	2	21	vl2		G2	0	4/4	4	0	train	agree		0:70/0.5 1:65/0.5 1:72/0.5 2:65/0.5 2:74/0.5 3:72/0.5 3:81/0.5
-hay-pfs/p-127/y3/t06/b03	hay-pfs	p-127	3	6	3	21	vl2		G2	0	4/4	4	0	train	agree		0:62/0.5 0:70/0.5 0:83/0.5 3:62/1~
 hay-pfs/p-127/y3/t06/b04	hay-pfs	p-127	3	6	4	21	vl2		G2	0	4/4	4	0	train	agree		0:62/4
 hay-pfs/p-127/y3/t06a/b01	hay-pfs	p-127	3	6	1	21	vla		C3	0	4/4	4	0	train	agree_readers		0:58/1.5 1.5:60/0.25 1.75:62/0.25 2:63/0.5 2.5:65/0.5 3:67/0.5 3.5:69/0.5
 hay-pfs/p-127/y3/t06a/b02	hay-pfs	p-127	3	6	2	21	vla		C3	0	4/4	4	0	train	agree_readers		0:70/0.5 1:65/0.5 2:70/0.5 3:65/0.5
@@ -14957,7 +14953,6 @@ hay-pfs/p-133/y2/t05/b05	hay-pfs	p-133	2	5	5	22	vla		C3	2	3/4	3	0	test-ho	agree	
 hay-pfs/p-133/y2/t05/b06	hay-pfs	p-133	2	5	6	22	vla		C3	2	3/4	3	0	test-ho	agree		0:57/0.5 0.5:57/0.5 1:57/0.5 1.5:57/0.5 2:55/0.5 2.5:58/0.5
 hay-pfs/p-133/y2/t05/b07	hay-pfs	p-133	2	5	7	22	vla		C3	2	3/4	3	0	test-ho	agree		0:57/0.5 0.5:60/0.25 0.75:65/0.25 1:69/0.5 1.5:69/0.5 2:69/0.5 2.5:69/0.5
 hay-pfs/p-133/y2/t05/b08	hay-pfs	p-133	2	5	8	22	vla		C3	2	3/4	3	0	test-ho	agree		0:67/0.5 0.5:67/0.5 1:67/0.5 1.5:67/0.5 2:72/0.5 2.5:72/0.5
-hay-pfs/p-133/y2/t05/b09	hay-pfs	p-133	2	5	9	22	vla		C3	2	3/4	3	0	test-ho	agree		0:73/1 1:69/0.5 1.5:69/0.5 2:67/0.5 2.5:65/0.5
 hay-pfs/p-133/y2/t06/b01	hay-pfs	p-133	2	6	1	22	Raphael		F4	2	3/4	3	0	test-ho	agree		0:45/2 2:45/1
 hay-pfs/p-133/y2/t06/b02	hay-pfs	p-133	2	6	2	22	Raphael		F4	2	3/4	3	0	test-ho	agree		0:46/3
 hay-pfs/p-133/y2/t06/b04	hay-pfs	p-133	2	6	4	22	Raphael		F4	2	3/4	3	0	test-ho	agree		0:46/2 2:46/1
@@ -17481,7 +17476,7 @@ hay-pfs/p-154/y2/t03/b02	hay-pfs	p-154	2	3	2	27	cl	in b	G2	-1	3/4	3	0	train	agre
 hay-pfs/p-154/y2/t03/b03	hay-pfs	p-154	2	3	3	27	cl	in b	G2	-1	3/4	3	0	train	agree		0:71/1.5 0:74/1.5 1.5:71/0.5 1.5:74/0.5 2:72/0.5 2.5:74/0.5
 hay-pfs/p-154/y2/t03/b04	hay-pfs	p-154	2	3	4	27	cl	in b	G2	-1	3/4	3	0	train	agree		0:72/0.75 0:76/0.75 0.75:74/0.25 0.75:77/0.25 1:76/0.5 1:79/1 2:74/1
 hay-pfs/p-154/y2/t03/b06	hay-pfs	p-154	2	3	6	27	cl	in b	G2	-1	3/4	3	0	train	agree		0:73/1 0:76/1 1:74/0.5 1:77/0.5 1.5:77/0.5 2:76/0.5 2.5:74/0.5
-hay-pfs/p-154/y2/t03/b07	hay-pfs	p-154	2	3	7	27	cl	in b	G2	-1	3/4	3	0	train	agree		0:72/1.5 1.5:71/0.5 2:72/1
+hay-pfs/p-154/y2/t03/b07	hay-pfs	p-154	2	3	7	27	cl	in b	G2	-1	3/4	3	0	train	confirmed:edition		0:72/1.5 1.5:71/0.5 2:72/1~
 hay-pfs/p-154/y2/t04/b03	hay-pfs	p-154	2	4	3	27	fag		F4	-3	3/4	3	0	train	agree		0:63/1.5 1.5:63/0.5 2:41/1 2:62/0.5 2.5:60/0.5
 hay-pfs/p-154/y2/t04/b04	hay-pfs	p-154	2	4	4	27	fag		F4	-3	3/4	3	0	train	agree		0:46/2 0:58/1 2:44/1 2:56/1
 hay-pfs/p-154/y2/t04/b05	hay-pfs	p-154	2	4	5	27	fag		F4	-3	3/4	3	0	train	agree		0:43/1 0:55/3 2:43/1
@@ -21131,8 +21126,6 @@ hay-pfs/p-190/y1/t02/b02	hay-pfs	p-190	1	2	2	30	ob		G2	-1	2/4	2	0	train	agree_re
 hay-pfs/p-190/y1/t02/b03	hay-pfs	p-190	1	2	3	30	ob		G2	-1	2/4	2	0	train	agree_regrouped		R
 hay-pfs/p-190/y1/t02/b04	hay-pfs	p-190	1	2	4	30	ob		G2	-1	2/4	2	0	train	fix:third		0:75/2 0:80/2
 hay-pfs/p-190/y1/t02/b06	hay-pfs	p-190	1	2	6	30	ob		G2	-1	2/4	2	0	train	agree		0:72/1 0:80/1 1:70/1 1:79/1
-hay-pfs/p-190/y1/t02/b07	hay-pfs	p-190	1	2	7	30	ob		G2	-1	2/4	2	0	train	agree		0:76/2~ 0:80/2~
-hay-pfs/p-190/y1/t02/b08	hay-pfs	p-190	1	2	8	30	ob		G2	-1	2/4	2	0	train	agree		0:76/2 0:80/2~
 hay-pfs/p-190/y1/t03/b01	hay-pfs	p-190	1	3	1	30	fag		F4	-1	2/4	2	0	train	agree		0:63/1
 hay-pfs/p-190/y1/t03/b02	hay-pfs	p-190	1	3	2	30	fag		F4	-1	2/4	2	0	train	agree_regrouped		R
 hay-pfs/p-190/y1/t03/b03	hay-pfs	p-190	1	3	3	30	fag		F4	-1	2/4	2	0	train	agree_regrouped		R
@@ -21267,7 +21260,6 @@ hay-pfs/p-191/y1/t05/b02	hay-pfs	p-191	1	5	2	30	vl1		G2	-1	2/4	2	0	train	agree		
 hay-pfs/p-191/y1/t05/b03	hay-pfs	p-191	1	5	3	30	vl1		G2	-1	2/4	2	0	train	agree		0:73/1 1:72/0.5 1.5:73/0.5
 hay-pfs/p-191/y1/t05/b04	hay-pfs	p-191	1	5	4	30	vl1		G2	-1	2/4	2	0	train	agree		0:75/1 1:68/1
 hay-pfs/p-191/y1/t05/b05	hay-pfs	p-191	1	5	5	30	vl1		G2	-1	2/4	2	0	train	agree		0:77/1.5 1.5:75/0.5
-hay-pfs/p-191/y1/t05/b06	hay-pfs	p-191	1	5	6	30	vl1		G2	-1	2/4	2	0	train	judged:corrected		0:76/1 1:73/0.5 1.5:76/0.5
 hay-pfs/p-191/y1/t05/b07	hay-pfs	p-191	1	5	7	30	vl1		G2	-1	2/4	2	0	train	agree		0:72/0.5 0.5:72/0.5 1:73/0.5 1.5:72/0.25 1.75:70/0.25
 hay-pfs/p-191/y1/t05/b08	hay-pfs	p-191	1	5	8	30	vl1		G2	-1	2/4	2	0	train	agree		0:68/1 1:67/0.5 1.5:75/0.5
 hay-pfs/p-191/y1/t05/b09	hay-pfs	p-191	1	5	9	30	vl1		G2	-1	2/4	2	0	train	agree		0:73/1 1:72/0.5 1.5:73/0.5
@@ -21363,7 +21355,6 @@ hay-pfs/p-191/y2/t01/b08	hay-pfs	p-191	2	1	8	30	fag		F4	-1	2/4	2	0	train	agree		
 hay-pfs/p-191/y2/t01/b09	hay-pfs	p-191	2	1	9	30	fag		F4	-1	2/4	2	0	train	agree		0:56/1 1:55/0.5
 hay-pfs/p-191/y2/t02/b01	hay-pfs	p-191	2	2	1	30	vl1		G2	-1	2/4	2	0	train	agree		0:75/1 1:68/1
 hay-pfs/p-191/y2/t02/b02	hay-pfs	p-191	2	2	2	30	vl1		G2	-1	2/4	2	0	train	agree		0:77/1.5 1.5:75/0.5
-hay-pfs/p-191/y2/t02/b03	hay-pfs	p-191	2	2	3	30	vl1		G2	-1	2/4	2	0	train	agree		0:76/1 1:73/0.5 1.5:76/0.5
 hay-pfs/p-191/y2/t02/b04	hay-pfs	p-191	2	2	4	30	vl1		G2	-1	2/4	2	0	train	agree		0:72/0.5 0.5:72/0.5 1:73/0.5 1.5:72/0.25 1.75:70/0.25
 hay-pfs/p-191/y2/t02/b05	hay-pfs	p-191	2	2	5	30	vl1		G2	-1	2/4	2	0	train	agree		0:68/1 1:67/0.5 1.5:75/0.5
 hay-pfs/p-191/y2/t02/b06	hay-pfs	p-191	2	2	6	30	vl1		G2	-1	2/4	2	0	train	judged:corrected		0:67/1.5 1.5:68/0.5

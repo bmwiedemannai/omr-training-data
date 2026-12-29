@@ -12,7 +12,7 @@ in `picked/` and one in `tools/`, the `picked/` row counts (same `bar_id`).
 
 | tier | directory | what | rows | trust |
 |---|---|---|---|---|
-| **checked** | `labels/` | bars checked one by one (tools, blind reader, judge, further stages) | **78,297 bars**, 15 prints of 8 works (18 print ids) | the tier to score on; measured error rates per class below |
+| **checked** | `labels/` | bars checked one by one (tools, blind reader, judge, further stages) | **78,288 bars**, 15 prints of 8 works (18 print ids) | the tier to score on; measured error rates per class below |
 | **bwv248** | `bwv248/` | staves of Bach's Christmas Oratorio labelled from our checked text of the work, which was aligned to each print | **48,699 label bars**, 14 print ids (seven editions) | the text is checked, the single bar on the single print is not: see "BWV 248 from the text" |
 | **tools** | `tools/` | what our tools read on 12 more prints, in one tool state | 128,357 accepted bars, 56,280 open | **not labels.** Nobody checked a bar. For pretraining, pseudo-labels, or as the first step of your own checking |
 | **picked** | `picked/` | single bars on 7 prints of the tools tier and the 2 Beethoven prints, read blind by an LLM and, where it differed from the tools, decided by a judge | **8,816 bars** (5,453 train, 3,363 held out), 82 open | as `reader` and `reader+judge` in the checked tier, without its further stages. Not a random sample: see its section |
@@ -61,7 +61,7 @@ files by hand, or wait between requests (we waited 90 s).
 
 | print | work | edition | pages read | checked bars | train | test | unchecked |
 |---|---|---|---|---|---|---|---|
-| `hay-pfs` | Haydn, Die Schöpfung | full score, Peters, ca. 1882 | 245 | 28,571 | 26,451 | 2,120 | 894 |
+| `hay-pfs` | Haydn, Die Schöpfung | full score, Peters, ca. 1882 | 245 | 28,562 | 26,444 | 2,118 | 903 |
 | `hay-bkch-S` `-A` `-T` `-B` | Haydn, Die Schöpfung | choir parts, Breitkopf & Härtel, ca. 1895 | 4 x 11 | 2,597 | 2,597 | 0 | 365 |
 | `req-ama` | Mozart, Requiem K. 626 | full score, Alte Mozart-Ausgabe, Breitkopf & Härtel 1877 | 103 | 7,424 | 7,424 | 0 | 1,261 |
 | `req-bh` | Mozart, Requiem K. 626 | full score, Breitkopf & Härtel [1812] | 118 | 3,777 | 3,777 | 0 | 2,402 |
@@ -76,7 +76,7 @@ files by hand, or wait between requests (we waited 90 s).
 | `ver-esc` | Verdi, Requiem (1874 version) | vocal score, Escudier [1874] | 227 | 3,509 | 3,312 | 197 | 1,008 |
 | `dvo-sim` | Dvořák, Stabat Mater | vocal score, Simrock 1881 | 89 | 1,763 | 1,560 | 203 | 243 |
 | `dvo-nov` | Dvořák, Stabat Mater | vocal score, Novello [1883] | 101 | 2,652 | 2,379 | 273 | 346 |
-| all | | | 2,118 | 78,297 | 62,253 | 16,044 | 10,097 |
+| all | | | 2,118 | 78,288 | 62,246 | 16,042 | 10,106 |
 
 "Pages read" are pages with at least one bar in `labels/` or `unchecked/` (2,118, on 19,560 staves); checked
 bars are on 2,061 of them (18,235 staves).
@@ -225,13 +225,13 @@ repository) ran through the same queues; their numbers are the error rates below
 2. **Blind reader.** One agent transcribes each numbered bar of a staff from the image (the staff with 4.5
    staff spaces above and below, and the start of its system for clef and key) without seeing any tool
    reading. Equal to the tools' word: state `tools_right`, by `reader` (43,586 bars) — in `hay-pfs` `agree`
-   (23,834) and `agree_regrouped` (1,121: the tool's notes regrouped by position equal the reader's word).
+   (23,822) and `agree_regrouped` (1,121: the tool's notes regrouped by position equal the reader's word).
    Whole octaves apart counts as equal; the label is the reader's word, so its octave is the reader's alone.
    Controls: 4,816 such bars, 4,548 equal the truth, 258 equal it up to whole octaves, 10 differ (0.2 %).
 3. **Judge.** Where the reader differs from the tools, a second agent (not blind) sees the candidate words
    under letters, without knowing whose they are, and decides from the image. The reader's word is a label
    only if the judge picks it with confidence ≥ 0.7: state `corrected`, by `reader+judge` (5,577;
-   `judged:corrected` 1,027 in `hay-pfs`). Controls: 167 such bars, 158 equal the truth, 5 up to octaves, 4
+   `judged:corrected` 1,026 in `hay-pfs`). Controls: 167 such bars, 158 equal the truth, 5 up to octaves, 4
    differ (2.4 %). Three kinds of error were shared by reader and judge: a key sign taken from an accidental
    on the first note, a breve rest read as a breve note, a damaged natural read as a sharp.
 4. **Stage 3**, for bars still disputed or open, bars with a key question, and every correction of a bar the
@@ -249,8 +249,10 @@ repository) ran through the same queues; their numbers are the error rates below
    and `edition check`).
 7. **`hay-pfs` only:** the readings were mapped onto a checked skeleton of the score (441 systems, parts, clef,
    key, metre), every bar without a tools' word was read a second time (`agree_readers`: two blind readings
-   agree, 2,237), and the engraving made from the labels was proofread against the print twice; the 781 bars a
-   proofreader flagged are in `unchecked/`, as are 100 fixes that no independent reader confirmed.
+   agree, 2,236), and the engraving made from the labels was proofread against the print twice; the 769 bars a
+   proofreader flagged are in `unchecked/`, as are 99 fixes that no independent reader confirmed. The score was then
+   compared with the Breitkopf full score: what two readers of the print confirmed is corrected (`confirmed:edition`, 5) or
+   listed as a misprint.
 
 What this means for a user: most labels (`tools_right`, `agree`: 87 %) rest on the tools and one blind reading
 agreeing; that pair was wrong on 0.2 % of control bars. `corrected` labels (9 %) are where the tools were wrong
@@ -271,13 +273,14 @@ All values of `state` / `by` in `labels/`:
 | `tools_right` | `reader+judge`, `stage3 high` / `medium` / `jury`, `edition check` | 324 | reader and tools differed; judge, stage 3 or the edition check decided for the tools' word |
 | `corrected` | `reader+judge` | 5,577 | the judge confirmed the reader's word against the tools |
 | `corrected` | `stage3 high` / `medium`, `stage3 jury +edition` | 136 | stage 3 (and the edition check) settled a word that differs from the tools |
-| `agree`, `agree_regrouped` | | 24,955 | `hay-pfs`: blind reader = tools (or = the tools' notes regrouped by position) |
-| `agree_readers` | | 2,237 | `hay-pfs`: two blind readers agree, no tool word |
-| `judged:corrected`, `judged:tools_right` | | 1,078 | `hay-pfs`: judge or stage 3 decided for the reader's / the tools' word |
+| `agree`, `agree_regrouped` | | 24,943 | `hay-pfs`: blind reader = tools (or = the tools' notes regrouped by position) |
+| `agree_readers` | | 2,236 | `hay-pfs`: two blind readers agree, no tool word |
+| `judged:corrected`, `judged:tools_right` | | 1,077 | `hay-pfs`: judge or stage 3 decided for the reader's / the tools' word |
 | `judged:second`, `judged:third`, `fix:third` | | 282 | `hay-pfs`: settled by the second or third blind reading |
 | `corrected`, `tools_right` | `tie check` | 27 | read again blind because a note tied over a bar line did not fit its continuation (see "Known limits"); 7 of them `corrected` |
 | `corrected`, `tools_right` | `stem jury` | 76 | a note on a head with two stems, or another reading, settled by two blind readings and a jury (two bars: by two checks with another edition); 3 of them are the tools' word |
 | `confirmed:jury` | | 19 | `hay-pfs`: a missing note of a head with two stems added; two or three blind readings and a jury |
+| `confirmed:edition` | | 5 | `hay-pfs`: a tie that had been read as a slur; found by comparison with another edition, confirmed by two readers of the print |
 
 In `unchecked/` the same values occur, and also `none`, `open`, `open:third`, `key_open` (reader and tools
 differ on the key and the key check did not settle it), `contradicted`, `bar_mark`, `misprint`,
@@ -288,22 +291,22 @@ confirmed).
 
 `unchecked/<print>.tsv` has the same columns plus `why`; `word` is filled where a reading exists, and `clef`,
 `key` or `len` is `?` where it is not known. `why` can hold a staff reason and a bar reason joined by `; `
-(991 rows), so the counts below add up to more than the 10,097 rows.
+(991 rows), so the counts below add up to more than the 10,106 rows.
 
 | why contains | bars | with a word |
 |---|---|---|
 | `staff: key not settled` (reader and tool differ on the key, or the reader's key varies on the staff) | 3,684 | 2,926 |
 | `odd neighbour: next to a bar space with no or two readings` (such corrections matched the truth 7 of 13 times) | 3,505 | 1,801 |
 | `state none` (the bar does not map one to one onto a tool bar, or has no clef: no comparison) | 2,327 | 0 |
-| `flagged by a proofreader` (`hay-pfs`) | 781 | 781 |
+| `flagged by a proofreader` (`hay-pfs`) | 769 | 769 |
 | `state key_open` | 265 | 0 |
 | `under review: may lack a note of a head with two stems` (see "Known limits") | 11 | 0 |
 | `state open`, `state open:third` (checks did not settle it) | 172 | 1 |
 | `staff: system without a bar length` | 164 | 0 |
-| `fix not independently confirmed` (`hay-pfs`) | 100 | 100 |
+| `fix not independently confirmed` (`hay-pfs`) | 99 | 99 |
 | `state contradicted` (another print reads otherwise) | 44 | 0 |
 | `state bar_mark` (the bar mark does not sit on a printed bar) | 16 | 0 |
-| `misprint: no label, see misprints/misprints.jsonl` | 19 | 0 |
+| `misprint: no label, see misprints/misprints.jsonl` | 41 | 0 |
 
 A bar space with no row in either file was not read: outside `hay-pfs` a staff was cut into pieces of at
 most six bars, and in the first pass only pieces with an open or disputed bar went to the readers (most of
@@ -311,8 +314,8 @@ most six bars, and in the first pass only pieces with an open or disputed bar we
 in `geometry/`. 105,420 bar spaces are in `geometry/`, 88,394 have a row.
 
 **Misprints.** Where the print itself is wrong (a missing dot, a wrong rest, filled heads for half notes), a
-reader should output what is printed and an edition what is meant; one label cannot be both. These 21 bars
-(19 of the checked tier, two of `bwv-nba`) have no label, and `misprints/misprints.jsonl` gives the printed and the intended reading with the witnesses.
+reader should output what is printed and an edition what is meant; one label cannot be both. These 43 bars
+(41 of the checked tier, two of `bwv-nba`) have no label, and `misprints/misprints.jsonl` gives the printed and the intended reading with the witnesses.
 Its notes name other prints by our short ids: `hay-bk` = Schöpfung, Breitkopf & Härtel full score ca. 1895;
 `hay-pvs` = Peters vocal score; `fe1800` = first edition, Vienna 1800; `bkp-fl` = Breitkopf flute part;
 `br-eul` = Brahms op. 45, Eulenburg score. "homr's word" is the tools' reading, "jury's word" the stage 3 reading. `printed` and `intended` are words as
@@ -328,9 +331,9 @@ Column `split` of every row of the checked tier. The other tiers have their own 
 
 | split | bars | rule |
 |---|---|---|
-| `train` | 62,253 | everything else |
+| `train` | 62,246 | everything else |
 | `test-op45` | 12,209 | **Brahms op. 45 is held out as a whole work**: all three prints (`br-bw17`, `br-rb`, `br-pvs`). A sequence model that saw another edition of the same music would have seen the notes. |
-| `test-ho` | 2,120 | numbers 8, 11, 22 and 29 of Die Schöpfung in `hay-pfs` (solo numbers: the choir parts `hay-bkch-*` do not contain them). 18 pages of them are the pages we score a reader change on, set "ho" (`gate` = `ho` in `geometry/pages.tsv`); 4 of those pages also carry staves of a neighbouring number, which are `train`. |
+| `test-ho` | 2,118 | numbers 8, 11, 22 and 29 of Die Schöpfung in `hay-pfs` (solo numbers: the choir parts `hay-bkch-*` do not contain them). 18 pages of them are the pages we score a reader change on, set "ho" (`gate` = `ho` in `geometry/pages.tsv`); 4 of those pages also carry staves of a neighbouring number, which are `train`. |
 | `test-np` | 1,715 | 10 pages of each of the eight later prints (`mes-*`, `eli-*`, `fau-vs`, `ver-esc`, `dvo-*`): our second scoring set "np" (`gate` = `np`; it also has 10 pages of each Brahms print, which are `test-op45`). |
 
 We score on everything that is not `train`. If you publish numbers against these labels, do not train on any
@@ -802,7 +805,10 @@ classes from synthetic pages.
 
 ## Version
 
-Export of 29 Dec 2026: new tiers `picked/` and `pairs/`, the two Beethoven prints, `sources/held-out-passages.tsv`. No row of `labels/`,
+Export of 29 Dec 2026, second version: `hay-pfs` compared with the Breitkopf full score, every difference that counts read twice on the print.
+22 more misprint bars (9 of them had a label), 5 labels corrected (ties read as slurs, one of them a natural for a flat), and the staves
+`p-049/y3/t01` and `p-113/y2/t04` are horns (`cor`), not clarinets and trumpets; their words stay.
+Export of 29 Dec 2026, first version: new tiers `picked/` and `pairs/`, the two Beethoven prints, `sources/held-out-passages.tsv`. No row of `labels/`,
 `unchecked/`, `misprints/`, `bwv248/` or `tools/` changed; some counts in this file had not followed the correction of 28 Dec and are set right.
 Export of 28 Dec 2026, second version: 98 labels corrected against 27 Dec (heads with two stems, see "Known limits";
 the first version of the day had 17 of them and withheld 219 bars), 13 more misprints. Before it,

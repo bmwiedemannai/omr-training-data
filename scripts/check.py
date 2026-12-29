@@ -28,7 +28,7 @@ import omrdata  # noqa: E402
 STATES = {"tools_right", "corrected",                                   # prints read from the queue
           "agree", "agree_readers", "agree_regrouped", "fix:third",     # hay-pfs (skeleton)
           "judged:corrected", "judged:tools_right", "judged:second", "judged:third",
-          "confirmed:jury"}
+          "confirmed:jury", "confirmed:edition"}
 CLEFS = {"G2", "F4", "C1", "C2", "C3", "C4", "G2-8", "F4-8"}
 
 
