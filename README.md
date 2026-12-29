@@ -641,7 +641,8 @@ dvo-fs/p-004/s00/t03/b10  dvo-fs  p-004  0       3      10   C4    2    C4      
 
 What it is worth: unmarked control staves with an independent truth ran through the same queues. Of 559 control bars where
 reader and tools agree, 518 equal the truth, 40 equal it up to whole octaves, 1 differs (0.2 %); all 71 confirmed
-corrections equal the truth. Known limits:
+corrections equal the truth. The 40 bars an octave apart all stand on tenor staves in the treble clef: there the control truth has the
+sounding pitch and the reader's word the pitch as written. So on such staves the words of this tier are an octave above the sound. Known limits:
 
 - Reader and judge are the same model and can share an error; so can reader and tools.
 - An octave clef, or the treble clef with a C clef sign that Italian vocal scores print for the tenor, was to be given in the
