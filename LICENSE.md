@@ -7,7 +7,8 @@
 
 The music and the prints it was read from are in the public domain; this repository holds no page image and
 no part of a scan. The labels are our transcription of those prints (which notes stand in which bar), the
-rows of `bwv248/` are our own edition text of the work placed on each print, the rows of `tools/` and `pairs/` are the
+rows of `bwv248/` are our own edition text of the work placed on each print (in the two Bach-Gesellschaft scans also
+bars transcribed from the print), the rows of `tools/` and `pairs/` are the
 output of our programs, and the geometry is where our tools found the staves and bar lines on our renders of
 the scans. Where such tables
 are protected at all, the licence above applies; attribute them as "omr-training-data contributors" with a link to

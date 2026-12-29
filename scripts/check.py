@@ -131,7 +131,7 @@ def check_bwv(pid, staves, err, count):
         sid = omrdata.staff_of(bid)
         by_staff[sid].append(r)
         st = staves.get(sid)
-        if st is None or st["page"] != r["page"] or r["print"] != pid or sid not in ("%s/%s/%s%02d" % (pid, r["page"], c, int(r["staff"])) for c in "tu"):
+        if st is None or st["page"] != r["page"] or r["print"] != pid or sid not in ("%s/%s/%s%02d" % (pid, r["page"], c, int(r["staff"])) for c in "tuv"):
             err("%s: print, page or staff do not fit the id" % bid)
         if not bid.endswith("/b%02d" % int(r["bar"])):
             err("%s: bar number does not fit the id" % bid)
@@ -151,10 +151,12 @@ def check_bwv(pid, staves, err, count):
         if r["state"] not in ("label", "masked"):
             err("%s: state %r" % (bid, r["state"]))
         lab = r["state"] == "label"
-        if lab != bool(r["word"]) or lab != bool(r["tokens"]) or lab != bool(r["by"]) or lab == bool(r["why"]):
+        if lab != bool(r["word"]) or (lab and r["by"] not in omrdata.BWV_READ) != bool(r["tokens"]) or lab != bool(r["by"]) or lab == bool(r["why"]):
             err("%s: word, tokens, by and why do not fit state %s" % (bid, r["state"]))
         if r["clef"] not in POS0 or not re.fullmatch(r"-?[0-7]", r["key"]):
             err("%s: clef %r or key %r" % (bid, r["clef"], r["key"]))
+        if r["by"] in omrdata.BWV_READ and pid not in ("bwv-bga", "bwv-bga2"):
+            err("%s: by %s belongs to the two Bach-Gesellschaft scans" % (bid, r["by"]))
         count["bars"] += 1
         if lab:
             count["label"] += 1
@@ -164,6 +166,9 @@ def check_bwv(pid, staves, err, count):
     for sid, rs in by_staff.items():
         if [int(r["bar"]) for r in rs] != list(range(1, len(rs) + 1)):
             err("%s: bars are not numbered 1..n" % sid)
+        nums = [int(r["number"]) - i for i, r in enumerate(rs) if r["number"]]
+        if pid in ("bwv-bga", "bwv-bga2") and len(set(nums)) > 1:
+            err("%s: the text bars do not run on: %s" % (sid, [r["number"] for r in rs]))
         try:
             words = staff_words(rs[0]["clef"], int(rs[0]["key"]), [r["tokens"] or None for r in rs])
         except Exception as ex:

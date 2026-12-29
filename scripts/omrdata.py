@@ -19,6 +19,7 @@ SPLITS = ("train", "test-np", "test-op45", "test-ho")
 # the two other tiers have their own tables and their own split values: they are not checked labels
 BWV_COLS = ["bar_id", "print", "page", "staff", "bar", "number", "movement", "part", "transp", "clef", "key", "time",
             "start", "split", "state", "by", "word", "tokens", "why"]
+BWV_READ = ("tools", "open-equal", "opus", "twin-tools", "twin-open-equal")   # "by" of bars read on the page: no tokens
 BWV_SPLITS = ("bwv-train", "bwv-bench", "bwv-recur")
 BWV_HELD_OUT_MOVEMENTS = (1, 5, 12, 23)                 # of BWV 248: no row of them is in bwv248/
 BWV_BENCH_MOVEMENTS = (14, 21, 28, 46)

@@ -13,7 +13,7 @@ bwv-bhp-vl1/p-03/t03/b11	bwv-bhp-vl1	p-03	3	11	39	4	Vl1	0	G2	0	3/8	clef:treble k
 bwv-bhp-vl1/p-03/t03/b12	bwv-bhp-vl1	p-03	3	12	40	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:69/0.5 0.5:74/0.5 1:71/0.5	p3 d8 p6 d8 p4 d8	
 bwv-bhp-vl1/p-03/t04/b01	bwv-bhp-vl1	p-03	4	1	41	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:72/0.25 0.25:67/0.25 0.5:64/0.25 0.75:67/0.25 1:72/0.25 1.25:76/0.25	p5 d16 p2 d16 p0 d16 p2 d16 p5 d16 p7 d16	
 bwv-bhp-vl1/p-03/t04/b02	bwv-bhp-vl1	p-03	4	2	42	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:74/0.25 0.25:77/0.25 0.5:76/0.25 0.75:74/0.25 1:72/0.25 1.25:71/0.25	p6 d16 p8 d16 p7 d16 p6 d16 p5 d16 p4 d16	
-bwv-bhp-vl1/p-03/t04/b03	bwv-bhp-vl1	p-03	4	3	43	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:69/0.25 0.25:67/0.25 0.5:65/0.25 0.75:64/0.25 1:62/0.25 1.25:60/0.25	p3 d16 p2 d16 p1 d16 p0 d16 p-1 d16 p-2 d16	
+bwv-bhp-vl1/p-03/t04/b03	bwv-bhp-vl1	p-03	4	3	43	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:69/0.25 0.25:67/0.25 0.5:65/0.25 0.75:64/0.25 1:62/0.25 1.25:60/0.25	p3 d16 p2 d16 p1 d16 p0 d16 p-1 d16 p-2 d16	
 bwv-bhp-vl1/p-03/t04/b04	bwv-bhp-vl1	p-03	4	4	44	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:59/0.5 0.5:68/0.5 1:69/0.5~	p-3 d8 acc:# p2 d8 p3 d8 ~	
 bwv-bhp-vl1/p-03/t04/b05	bwv-bhp-vl1	p-03	4	5	45	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:69/0.25 0.25:66/0.25 0.5:68/0.25 0.75:71/0.25 1:74/0.5	p3 d16 acc:# p1 d16 acc:# p2 d16 p4 d16 p6 d8	
 bwv-bhp-vl1/p-03/t04/b06	bwv-bhp-vl1	p-03	4	6	46	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:73/0.5 0.5:76/0.5 1:67/0.5	acc:# p5 d8 p7 d8 acc:n p2 d8	
@@ -48,16 +48,16 @@ bwv-bhp-vl1/p-03/t07/b02	bwv-bhp-vl1	p-03	7	2	74	4	Vl1	0	G2	0	3/8	clef:treble ke
 bwv-bhp-vl1/p-03/t07/b03	bwv-bhp-vl1	p-03	7	3	75	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:72/0.5 0.5:68/0.5 1:69/0.5	p5 d8 acc:# p2 d8 p3 d8	
 bwv-bhp-vl1/p-03/t07/b04	bwv-bhp-vl1	p-03	7	4	76	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:67/0.25 0.25:65/0.25 0.5:64/0.25 0.75:62/0.25 1:67/0.5	acc:n p2 d16 p1 d16 p0 d16 p-1 d16 p2 d8	
 bwv-bhp-vl1/p-03/t07/b05	bwv-bhp-vl1	p-03	7	5	77	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:64/0.5 0.5:60/0.5 1:72/0.5	p0 d8 p-2 d8 p5 d8	
-bwv-bhp-vl1/p-03/t07/b06	bwv-bhp-vl1	p-03	7	6	78	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:71/0.5 0.5:72/0.25 0.75:71/0.25 1:69/0.25 1.25:68/0.25	p4 d8 p5 d16 p4 d16 p3 d16 acc:# p2 d16	
+bwv-bhp-vl1/p-03/t07/b06	bwv-bhp-vl1	p-03	7	6	78	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:71/0.5 0.5:72/0.25 0.75:71/0.25 1:69/0.25 1.25:68/0.25	p4 d8 p5 d16 p4 d16 p3 d16 acc:# p2 d16	
 bwv-bhp-vl1/p-03/t07/b07	bwv-bhp-vl1	p-03	7	7	79	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:69/0.5 0.5:71/0.5 1:72/0.5	p3 d8 p4 d8 p5 d8	
-bwv-bhp-vl1/p-03/t07/b08	bwv-bhp-vl1	p-03	7	8	80	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:74/0.5 0.5:72/0.25 0.75:71/0.25 1:72/0.5	p6 d8 p5 d16 p4 d16 p5 d8	
+bwv-bhp-vl1/p-03/t07/b08	bwv-bhp-vl1	p-03	7	8	80	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:74/0.5 0.5:72/0.25 0.75:71/0.25 1:72/0.5	p6 d8 p5 d16 p4 d16 p5 d8	
 bwv-bhp-vl1/p-03/t07/b09	bwv-bhp-vl1	p-03	7	9	81	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:71/0.75 0.75:71/0.25 1:76/0.25 1.25:74/0.25	p4 d8 . p4 d16 p7 d16 p6 d16	
 bwv-bhp-vl1/p-03/t07/b10	bwv-bhp-vl1	p-03	7	10	82	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:73/0.25 0.25:76/0.25 0.5:73/0.25 0.75:69/0.25 1:64/0.25 1.25:67/0.25	acc:# p5 d16 p7 d16 p5 d16 p3 d16 p0 d16 p2 d16	
 bwv-bhp-vl1/p-03/t07/b11	bwv-bhp-vl1	p-03	7	11	83	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:65/0.25 0.25:69/0.25 0.5:62/0.25 0.75:69/0.25 1:74/0.25 1.25:72/0.25	p1 d16 p3 d16 p-1 d16 p3 d16 p6 d16 acc:n p5 d16	
 bwv-bhp-vl1/p-03/t09/b01	bwv-bhp-vl1	p-03	9	1	106	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:76/0.25 0.25:74/0.25 0.5:72/0.25 0.75:71/0.25 1:69/0.25 1.25:68/0.25	p7 d16 p6 d16 p5 d16 p4 d16 p3 d16 acc:# p2 d16	
 bwv-bhp-vl1/p-03/t09/b02	bwv-bhp-vl1	p-03	9	2	107	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:69/0.25 0.25:64/0.25 0.5:60/0.25 0.75:64/0.25 1:69/0.25 1.25:67/0.25	p3 d16 p0 d16 p-2 d16 p0 d16 p3 d16 p2 d16	
 bwv-bhp-vl1/p-03/t09/b03	bwv-bhp-vl1	p-03	9	3	108	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:66/0.25 0.25:69/0.25 0.5:66/0.25 0.75:62/0.25 1:61/0.25 1.25:64/0.25	acc:# p1 d16 p3 d16 p1 d16 p-1 d16 acc:# p-2 d16 p0 d16	
-bwv-bhp-vl1/p-03/t09/b04	bwv-bhp-vl1	p-03	9	4	109	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:62/0.25 0.25:66/0.25 0.5:64/0.25 0.75:67/0.25 1:66/0.25 1.25:69/0.25	p-1 d16 acc:# p1 d16 p0 d16 p2 d16 p1 d16 p3 d16	
+bwv-bhp-vl1/p-03/t09/b04	bwv-bhp-vl1	p-03	9	4	109	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:62/0.25 0.25:66/0.25 0.5:64/0.25 0.75:67/0.25 1:66/0.25 1.25:69/0.25	p-1 d16 acc:# p1 d16 p0 d16 p2 d16 p1 d16 p3 d16	
 bwv-bhp-vl1/p-03/t09/b05	bwv-bhp-vl1	p-03	9	5	110	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:74/0.25 0.25:72/0.25 0.5:71/0.25 0.75:69/0.25 1:67/0.25 1.25:66/0.25	p6 d16 p5 d16 p4 d16 p3 d16 p2 d16 acc:# p1 d16	
 bwv-bhp-vl1/p-03/t09/b06	bwv-bhp-vl1	p-03	9	6	111	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:67/0.25 0.25:62/0.25 0.5:59/0.25 0.75:62/0.25 1:67/0.5	p2 d16 p-1 d16 p-3 d16 p-1 d16 p2 d8	
 bwv-bhp-vl1/p-03/t09/b07	bwv-bhp-vl1	p-03	9	7	114	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	masked				no text bar for this bar
@@ -66,9 +66,9 @@ bwv-bhp-vl1/p-03/t09/b09	bwv-bhp-vl1	p-03	9	9	116	4	Vl1	0	G2	0	3/8	clef:treble k
 bwv-bhp-vl1/p-03/t09/b10	bwv-bhp-vl1	p-03	9	10	117	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:67/0.5 0.5:63/0.5 1:64/0.5	p2 d8 acc:# p-1 d8 p0 d8	
 bwv-bhp-vl1/p-03/t09/b11	bwv-bhp-vl1	p-03	9	11	118	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:62/0.25 0.25:60/0.25 0.5:59/0.25 0.75:57/0.25 1:62/0.5	acc:n p-1 d16 p-2 d16 p-3 d16 p-4 d16 p-1 d8	
 bwv-bhp-vl1/p-03/t10/b01	bwv-bhp-vl1	p-03	10	1	119	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:59/0.5 0.5:55/0.5 1:67/0.5	p-3 d8 p-5 d8 p2 d8	
-bwv-bhp-vl1/p-03/t10/b02	bwv-bhp-vl1	p-03	10	2	120	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:66/0.5 0.5:67/0.25 0.75:66/0.25 1:64/0.25 1.25:63/0.25	acc:# p1 d8 p2 d16 p1 d16 p0 d16 acc:# p-1 d16	
+bwv-bhp-vl1/p-03/t10/b02	bwv-bhp-vl1	p-03	10	2	120	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:66/0.5 0.5:67/0.25 0.75:66/0.25 1:64/0.25 1.25:63/0.25	acc:# p1 d8 p2 d16 p1 d16 p0 d16 acc:# p-1 d16	
 bwv-bhp-vl1/p-03/t10/b03	bwv-bhp-vl1	p-03	10	3	121	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:64/0.5 0.5:66/0.5 1:67/0.5	p0 d8 acc:# p1 d8 p2 d8	
-bwv-bhp-vl1/p-03/t10/b04	bwv-bhp-vl1	p-03	10	4	122	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:69/0.5 0.5:67/0.25 0.75:66/0.25 1:67/0.5	p3 d8 p2 d16 acc:# p1 d16 p2 d8	
+bwv-bhp-vl1/p-03/t10/b04	bwv-bhp-vl1	p-03	10	4	122	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:69/0.5 0.5:67/0.25 0.75:66/0.25 1:67/0.5	p3 d8 p2 d16 acc:# p1 d16 p2 d8	
 bwv-bhp-vl1/p-03/t10/b05	bwv-bhp-vl1	p-03	10	5	123	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:66/0.75 0.75:78/0.25 1:83/0.25 1.25:81/0.25	acc:# p1 d8 . acc:# p8 d16 p11 d16 p10 d16	
 bwv-bhp-vl1/p-03/t10/b06	bwv-bhp-vl1	p-03	10	6	124	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:80/0.25 0.25:83/0.25 0.5:80/0.25 0.75:76/0.25 1:71/0.25 1.25:74/0.25	acc:# p9 d16 p11 d16 p9 d16 p7 d16 p4 d16 p6 d16	
 bwv-bhp-vl1/p-03/t10/b07	bwv-bhp-vl1	p-03	10	7	125	4	Vl1	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:72/0.25 0.25:76/0.25 0.5:69/0.25 0.75:76/0.25 1:81/0.25 1.25:79/0.25	p5 d16 p7 d16 p3 d16 p7 d16 p10 d16 p9 d16	
@@ -496,7 +496,7 @@ bwv-bhp-vl1/p-12/t05/b05	bwv-bhp-vl1	p-12	5	5	38	31	VlS	0	G2	2	2/4	clef:treble k
 bwv-bhp-vl1/p-12/t05/b06	bwv-bhp-vl1	p-12	5	6	39	31	VlS	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:76/0.25 0.25:75/0.25 0.5:73/0.25 0.75:71/0.25 1:76/1~	p7 d16 acc:# p6 d16 p5 d16 p4 d16 p7 d4 ~	
 bwv-bhp-vl1/p-12/t05/b07	bwv-bhp-vl1	p-12	5	7	40	31	VlS	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:74/0.25 0.75:73/0.25 1:74/0.25 1.25:73/0.25 1.5:71/0.25 1.75:69/0.25	p7 d8 acc:n p6 d16 p5 d16 p6 d16 p5 d16 p4 d16 p3 d16	
 bwv-bhp-vl1/p-12/t06/b01	bwv-bhp-vl1	p-12	6	1	41	31	VlS	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:68/0.25 0.25:71/0.25 0.5:73/0.25 0.75:77/0.25 1:80/1~	acc:# p2 d16 p4 d16 p5 d16 acc:# p7 d16 acc:# p9 d4 ~	
-bwv-bhp-vl1/p-12/t06/b02	bwv-bhp-vl1	p-12	6	2	42	31	VlS	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:80/0.5 0.5:78/0.25 0.75:77/0.25 1:78/0.5	p9 d8 p8 d16 acc:# p7 d16 p8 d8 r d8	
+bwv-bhp-vl1/p-12/t06/b02	bwv-bhp-vl1	p-12	6	2	42	31	VlS	0	G2	2	2/4	clef:treble key:2	bwv-recur	label	text	0:80/0.5 0.5:78/0.25 0.75:77/0.25 1:78/0.5	p9 d8 p8 d16 acc:# p7 d16 p8 d8 r d8	
 bwv-bhp-vl1/p-12/t06/b03	bwv-bhp-vl1	p-12	6	3	43	31	VlS	0	G2	2	2/4	clef:treble key:2	bwv-train	masked				no text bar for this bar
 bwv-bhp-vl1/p-12/t06/b04	bwv-bhp-vl1	p-12	6	4	44	31	VlS	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:65/0.25 0.25:73/0.25 0.5:83/1 1.5:81/0.25 1.75:80/0.25	acc:# p0 d16 p5 d16 p11 d4 p10 d16 acc:# p9 d16	
 bwv-bhp-vl1/p-12/t06/b05	bwv-bhp-vl1	p-12	6	5	45	31	VlS	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:81/0.25 0.25:80/0.25 0.5:78/0.25 0.75:81/0.25 1:80/0.25 1.25:71/0.25 1.5:69/0.25 1.75:68/0.25	p10 d16 acc:# p9 d16 p8 d16 p10 d16 p9 d16 p4 d16 p3 d16 acc:# p2 d16	
@@ -913,7 +913,7 @@ bwv-bhp-vl1/p-19/t05/b01	bwv-bhp-vl1	p-19	5	1	67	41	Vl1	0	G2	-1	4/4	clef:treble 
 bwv-bhp-vl1/p-19/t05/b02	bwv-bhp-vl1	p-19	5	2	68	41	Vl1	0	G2	-1	4/4	clef:treble key:-1	bwv-train	label	text	0:63/0.5 0.5:62/0.25 0.75:60/0.25 1:62/0.5 1.5:72/0.5 2:70/0.5 3.5:67/0.5~	p0 d8 p-1 d16 p-2 d16 p-1 d8 p5 d8 p4 d8 r d8 r d8 p2 d8 ~	
 bwv-bhp-vl1/p-19/t05/b03	bwv-bhp-vl1	p-19	5	3	69	41	Vl1	0	G2	-1	4/4	clef:treble key:-1	bwv-train	label	text	0:67/0.5 0.5:65/0.25 0.75:63/0.25 1:65/0.5 1.5:75/0.5 2:74/0.5	p2 d8 p1 d16 acc:b p0 d16 p1 d8 acc:b p7 d8 p6 d8 r d8 r d4	
 bwv-bhp-vl1/p-19/t05/b04	bwv-bhp-vl1	p-19	5	4	70	41	Vl1	0	G2	-1	4/4	clef:treble key:-1	bwv-train	label	text	1:69/1 2:70/1	r d4 p3 d4 p4 d4 r d4	
-bwv-bhp-vl1/p-19/t06/b01	bwv-bhp-vl1	p-19	6	1	1	42	Vl1	0	G2	-1	3/4	clef:treble key:-1 time:3/4	bwv-train	label	text	1.5:65/0.25 1.75:64/0.25 2:65/0.5 2.5:65/0.5	r d4 r d8 p1 d16 p0 d16 p1 d8 p1 d8	
+bwv-bhp-vl1/p-19/t06/b01	bwv-bhp-vl1	p-19	6	1	1	42	Vl1	0	G2	-1	3/4	clef:treble key:-1 time:3/4	bwv-recur	label	text	1.5:65/0.25 1.75:64/0.25 2:65/0.5 2.5:65/0.5	r d4 r d8 p1 d16 p0 d16 p1 d8 p1 d8	
 bwv-bhp-vl1/p-19/t06/b02	bwv-bhp-vl1	p-19	6	2	2	42	Vl1	0	G2	-1	3/4	clef:treble key:-1 time:3/4	bwv-train	label	text	0:65/0.5 0.5:60/0.5 1.5:60/0.25 1.75:58/0.25 2:60/0.5 2.5:60/0.5	p1 d8 p-2 d8 r d8 p-2 d16 p-3 d16 p-2 d8 p-2 d8	
 bwv-bhp-vl1/p-19/t06/b03	bwv-bhp-vl1	p-19	6	3	3	42	Vl1	0	G2	-1	3/4	clef:treble key:-1 time:3/4	bwv-train	label	text	0:60/0.5 0.5:57/0.5 1.5:81/0.25 1.75:79/0.25 2:81/0.5 2.5:74/0.5	p-2 d8 p-4 d8 r d8 p10 d16 p9 d16 p10 d8 p6 d8	
 bwv-bhp-vl1/p-19/t06/b04	bwv-bhp-vl1	p-19	6	4	4	42	Vl1	0	G2	-1	3/4	clef:treble key:-1 time:3/4	bwv-train	label	text	0:74/0.5 0.5:79/0.25 0.75:77/0.25 1:79/0.5 1.5:76/0.5 2:76/0.5 2.5:77/0.5	p6 d8 p9 d16 p8 d16 p9 d8 p7 d8 p7 d8 p8 d8	
@@ -1212,7 +1212,7 @@ bwv-bhp-vl1/p-26/t01/b04	bwv-bhp-vl1	p-26	1	4	13	54	Vl1	0	G2	2	3/8	clef:treble k
 bwv-bhp-vl1/p-26/t01/b05	bwv-bhp-vl1	p-26	1	5	14	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.5 0.5:83/0.25 0.75:81/0.25 1:79/0.25 1.25:78/0.25	p8 d8 p11 d16 p10 d16 p9 d16 p8 d16	
 bwv-bhp-vl1/p-26/t01/b06	bwv-bhp-vl1	p-26	1	6	15	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:81/0.25 0.75:79/0.25 1:78/0.25 1.25:76/0.25	p7 d8 p10 d16 p9 d16 p8 d16 p7 d16	
 bwv-bhp-vl1/p-26/t01/b07	bwv-bhp-vl1	p-26	1	7	16	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:79/0.5 1:78/0.5	p6 d8 p9 d8 p8 d8	
-bwv-bhp-vl1/p-26/t01/b08	bwv-bhp-vl1	p-26	1	8	17	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.75 0.75:74/0.25 1:73/0.25 1.25:71/0.25	p7 d8 . p6 d16 p5 d16 p4 d16	
+bwv-bhp-vl1/p-26/t01/b08	bwv-bhp-vl1	p-26	1	8	17	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:76/0.75 0.75:74/0.25 1:73/0.25 1.25:71/0.25	p7 d8 . p6 d16 p5 d16 p4 d16	
 bwv-bhp-vl1/p-26/t01/b09	bwv-bhp-vl1	p-26	1	9	18	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:74/0.5 1:73/0.5	p3 d8 p6 d8 p5 d8	
 bwv-bhp-vl1/p-26/t01/b10	bwv-bhp-vl1	p-26	1	10	19	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.5 0.5:76/0.5 1:74/0.5	p8 d8 p7 d8 p6 d8	
 bwv-bhp-vl1/p-26/t01/b11	bwv-bhp-vl1	p-26	1	11	20	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:73/0.5 0.5:74/0.5 1:71/0.5	p5 d8 p6 d8 p4 d8	
@@ -1252,7 +1252,7 @@ bwv-bhp-vl1/p-26/t05/b09	bwv-bhp-vl1	p-26	5	9	53	54	Vl1	0	G2	2	3/8	clef:treble k
 bwv-bhp-vl1/p-26/t06/b01	bwv-bhp-vl1	p-26	6	1	54	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:71/0.5 1:73/0.5	p3 d8 p4 d8 p5 d8	
 bwv-bhp-vl1/p-26/t06/b02	bwv-bhp-vl1	p-26	6	2	55	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:71/0.5 0.5:64/0.5 1:71/0.5	p4 d8 p0 d8 p4 d8	
 bwv-bhp-vl1/p-26/t06/b03	bwv-bhp-vl1	p-26	6	3	56	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:78/0.5 1:68/0.5	p3 d8 p8 d8 acc:# p2 d8	
-bwv-bhp-vl1/p-26/t06/b04	bwv-bhp-vl1	p-26	6	4	57	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:67/0.25 0.75:66/0.25 1:64/0.25 1.25:66/0.25	p3 d8 acc:n p2 d16 p1 d16 p0 d16 p1 d16	
+bwv-bhp-vl1/p-26/t06/b04	bwv-bhp-vl1	p-26	6	4	57	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:69/0.5 0.5:67/0.25 0.75:66/0.25 1:64/0.25 1.25:66/0.25	p3 d8 acc:n p2 d16 p1 d16 p0 d16 p1 d16	
 bwv-bhp-vl1/p-26/t06/b05	bwv-bhp-vl1	p-26	6	5	58	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:62/0.5 0.5:64/0.5 1:66/0.5	p-1 d8 p0 d8 p1 d8	
 bwv-bhp-vl1/p-26/t06/b06	bwv-bhp-vl1	p-26	6	6	59	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:64/0.5 0.5:76/0.75 1.25:74/0.125 1.375:76/0.125	p0 d8 p7 d8 . p6 d32 p7 d32	
 bwv-bhp-vl1/p-26/t06/b07	bwv-bhp-vl1	p-26	6	7	60	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.25 0.25:74/0.25 0.5:73/0.25 0.75:71/0.25 1:69/0.5~	p8 d16 p6 d16 p5 d16 p4 d16 p3 d8 ~	
@@ -1261,7 +1261,7 @@ bwv-bhp-vl1/p-26/t06/b09	bwv-bhp-vl1	p-26	6	9	62	54	Vl1	0	G2	2	3/8	clef:treble k
 bwv-bhp-vl1/p-26/t06/b10	bwv-bhp-vl1	p-26	6	10	63	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:71/0.5 0.5:76/0.25 0.75:74/0.25 1:83/0.25 1.25:74/0.25	p4 d8 p7 d16 p6 d16 p11 d16 p6 d16	
 bwv-bhp-vl1/p-26/t08/b01	bwv-bhp-vl1	p-26	8	1	82	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.25 0.25:76/0.25 0.5:74/0.25 0.75:73/0.25 1:76/0.25 1.25:73/0.25	p8 d16 p7 d16 p6 d16 p5 d16 p7 d16 p5 d16	
 bwv-bhp-vl1/p-26/t08/b02	bwv-bhp-vl1	p-26	8	2	83	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.25 0.25:74/0.25 0.5:73/0.25 0.75:71/0.25 1:74/0.25 1.25:71/0.25	p7 d16 p6 d16 p5 d16 p4 d16 p6 d16 p4 d16	
-bwv-bhp-vl1/p-26/t08/b03	bwv-bhp-vl1	p-26	8	3	84	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:74/0.25 0.75:73/0.25 1:71/0.25 1.25:73/0.25	p7 d8 p6 d16 p5 d16 p4 d16 p5 d16	
+bwv-bhp-vl1/p-26/t08/b03	bwv-bhp-vl1	p-26	8	3	84	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:76/0.5 0.5:74/0.25 0.75:73/0.25 1:71/0.25 1.25:73/0.25	p7 d8 p6 d16 p5 d16 p4 d16 p5 d16	
 bwv-bhp-vl1/p-26/t08/b04	bwv-bhp-vl1	p-26	8	4	85	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/1 1:69/0.5	p3 d4 p3 d8	
 bwv-bhp-vl1/p-26/t08/b05	bwv-bhp-vl1	p-26	8	5	86	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/1 1:69/0.5	p6 d4 p3 d8	
 bwv-bhp-vl1/p-26/t08/b06	bwv-bhp-vl1	p-26	8	6	87	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/1 1:69/0.5	p7 d4 p3 d8	
@@ -1290,7 +1290,7 @@ bwv-bhp-vl1/p-26/t10/b06	bwv-bhp-vl1	p-26	10	6	109	54	Vl1	0	G2	2	3/8	clef:treble
 bwv-bhp-vl1/p-26/t10/b07	bwv-bhp-vl1	p-26	10	7	110	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.5 0.5:83/0.25 0.75:81/0.25 1:79/0.25 1.25:78/0.25	p8 d8 p11 d16 p10 d16 p9 d16 p8 d16	
 bwv-bhp-vl1/p-26/t10/b08	bwv-bhp-vl1	p-26	10	8	111	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:81/0.25 0.75:79/0.25 1:78/0.25 1.25:76/0.25	p7 d8 p10 d16 p9 d16 p8 d16 p7 d16	
 bwv-bhp-vl1/p-26/t10/b09	bwv-bhp-vl1	p-26	10	9	112	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:79/0.5 1:78/0.5	p6 d8 p9 d8 p8 d8	
-bwv-bhp-vl1/p-26/t10/b10	bwv-bhp-vl1	p-26	10	10	113	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.75 0.75:74/0.25 1:73/0.25 1.25:71/0.25	p7 d8 . p6 d16 p5 d16 p4 d16	
+bwv-bhp-vl1/p-26/t10/b10	bwv-bhp-vl1	p-26	10	10	113	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:76/0.75 0.75:74/0.25 1:73/0.25 1.25:71/0.25	p7 d8 . p6 d16 p5 d16 p4 d16	
 bwv-bhp-vl1/p-26/t10/b11	bwv-bhp-vl1	p-26	10	11	114	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:74/0.5 1:73/0.5	p3 d8 p6 d8 p5 d8	
 bwv-bhp-vl1/p-26/t11/b01	bwv-bhp-vl1	p-26	11	1	115	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.5 0.5:76/0.5 1:74/0.5	p8 d8 p7 d8 p6 d8	
 bwv-bhp-vl1/p-26/t11/b02	bwv-bhp-vl1	p-26	11	2	116	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:73/0.5 0.5:74/0.5 1:71/0.5	p5 d8 p6 d8 p4 d8	
@@ -1349,7 +1349,7 @@ bwv-bhp-vl1/p-27/t03/b09	bwv-bhp-vl1	p-27	3	9	168	54	Vl1	0	G2	2	3/8	clef:treble 
 bwv-bhp-vl1/p-27/t04/b01	bwv-bhp-vl1	p-27	4	1	169	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:79/0.25 0.25:78/0.25 0.5:76/0.25 0.75:74/0.25 1:78/0.25 1.25:74/0.25	p9 d16 p8 d16 p7 d16 p6 d16 p8 d16 p6 d16	
 bwv-bhp-vl1/p-27/t04/b02	bwv-bhp-vl1	p-27	4	2	170	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.25 0.25:76/0.25 0.5:74/0.25 0.75:73/0.25 1:76/0.25 1.25:73/0.25	p8 d16 p7 d16 p6 d16 p5 d16 p7 d16 p5 d16	
 bwv-bhp-vl1/p-27/t04/b03	bwv-bhp-vl1	p-27	4	3	171	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.25 0.25:74/0.25 0.5:73/0.25 0.75:71/0.25 1:74/0.25 1.25:71/0.25	p7 d16 p6 d16 p5 d16 p4 d16 p6 d16 p4 d16	
-bwv-bhp-vl1/p-27/t04/b04	bwv-bhp-vl1	p-27	4	4	172	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:74/0.25 0.75:73/0.25 1:71/0.25 1.25:73/0.25	p7 d8 p6 d16 p5 d16 p4 d16 p5 d16	
+bwv-bhp-vl1/p-27/t04/b04	bwv-bhp-vl1	p-27	4	4	172	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:76/0.5 0.5:74/0.25 0.75:73/0.25 1:71/0.25 1.25:73/0.25	p7 d8 p6 d16 p5 d16 p4 d16 p5 d16	
 bwv-bhp-vl1/p-27/t04/b05	bwv-bhp-vl1	p-27	4	5	173	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:73/0.5 1:76/0.5	p3 d8 p5 d8 p7 d8	
 bwv-bhp-vl1/p-27/t04/b06	bwv-bhp-vl1	p-27	4	6	174	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:76/0.5 1:78/0.5	p6 d8 p7 d8 p8 d8	
 bwv-bhp-vl1/p-27/t04/b07	bwv-bhp-vl1	p-27	4	7	175	54	Vl1	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:74/0.25 0.75:73/0.25 1:76/0.5	p7 d8 p6 d16 p5 d16 p7 d8	

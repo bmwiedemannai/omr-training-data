@@ -569,7 +569,7 @@ bwv-bhp-vla/p-13/t04/b03	bwv-bhp-vla	p-13	4	3	15	40	Va	0	C3	-1	4/4	clef:alto key
 bwv-bhp-vla/p-13/t04/b04	bwv-bhp-vla	p-13	4	4	16	40	Va	0	C3	-1	4/4	clef:alto key:-1	bwv-train	label	text	0:60/0.5 0.5:53/0.5 1:55/0.5 1.5:60/0.5 2:60/1 3.5:69/0.5	p4 d8 p0 d8 p1 d8 p4 d8 p4 d4 r d8 p9 d8	
 bwv-bhp-vla/p-13/t04/b05	bwv-bhp-vla	p-13	4	5	17	40	Va	0	C3	-1	4/4	clef:alto key:-1	bwv-train	label	text	0:69/0.5 0.5:65/0.5 1.5:57/0.5 2:57/0.5 2.5:53/0.5 3.5:52/0.5	p9 d8 p7 d8 r d8 p2 d8 p2 d8 p0 d8 r d8 acc:n p-1 d8	
 bwv-bhp-vla/p-13/t04/b06	bwv-bhp-vla	p-13	4	6	18	40	Va	0	C3	-1	4/4	clef:alto key:-1	bwv-train	label	text	0:48/1	p-3 d4 r d4 r d2	
-bwv-bhp-vla/p-13/t05/b01	bwv-bhp-vla	p-13	5	1	1	42	Va	0	C3	-1	3/4	clef:alto key:-1 time:3/4	bwv-train	label	text	1.5:65/0.25 1.75:64/0.25 2:65/0.5 2.5:65/0.5	r d4 r d8 p7 d16 p6 d16 p7 d8 p7 d8	
+bwv-bhp-vla/p-13/t05/b01	bwv-bhp-vla	p-13	5	1	1	42	Va	0	C3	-1	3/4	clef:alto key:-1 time:3/4	bwv-recur	label	text	1.5:65/0.25 1.75:64/0.25 2:65/0.5 2.5:65/0.5	r d4 r d8 p7 d16 p6 d16 p7 d8 p7 d8	
 bwv-bhp-vla/p-13/t05/b02	bwv-bhp-vla	p-13	5	2	2	42	Va	0	C3	-1	3/4	clef:alto key:-1 time:3/4	bwv-train	label	text	0:65/0.5 0.5:60/0.5 1.5:60/0.25 1.75:58/0.25 2:60/0.5 2.5:60/0.5	p7 d8 p4 d8 r d8 p4 d16 p3 d16 p4 d8 p4 d8	
 bwv-bhp-vla/p-13/t05/b03	bwv-bhp-vla	p-13	5	3	3	42	Va	0	C3	-1	3/4	clef:alto key:-1 time:3/4	bwv-train	label	text	0:60/0.5 0.5:57/0.5 2.5:69/0.5	p4 d8 p2 d8 r d4 r d8 p9 d8	
 bwv-bhp-vla/p-13/t05/b04	bwv-bhp-vla	p-13	5	4	4	42	Va	0	C3	-1	3/4	clef:alto key:-1 time:3/4	bwv-train	label	text	0:74/1 2.5:67/0.5	p12 d4 r d4 r d8 p8 d8	
@@ -760,7 +760,7 @@ bwv-bhp-vla/p-18/t01/b10	bwv-bhp-vla	p-18	1	10	18	54	Va	0	C3	2	3/8	clef:alto key
 bwv-bhp-vla/p-18/t02/b01	bwv-bhp-vla	p-18	2	1	17	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	masked				tie_text: text tie, the next label note differs
 bwv-bhp-vla/p-18/t02/b02	bwv-bhp-vla	p-18	2	2	20	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.5 0.5:62/0.5 1:74/0.5	p6 d8 p5 d8 p12 d8	
 bwv-bhp-vla/p-18/t02/b03	bwv-bhp-vla	p-18	2	3	21	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0.25:72/0.25 0.5:72/0.25 0.75:72/0.25 1:72/0.25 1.25:72/0.25	r d16 acc:n p11 d16 p11 d16 p11 d16 p11 d16 p11 d16	
-bwv-bhp-vla/p-18/t02/b04	bwv-bhp-vla	p-18	2	4	22	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:69/0.25 0.25:69/0.25 0.5:69/0.25 0.75:69/0.25 1:69/0.25 1.25:69/0.25	p9 d16 p9 d16 p9 d16 p9 d16 p9 d16 p9 d16	
+bwv-bhp-vla/p-18/t02/b04	bwv-bhp-vla	p-18	2	4	22	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-recur	label	text	0:69/0.25 0.25:69/0.25 0.5:69/0.25 0.75:69/0.25 1:69/0.25 1.25:69/0.25	p9 d16 p9 d16 p9 d16 p9 d16 p9 d16 p9 d16	
 bwv-bhp-vla/p-18/t02/b05	bwv-bhp-vla	p-18	2	5	23	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:66/0.25 0.25:63/0.25 0.5:63/0.25 0.75:71/0.25 1:71/0.25 1.25:71/0.25	p7 d16 acc:# p5 d16 p5 d16 p10 d16 p10 d16 p10 d16	
 bwv-bhp-vla/p-18/t02/b06	bwv-bhp-vla	p-18	2	6	24	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.5 0.5:64/0.5 1:64/0.5	p6 d8 p6 d8 p6 d8	
 bwv-bhp-vla/p-18/t02/b07	bwv-bhp-vla	p-18	2	7	25	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.5 0.5:73/0.25 0.75:71/0.25 1:69/0.25 1.25:67/0.25	p6 d8 p11 d16 p10 d16 p9 d16 p8 d16	
@@ -791,7 +791,7 @@ bwv-bhp-vla/p-18/t06/b04	bwv-bhp-vla	p-18	6	4	72	54	Va	0	C3	2	3/8	clef:alto key:
 bwv-bhp-vla/p-18/t06/b05	bwv-bhp-vla	p-18	6	5	73	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:67/0.25 0.25:66/0.25 0.5:64/0.25 0.75:62/0.25 1:66/0.25 1.25:62/0.25	p8 d16 p7 d16 p6 d16 p5 d16 p7 d16 p5 d16	
 bwv-bhp-vla/p-18/t06/b06	bwv-bhp-vla	p-18	6	6	74	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:66/0.25 0.25:64/0.25 0.5:62/0.25 0.75:61/0.25 1:64/0.25 1.25:61/0.25	p7 d16 p6 d16 p5 d16 p4 d16 p6 d16 p4 d16	
 bwv-bhp-vla/p-18/t06/b07	bwv-bhp-vla	p-18	6	7	75	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.25 0.25:62/0.25 0.5:61/0.25 0.75:59/0.25 1:62/0.25 1.25:59/0.25	p6 d16 p5 d16 p4 d16 p3 d16 p5 d16 p3 d16	
-bwv-bhp-vla/p-18/t06/b08	bwv-bhp-vla	p-18	6	8	76	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.5 0.5:62/0.25 0.75:61/0.25 1:59/0.25 1.25:61/0.25	p6 d8 p5 d16 p4 d16 p3 d16 p4 d16	
+bwv-bhp-vla/p-18/t06/b08	bwv-bhp-vla	p-18	6	8	76	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-recur	label	text	0:64/0.5 0.5:62/0.25 0.75:61/0.25 1:59/0.25 1.25:61/0.25	p6 d8 p5 d16 p4 d16 p3 d16 p4 d16	
 bwv-bhp-vla/p-18/t06/b09	bwv-bhp-vla	p-18	6	9	77	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:57/1.5~	p2 d4 . ~	
 bwv-bhp-vla/p-18/t06/b10	bwv-bhp-vla	p-18	6	10	78	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:57/1.5~	p2 d4 . ~	
 bwv-bhp-vla/p-18/t07/b01	bwv-bhp-vla	p-18	7	1	79	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:57/0.5 0.5:61/0.5 1:64/0.5	p2 d8 p4 d8 p6 d8	
@@ -893,7 +893,7 @@ bwv-bhp-vla/p-19/t05/b07	bwv-bhp-vla	p-19	5	7	176	54	Va	0	C3	2	3/8	clef:alto key
 bwv-bhp-vla/p-19/t05/b08	bwv-bhp-vla	p-19	5	8	177	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:67/0.25 0.25:66/0.25 0.5:64/0.25 0.75:62/0.25 1:66/0.25 1.25:62/0.25	p8 d16 p7 d16 p6 d16 p5 d16 p7 d16 p5 d16	
 bwv-bhp-vla/p-19/t05/b09	bwv-bhp-vla	p-19	5	9	178	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:66/0.25 0.25:64/0.25 0.5:62/0.25 0.75:61/0.25 1:64/0.25 1.25:61/0.25	p7 d16 p6 d16 p5 d16 p4 d16 p6 d16 p4 d16	
 bwv-bhp-vla/p-19/t05/b10	bwv-bhp-vla	p-19	5	10	179	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.25 0.25:62/0.25 0.5:61/0.25 0.75:59/0.25 1:62/0.25 1.25:59/0.25	p6 d16 p5 d16 p4 d16 p3 d16 p5 d16 p3 d16	
-bwv-bhp-vla/p-19/t06/b01	bwv-bhp-vla	p-19	6	1	180	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.5 0.5:62/0.25 0.75:61/0.25 1:59/0.25 1.25:61/0.25	p6 d8 p5 d16 p4 d16 p3 d16 p4 d16	
+bwv-bhp-vla/p-19/t06/b01	bwv-bhp-vla	p-19	6	1	180	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-recur	label	text	0:64/0.5 0.5:62/0.25 0.75:61/0.25 1:59/0.25 1.25:61/0.25	p6 d8 p5 d16 p4 d16 p3 d16 p4 d16	
 bwv-bhp-vla/p-19/t06/b02	bwv-bhp-vla	p-19	6	2	181	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:57/0.5 0.5:61/0.5 1:61/0.5	p2 d8 p4 d8 p4 d8	
 bwv-bhp-vla/p-19/t06/b03	bwv-bhp-vla	p-19	6	3	182	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:62/1 1:62/0.5	p5 d4 p5 d8	
 bwv-bhp-vla/p-19/t06/b04	bwv-bhp-vla	p-19	6	4	183	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:57/0.5 0.5:64/0.5 1:61/0.5	p2 d8 p6 d8 p4 d8	
@@ -925,7 +925,7 @@ bwv-bhp-vla/p-19/t08/b08	bwv-bhp-vla	p-19	8	8	210	54	Va	0	C3	2	3/8	clef:alto key
 bwv-bhp-vla/p-19/t08/b09	bwv-bhp-vla	p-19	8	9	211	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:62/0.5 0.5:56/0.5 1:59/0.5	p5 d8 acc:# p1 d8 p3 d8	
 bwv-bhp-vla/p-19/t08/b10	bwv-bhp-vla	p-19	8	10	212	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.5 0.5:62/0.5 1:74/0.5	p6 d8 p5 d8 p12 d8	
 bwv-bhp-vla/p-19/t09/b01	bwv-bhp-vla	p-19	9	1	21	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0.25:72/0.25 0.5:72/0.25 0.75:72/0.25 1:72/0.25 1.25:72/0.25	r d16 acc:n p11 d16 p11 d16 p11 d16 p11 d16 p11 d16	
-bwv-bhp-vla/p-19/t09/b02	bwv-bhp-vla	p-19	9	2	22	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:69/0.25 0.25:69/0.25 0.5:69/0.25 0.75:69/0.25 1:69/0.25 1.25:69/0.25	p9 d16 p9 d16 p9 d16 p9 d16 p9 d16 p9 d16	
+bwv-bhp-vla/p-19/t09/b02	bwv-bhp-vla	p-19	9	2	22	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-recur	label	text	0:69/0.25 0.25:69/0.25 0.5:69/0.25 0.75:69/0.25 1:69/0.25 1.25:69/0.25	p9 d16 p9 d16 p9 d16 p9 d16 p9 d16 p9 d16	
 bwv-bhp-vla/p-19/t09/b03	bwv-bhp-vla	p-19	9	3	23	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:66/0.25 0.25:63/0.25 0.5:63/0.25 0.75:71/0.25 1:71/0.25 1.25:71/0.25	p7 d16 acc:# p5 d16 p5 d16 p10 d16 p10 d16 p10 d16	
 bwv-bhp-vla/p-19/t09/b04	bwv-bhp-vla	p-19	9	4	24	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.5 0.5:64/0.5 1:64/0.5	p6 d8 p6 d8 p6 d8	
 bwv-bhp-vla/p-19/t09/b05	bwv-bhp-vla	p-19	9	5	25	54	Va	0	C3	2	3/8	clef:alto key:2	bwv-train	label	text	0:64/0.5 0.5:73/0.25 0.75:71/0.25 1:69/0.25 1.25:67/0.25	p6 d8 p11 d16 p10 d16 p9 d16 p8 d16	

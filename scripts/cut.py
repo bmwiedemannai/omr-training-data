@@ -133,7 +133,7 @@ def main():
                                      state=r["state"] if r else None)
                         elif tier == "bwv248":
                             e = every[sid][bid]
-                            b.update(number=int(e["number"]) if e["number"] else None, tokens=r["tokens"] if r else None,
+                            b.update(number=int(e["number"]) if e["number"] else None, tokens=(r["tokens"] or None) if r else None,
                                      state=e["state"] if r or e["state"] == "masked" else "other split",
                                      split=e["split"])
                         elif tier in ("picked", "pairs"):

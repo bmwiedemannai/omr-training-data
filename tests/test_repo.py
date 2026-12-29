@@ -146,6 +146,21 @@ class OtherTiers(unittest.TestCase):
                 self.assertNotIn(int(r["movement"]), omrdata.BWV_HELD_OUT_MOVEMENTS)
                 self.assertEqual(bool(r["word"]), r["state"] == "label")
 
+    def test_bwv248_read_bars(self):
+        """the bars read on the page: two scans only, a word and no tokens, never a held-out movement, one split per text bar"""
+        split = {}
+        for pid in omrdata.prints("bwv248"):
+            n = 0
+            for r in omrdata.bwv248(pid):
+                if r["state"] == "label":
+                    split.setdefault((r["movement"], r["part"], r["number"]), set()).add(r["split"] == "bwv-recur")
+                    self.assertEqual(not r["tokens"], r["by"] in omrdata.BWV_READ, r["bar_id"])
+                    n += r["by"] in omrdata.BWV_READ
+                    if int(r["movement"]) in omrdata.BWV_BENCH_MOVEMENTS:
+                        self.assertNotEqual(r["split"], "bwv-train")
+            self.assertEqual(n > 0, pid in ("bwv-bga", "bwv-bga2"), pid)
+        self.assertEqual({len(v) for v in split.values()}, {1})
+
     def test_picked_rows(self):
         held = omrdata.held_out_passages()
         n = {"tools": 0, "pairs": 0}

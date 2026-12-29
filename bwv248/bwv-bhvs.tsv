@@ -102,7 +102,7 @@ bwv-bhvs/p-018/t13/b06	bwv-bhvs	p-018	13	6	108	4	A	0	G2	0	3/8	clef:treble key:0	
 bwv-bhvs/p-018/t13/b07	bwv-bhvs	p-018	13	7	109	4	A	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:69/1.5~	p3 d4 . ~	
 bwv-bhvs/p-019/t00/b01	bwv-bhvs	p-019	0	1	110	4	A	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:69/0.5 0.5:67/0.25 0.75:66/0.25 1:64/0.25 1.25:62/0.25	p3 d8 p2 d16 acc:# p1 d16 p0 d16 p-1 d16	
 bwv-bhvs/p-019/t00/b02	bwv-bhvs	p-019	0	2	111	4	A	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:71/0.5 0.5:69/0.25 0.75:67/0.25 1:69/0.25 1.25:71/0.25	p4 d8 p3 d16 p2 d16 p3 d16 p4 d16	
-bwv-bhvs/p-019/t00/b03	bwv-bhvs	p-019	0	3	112	4	A	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:72/0.25 0.25:71/0.25 0.5:69/0.25 0.75:67/0.25 1:66/0.25 1.25:64/0.25	p5 d16 p4 d16 p3 d16 p2 d16 acc:# p1 d16 p0 d16	
+bwv-bhvs/p-019/t00/b03	bwv-bhvs	p-019	0	3	112	4	A	0	G2	0	3/8	clef:treble key:0	bwv-recur	label	text	0:72/0.25 0.25:71/0.25 0.5:69/0.25 0.75:67/0.25 1:66/0.25 1.25:64/0.25	p5 d16 p4 d16 p3 d16 p2 d16 acc:# p1 d16 p0 d16	
 bwv-bhvs/p-019/t00/b04	bwv-bhvs	p-019	0	4	113	4	A	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:63/0.25 0.25:64/0.25 0.5:66/0.25 0.75:67/0.25 1:69/0.25 1.25:66/0.25	acc:# p-1 d16 p0 d16 acc:# p1 d16 p2 d16 p3 d16 p1 d16	
 bwv-bhvs/p-019/t00/b05	bwv-bhvs	p-019	0	5	114	4	A	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:67/0.5 0.5:64/0.5 1:63/0.5	p2 d8 p0 d8 acc:# p-1 d8	
 bwv-bhvs/p-019/t00/b06	bwv-bhvs	p-019	0	6	115	4	A	0	G2	0	3/8	clef:treble key:0	bwv-train	label	text	0:64/0.5 0.5:64/0.5	p0 d8 p0 d8 r d8	
@@ -175,7 +175,7 @@ bwv-bhvs/p-024/t03/b05	bwv-bhvs	p-024	3	5	43	8	B	0	F4	2	2/4	clef:bass key:2	bwv-
 bwv-bhvs/p-024/t03/b06	bwv-bhvs	p-024	3	6	44	8	B	0	F4	2	2/4	clef:bass key:2	bwv-train	label	text	0:55/0.25 0.25:54/0.25 0.5:55/1 1.5:59/0.5	p7 d16 p6 d16 p7 d4 p9 d8	
 bwv-bhvs/p-024/t06/b01	bwv-bhvs	p-024	6	1	45	8	B	0	F4	2	2/4	clef:bass key:2	bwv-train	label	text	0:57/0.5 0.5:55/0.25 0.75:54/0.25 1:52/0.5 1.5:50/0.5	p8 d8 p7 d16 p6 d16 p5 d8 p4 d8	
 bwv-bhvs/p-024/t06/b02	bwv-bhvs	p-024	6	2	46	8	B	0	F4	2	2/4	clef:bass key:2	bwv-train	label	text	0:52/0.5 0.5:49/0.5 1:45/0.5	p5 d8 p3 d8 p1 d8 r d8	
-bwv-bhvs/p-024/t06/b03	bwv-bhvs	p-024	6	3	47	8	B	0	F4	2	2/4	clef:bass key:2	bwv-train	label	text	0.5:45/0.25 0.75:47/0.25 1:49/0.5 1.5:50/0.5	r d8 p1 d16 p2 d16 p3 d8 p4 d8	
+bwv-bhvs/p-024/t06/b03	bwv-bhvs	p-024	6	3	47	8	B	0	F4	2	2/4	clef:bass key:2	bwv-recur	label	text	0.5:45/0.25 0.75:47/0.25 1:49/0.5 1.5:50/0.5	r d8 p1 d16 p2 d16 p3 d8 p4 d8	
 bwv-bhvs/p-024/t06/b04	bwv-bhvs	p-024	6	4	48	8	B	0	F4	2	2/4	clef:bass key:2	bwv-train	label	text	0:52/0.5 0.5:54/0.5 1:55/0.25 1.25:59/0.25 1.5:57/0.5	p5 d8 p6 d8 p7 d16 p9 d16 p8 d8	
 bwv-bhvs/p-024/t06/b05	bwv-bhvs	p-024	6	5	49	8	B	0	F4	2	2/4	clef:bass key:2	bwv-train	label	text	0:55/0.25 0.25:54/0.25 0.5:52/0.25 0.75:50/0.25 1:52/0.5 1.5:49/0.5	p7 d16 p6 d16 p5 d16 p4 d16 p5 d8 p3 d8	
 bwv-bhvs/p-024/t06/b06	bwv-bhvs	p-024	6	6	50	8	B	0	F4	2	2/4	clef:bass key:2	bwv-train	label	text	0:50/1	p4 d4 r d4	
@@ -322,7 +322,7 @@ bwv-bhvs/p-034/t13/b06	bwv-bhvs	p-034	13	6	37	15	T	-12	G2	1	3/8	clef:treble key:
 bwv-bhvs/p-035/t00/b01	bwv-bhvs	p-035	0	1	38	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:72/0.5 0.5:68/0.5 1:69/0.5	p5 d8 acc:# p2 d8 p3 d8	
 bwv-bhvs/p-035/t00/b02	bwv-bhvs	p-035	0	2	39	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0.5:74/0.25 0.75:72/0.25 1:71/0.25 1.25:69/0.25	r d8 p6 d16 p5 d16 p4 d16 p3 d16	
 bwv-bhvs/p-035/t00/b03	bwv-bhvs	p-035	0	3	40	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:71/0.5 0.5:66/0.5 1:67/0.5	p4 d8 p1 d8 p2 d8	
-bwv-bhvs/p-035/t00/b04	bwv-bhvs	p-035	0	4	41	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0.5:79/0.25 0.75:78/0.25 1:76/0.25 1.25:75/0.25	r d8 p9 d16 p8 d16 p7 d16 acc:# p6 d16	
+bwv-bhvs/p-035/t00/b04	bwv-bhvs	p-035	0	4	41	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-recur	label	text	0.5:79/0.25 0.75:78/0.25 1:76/0.25 1.25:75/0.25	r d8 p9 d16 p8 d16 p7 d16 acc:# p6 d16	
 bwv-bhvs/p-035/t00/b05	bwv-bhvs	p-035	0	5	42	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:76/0.5 0.5:71/0.5 1:72/0.5	p7 d8 p4 d8 p5 d8	
 bwv-bhvs/p-035/t00/b06	bwv-bhvs	p-035	0	6	43	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:71/0.25 0.25:76/0.25 0.5:75/0.25 0.75:76/0.25 1:71/0.25 1.25:69/0.25	p4 d16 p7 d16 acc:# p6 d16 p7 d16 p4 d16 p3 d16	
 bwv-bhvs/p-035/t00/b07	bwv-bhvs	p-035	0	7	44	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:67/0.5 0.5:66/0.25 0.75:67/0.25 1:64/0.5	p2 d8 p1 d16 p2 d16 p0 d8	
@@ -361,7 +361,7 @@ bwv-bhvs/p-037/t06/b01	bwv-bhvs	p-037	6	1	106	15	T	-12	G2	1	3/8	clef:treble key:
 bwv-bhvs/p-037/t06/b02	bwv-bhvs	p-037	6	2	107	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:72/1	p5 d4 r d8	
 bwv-bhvs/p-037/t06/b03	bwv-bhvs	p-037	6	3	108	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:66/0.5 0.5:76/0.5 1.25:75/0.25	p1 d8 p7 d8 r d16 acc:# p6 d16	
 bwv-bhvs/p-037/t06/b04	bwv-bhvs	p-037	6	4	109	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:76/0.25 0.25:78/0.25 0.5:79/0.25 0.75:76/0.25 1:75/0.25 1.25:76/0.25	p7 d16 p8 d16 p9 d16 p7 d16 acc:# p6 d16 p7 d16	
-bwv-bhvs/p-037/t06/b05	bwv-bhvs	p-037	6	5	110	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:72/0.25 0.25:71/0.25 0.5:69/0.25 0.75:67/0.25 1:66/0.25 1.25:64/0.25	p5 d16 p4 d16 p3 d16 p2 d16 p1 d16 p0 d16	
+bwv-bhvs/p-037/t06/b05	bwv-bhvs	p-037	6	5	110	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-recur	label	text	0:72/0.25 0.25:71/0.25 0.5:69/0.25 0.75:67/0.25 1:66/0.25 1.25:64/0.25	p5 d16 p4 d16 p3 d16 p2 d16 p1 d16 p0 d16	
 bwv-bhvs/p-037/t09/b01	bwv-bhvs	p-037	9	1	111	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:64/0.5 0.5:63/0.5 1:63/0.5	p0 d8 acc:# p-1 d8 p-1 d8	
 bwv-bhvs/p-037/t09/b02	bwv-bhvs	p-037	9	2	112	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0.5:71/0.5 1:71/0.5	r d8 p4 d8 p4 d8	
 bwv-bhvs/p-037/t09/b03	bwv-bhvs	p-037	9	3	113	15	T	-12	G2	1	3/8	clef:treble key:1	bwv-train	label	text	0:71/1.5~	p4 d4 . ~	
@@ -377,7 +377,7 @@ bwv-bhvs/p-038/t08/b01	bwv-bhvs	p-038	8	1	3	16	T	-12	G2	1	4/4	clef:treble key:1	
 bwv-bhvs/p-038/t08/b02	bwv-bhvs	p-038	8	2	4	16	T	-12	G2	1	4/4	clef:treble key:1	bwv-train	label	text	0:69/0.5 0.5:64/0.5	p3 d8 p0 d8 r d4 r d2	
 bwv-bhvs/p-038/t11/b01	bwv-bhvs	p-038	11	1	1	17	S	0	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	masked				no target (pickup, bar that does not fill the metre, or a bar the label format cannot write)
 bwv-bhvs/p-038/t11/b02	bwv-bhvs	p-038	11	2	2	17	S	0	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:71/1 1:69/1 2:71/0.5 2.5:69/0.5 3:67/1	p4 d4 p3 d4 p4 d8 p3 d8 p2 d4	
-bwv-bhvs/p-038/t11/b03	bwv-bhvs	p-038	11	3	3	17	S	0	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:69/1 1:71/1 2:72/1 3:72/1	p3 d4 p4 d4 p5 d4 p5 d4	
+bwv-bhvs/p-038/t11/b03	bwv-bhvs	p-038	11	3	3	17	S	0	G2	0	4/4	clef:treble key:0 time:4/4	bwv-recur	label	text	0:69/1 1:71/1 2:72/1 3:72/1	p3 d4 p4 d4 p5 d4 p5 d4	
 bwv-bhvs/p-038/t11/b04	bwv-bhvs	p-038	11	4	4	17	S	0	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:72/1 1:67/1 2:67/0.5 2.5:65/0.5 3:64/0.5 3.5:65/0.5	p5 d4 p2 d4 p2 d8 p1 d8 p0 d8 p1 d8	
 bwv-bhvs/p-038/t11/b05	bwv-bhvs	p-038	11	5	5	17	S	0	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:67/1 1:65/1 2:64/1 3:64/1	p2 d4 p1 d4 p0 d4 ^ p0 d4	
 bwv-bhvs/p-038/t12/b01	bwv-bhvs	p-038	12	1	1	17	A	0	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	masked				no target (pickup, bar that does not fill the metre, or a bar the label format cannot write)
@@ -387,7 +387,7 @@ bwv-bhvs/p-038/t12/b04	bwv-bhvs	p-038	12	4	4	17	A	0	G2	0	4/4	clef:treble key:0 t
 bwv-bhvs/p-038/t12/b05	bwv-bhvs	p-038	12	5	5	17	A	0	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:60/1 1:60/1 2:60/1 3:60/1	p-2 d4 p-2 d4 p-2 d4 p-2 d4	
 bwv-bhvs/p-038/t13/b01	bwv-bhvs	p-038	13	1	1	17	T	-12	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	masked				no target (pickup, bar that does not fill the metre, or a bar the label format cannot write)
 bwv-bhvs/p-038/t13/b02	bwv-bhvs	p-038	13	2	2	17	T	-12	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:74/1.5 1.5:72/0.5 2:71/1 3:72/0.5 3.5:71/0.5	p6 d4 . p5 d8 p4 d4 p5 d8 p4 d8	
-bwv-bhvs/p-038/t13/b03	bwv-bhvs	p-038	13	3	3	17	T	-12	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:69/0.5 0.5:67/0.5 1:65/1 2:67/1 3:69/1	p3 d8 p2 d8 p1 d4 p2 d4 p3 d4	
+bwv-bhvs/p-038/t13/b03	bwv-bhvs	p-038	13	3	3	17	T	-12	G2	0	4/4	clef:treble key:0 time:4/4	bwv-recur	label	text	0:69/0.5 0.5:67/0.5 1:65/1 2:67/1 3:69/1	p3 d8 p2 d8 p1 d4 p2 d4 p3 d4	
 bwv-bhvs/p-038/t13/b04	bwv-bhvs	p-038	13	4	4	17	T	-12	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:69/0.5 0.5:71/0.5 1:72/1 2:71/0.5 2.5:69/0.5 3:67/0.5 3.5:69/0.5	p3 d8 p4 d8 p5 d4 p4 d8 p3 d8 p2 d8 p3 d8	
 bwv-bhvs/p-038/t13/b05	bwv-bhvs	p-038	13	5	5	17	T	-12	G2	0	4/4	clef:treble key:0 time:4/4	bwv-train	label	text	0:70/1.5 1.5:69/0.5 2:67/1 3:72/0.5 3.5:70/0.5	acc:b p4 d4 . p3 d8 p2 d4 p5 d8 p4 d8	
 bwv-bhvs/p-038/t14/b01	bwv-bhvs	p-038	14	1	1	17	B	0	F4	0	4/4	clef:bass key:0 time:4/4	bwv-train	masked				no target (pickup, bar that does not fill the metre, or a bar the label format cannot write)
@@ -550,7 +550,7 @@ bwv-bhvs/p-054/t00/b06	bwv-bhvs	p-054	0	6	35	24	S	0	G2	2	3/8	clef:treble key:2	b
 bwv-bhvs/p-054/t01/b01	bwv-bhvs	p-054	1	1	30	24	A	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:67/0.25 0.25:66/0.25 0.5:64/0.25 0.75:62/0.25 1:64/0.25 1.25:66/0.25	p2 d16 p1 d16 p0 d16 p-1 d16 p0 d16 p1 d16	
 bwv-bhvs/p-054/t01/b02	bwv-bhvs	p-054	1	2	31	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:67/0.25 0.25:66/0.25 0.5:69/0.25 0.75:67/0.25 1:66/0.25 1.25:64/0.25	p2 d16 p1 d16 p3 d16 p2 d16 p1 d16 p0 d16	
 bwv-bhvs/p-054/t01/b03	bwv-bhvs	p-054	1	3	32	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:66/0.25 0.25:64/0.25 0.5:62/0.25 0.75:66/0.25 1:64/0.25 1.25:67/0.25	p1 d16 p0 d16 p-1 d16 p1 d16 p0 d16 p2 d16	
-bwv-bhvs/p-054/t01/b04	bwv-bhvs	p-054	1	4	33	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:66/0.5 0.5:66/0.25 0.75:66/0.25 1:66/0.5	p1 d8 p1 d16 p1 d16 p1 d8	
+bwv-bhvs/p-054/t01/b04	bwv-bhvs	p-054	1	4	33	24	A	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:66/0.5 0.5:66/0.25 0.75:66/0.25 1:66/0.5	p1 d8 p1 d16 p1 d16 p1 d8	
 bwv-bhvs/p-054/t01/b05	bwv-bhvs	p-054	1	5	34	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:66/0.5 0.5:62/0.25 0.75:64/0.25 1:66/0.25 1.25:67/0.25	p1 d8 p-1 d16 p0 d16 p1 d16 p2 d16	
 bwv-bhvs/p-054/t01/b06	bwv-bhvs	p-054	1	6	35	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:67/0.5 1:66/0.5	p3 d8 p2 d8 p1 d8	
 bwv-bhvs/p-054/t02/b01	bwv-bhvs	p-054	2	1	30	24	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/1.5~	p6 d4 . ~	
@@ -636,7 +636,7 @@ bwv-bhvs/p-056/t01/b01	bwv-bhvs	p-056	1	1	77	24	A	0	G2	2	3/8	clef:treble key:2	b
 bwv-bhvs/p-056/t01/b02	bwv-bhvs	p-056	1	2	78	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:68/0.25 0.25:66/0.25 0.5:64/0.25 0.75:66/0.25 1:68/0.25 1.25:69/0.25	acc:# p2 d16 p1 d16 p0 d16 p1 d16 p2 d16 p3 d16	
 bwv-bhvs/p-056/t01/b03	bwv-bhvs	p-056	1	3	79	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:71/0.25 0.25:69/0.25 0.5:73/0.25 0.75:71/0.25 1:69/0.25 1.25:68/0.25	p4 d16 p3 d16 p5 d16 p4 d16 p3 d16 acc:# p2 d16	
 bwv-bhvs/p-056/t01/b04	bwv-bhvs	p-056	1	4	80	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:64/0.5 1:68/0.5	p3 d8 p0 d8 acc:# p2 d8	
-bwv-bhvs/p-056/t01/b05	bwv-bhvs	p-056	1	5	81	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:69/0.25 0.75:69/0.25 1:69/0.5	p3 d8 p3 d16 p3 d16 p3 d8	
+bwv-bhvs/p-056/t01/b05	bwv-bhvs	p-056	1	5	81	24	A	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:69/0.5 0.5:69/0.25 0.75:69/0.25 1:69/0.5	p3 d8 p3 d16 p3 d16 p3 d8	
 bwv-bhvs/p-056/t01/b06	bwv-bhvs	p-056	1	6	82	24	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:64/0.5 1:64/0.5	p3 d8 p0 d8 p0 d8	
 bwv-bhvs/p-056/t02/b01	bwv-bhvs	p-056	2	1	77	24	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text+tie_text	0:69/1.5~	p3 d4 . ~	
 bwv-bhvs/p-056/t02/b02	bwv-bhvs	p-056	2	2	78	24	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:69/0.5 1:69/0.5	p3 d8 p3 d8 p3 d8	
@@ -817,7 +817,7 @@ bwv-bhvs/p-061/t08/b04	bwv-bhvs	p-061	8	4	22	29	S	0	G2	3	3/8	clef:treble key:3	b
 bwv-bhvs/p-061/t08/b05	bwv-bhvs	p-061	8	5	23	29	S	0	G2	3	3/8	clef:treble key:3	bwv-train	label	text	0:71/0.25 0.25:70/0.25 0.5:71/0.5	p4 d16 acc:# p3 d16 p4 d8 r d8	
 bwv-bhvs/p-061/t08/b06	bwv-bhvs	p-061	8	6	24	29	S	0	G2	3	3/8	clef:treble key:3	bwv-train	label	text	0:74/0.25 0.25:73/0.25 0.5:73/0.25 0.75:71/0.25 1:71/0.5~	p6 d16 p5 d16 p5 d16 p4 d16 p4 d8 ~	
 bwv-bhvs/p-061/t09/b01	bwv-bhvs	p-061	9	1	19	29	B	0	F4	3	3/8	clef:bass key:3	bwv-train	label	text	0:61/0.75 0.75:62/0.125 0.875:64/0.125 1:62/0.5	p10 d8 . p11 d32 p12 d32 p11 d8	
-bwv-bhvs/p-061/t09/b02	bwv-bhvs	p-061	9	2	20	29	B	0	F4	3	3/8	clef:bass key:3	bwv-train	label	text	0:61/0.125 0.125:59/0.125 0.25:57/0.25 0.5:59/1	p10 d32 p9 d32 p8 d16 p9 d4	
+bwv-bhvs/p-061/t09/b02	bwv-bhvs	p-061	9	2	20	29	B	0	F4	3	3/8	clef:bass key:3	bwv-recur	label	text	0:61/0.125 0.125:59/0.125 0.25:57/0.25 0.5:59/1	p10 d32 p9 d32 p8 d16 p9 d4	
 bwv-bhvs/p-061/t09/b03	bwv-bhvs	p-061	9	3	21	29	B	0	F4	3	3/8	clef:bass key:3	bwv-train	label	text	0:61/0.25 0.25:59/0.25 0.5:59/0.25 0.75:57/0.25 1:57/0.5~	p10 d16 p9 d16 p9 d16 p8 d16 p8 d8 ~	
 bwv-bhvs/p-061/t09/b04	bwv-bhvs	p-061	9	4	22	29	B	0	F4	3	3/8	clef:bass key:3	bwv-train	label	text	0:57/0.25 0.25:57/0.25 0.5:59/0.25 0.75:61/0.25 1:61/0.25 1.25:62/0.25	p8 d16 p8 d16 p9 d16 p10 d16 p10 d16 p11 d16	
 bwv-bhvs/p-061/t09/b05	bwv-bhvs	p-061	9	5	23	29	B	0	F4	3	3/8	clef:bass key:3	bwv-train	label	text	0:62/0.25 0.25:61/0.25 0.5:62/0.5	p11 d16 p10 d16 p11 d8 r d8	
@@ -871,7 +871,7 @@ bwv-bhvs/p-063/t08/b01	bwv-bhvs	p-063	8	1	67	29	S	0	G2	3	3/8	clef:treble key:3	b
 bwv-bhvs/p-063/t08/b02	bwv-bhvs	p-063	8	2	68	29	S	0	G2	3	3/8	clef:treble key:3	bwv-train	label	text	0:73/0.25 0.25:71/0.25 0.5:71/0.25 0.75:69/0.25 1:69/0.5~	p5 d16 p4 d16 p4 d16 p3 d16 p3 d8 ~	
 bwv-bhvs/p-063/t08/b03	bwv-bhvs	p-063	8	3	69	29	S	0	G2	3	3/8	clef:treble key:3	bwv-train	label	text	0:69/0.25 0.25:69/0.25 0.5:71/0.25 0.75:73/0.25 1:73/0.25 1.25:74/0.25	p3 d16 p3 d16 p4 d16 p5 d16 p5 d16 p6 d16	
 bwv-bhvs/p-063/t08/b04	bwv-bhvs	p-063	8	4	70	29	S	0	G2	3	3/8	clef:treble key:3	bwv-train	label	text	0:74/1	p6 d4 r d8	
-bwv-bhvs/p-063/t08/b05	bwv-bhvs	p-063	8	5	71	29	S	0	G2	3	3/8	clef:treble key:3	bwv-train	label	text+tie_text	0:71/0.25 0.25:69/0.25 0.5:69/0.25 0.75:68/0.25 1:68/0.5~	p4 d16 p3 d16 p3 d16 p2 d16 p2 d8 ~	
+bwv-bhvs/p-063/t08/b05	bwv-bhvs	p-063	8	5	71	29	S	0	G2	3	3/8	clef:treble key:3	bwv-recur	label	text+tie_text	0:71/0.25 0.25:69/0.25 0.5:69/0.25 0.75:68/0.25 1:68/0.5~	p4 d16 p3 d16 p3 d16 p2 d16 p2 d8 ~	
 bwv-bhvs/p-063/t09/b01	bwv-bhvs	p-063	9	1	67	29	B	0	F4	3	3/8	clef:bass key:3	bwv-train	label	text	0:56/1	p7 d4 r d8	
 bwv-bhvs/p-063/t09/b02	bwv-bhvs	p-063	9	2	68	29	B	0	F4	3	3/8	clef:bass key:3	bwv-train	label	text+tie_text	0:57/0.25 0.25:56/0.25 0.5:56/0.25 0.75:54/0.25 1:54/0.5~	p8 d16 p7 d16 p7 d16 p6 d16 p6 d8 ~	
 bwv-bhvs/p-063/t09/b03	bwv-bhvs	p-063	9	3	69	29	B	0	F4	3	3/8	clef:bass key:3	bwv-train	label	text	0:54/0.25 0.25:54/0.25 0.5:56/0.25 0.75:58/0.25 1:58/0.25 1.25:59/0.25	p6 d16 p6 d16 p7 d16 acc:# p8 d16 p8 d16 p9 d16	
@@ -1214,7 +1214,7 @@ bwv-bhvs/p-077/t00/b04	bwv-bhvs	p-077	0	4	37	36	S	0	G2	-1	3/8	clef:treble key:-1
 bwv-bhvs/p-077/t00/b05	bwv-bhvs	p-077	0	5	38	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:67/1 1:65/0.5	p2 d4 p1 d8	
 bwv-bhvs/p-077/t00/b06	bwv-bhvs	p-077	0	6	39	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/0.5 0.5:70/0.5 1:72/0.5	p3 d8 p4 d8 p5 d8	
 bwv-bhvs/p-077/t00/b07	bwv-bhvs	p-077	0	7	40	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:74/0.5 0.5:72/0.5	p6 d8 p5 d8 r d8	
-bwv-bhvs/p-077/t00/b08	bwv-bhvs	p-077	0	8	41	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:74/0.25 0.25:76/0.25 0.5:76/0.75 1.25:74/0.125 1.375:76/0.125	p6 d16 p7 d16 p7 d8 . p6 d32 p7 d32	
+bwv-bhvs/p-077/t00/b08	bwv-bhvs	p-077	0	8	41	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text	0:74/0.25 0.25:76/0.25 0.5:76/0.75 1.25:74/0.125 1.375:76/0.125	p6 d16 p7 d16 p7 d8 . p6 d32 p7 d32	
 bwv-bhvs/p-077/t01/b01	bwv-bhvs	p-077	1	1	34	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/0.5 0.5:67/0.5 1:65/0.5	p3 d8 p2 d8 p1 d8	
 bwv-bhvs/p-077/t01/b02	bwv-bhvs	p-077	1	2	35	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text+tie_text	0:64/0.5 0.5:65/0.5 1:67/0.5~	p0 d8 p1 d8 p2 d8 ~	
 bwv-bhvs/p-077/t01/b03	bwv-bhvs	p-077	1	3	36	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:67/0.5 0.5:65/0.5 1:64/0.5	p2 d8 p1 d8 p0 d8	
@@ -1444,7 +1444,7 @@ bwv-bhvs/p-080/t00/b05	bwv-bhvs	p-080	0	5	113	36	S	0	G2	-1	3/8	clef:treble key:-
 bwv-bhvs/p-080/t00/b06	bwv-bhvs	p-080	0	6	114	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:79/1.5	p9 d4 .	
 bwv-bhvs/p-080/t00/b07	bwv-bhvs	p-080	0	7	115	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/0.5 0.5:67/0.5 1:69/0.5	p3 d8 p2 d8 p3 d8	
 bwv-bhvs/p-080/t01/b01	bwv-bhvs	p-080	1	1	109	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:64/0.25 0.25:62/0.25 0.5:64/0.25 0.75:65/0.25 1:62/0.25 1.25:65/0.25	p0 d16 p-1 d16 p0 d16 p1 d16 p-1 d16 p1 d16	
-bwv-bhvs/p-080/t01/b02	bwv-bhvs	p-080	1	2	110	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:64/0.25 0.25:65/0.25 0.5:67/0.25 0.75:65/0.25 1:64/0.25 1.25:62/0.25	p0 d16 p1 d16 p2 d16 p1 d16 p0 d16 p-1 d16	
+bwv-bhvs/p-080/t01/b02	bwv-bhvs	p-080	1	2	110	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text	0:64/0.25 0.25:65/0.25 0.5:67/0.25 0.75:65/0.25 1:64/0.25 1.25:62/0.25	p0 d16 p1 d16 p2 d16 p1 d16 p0 d16 p-1 d16	
 bwv-bhvs/p-080/t01/b03	bwv-bhvs	p-080	1	3	111	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	masked				registration: differ
 bwv-bhvs/p-080/t01/b04	bwv-bhvs	p-080	1	4	112	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:60/1 1:60/0.5	p-2 d4 p-2 d8	
 bwv-bhvs/p-080/t01/b05	bwv-bhvs	p-080	1	5	113	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:62/0.5 0.5:64/0.5 1:65/0.5	p-1 d8 p0 d8 p1 d8	
@@ -1453,7 +1453,7 @@ bwv-bhvs/p-080/t01/b07	bwv-bhvs	p-080	1	7	115	36	A	0	G2	-1	3/8	clef:treble key:-
 bwv-bhvs/p-080/t02/b01	bwv-bhvs	p-080	2	1	109	36	T	-12	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:67/1 1:67/0.5	p2 d4 p2 d8	
 bwv-bhvs/p-080/t02/b02	bwv-bhvs	p-080	2	2	110	36	T	-12	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:67/0.5 0.5:67/0.5 1:67/0.5	p2 d8 p2 d8 p2 d8	
 bwv-bhvs/p-080/t02/b03	bwv-bhvs	p-080	2	3	111	36	T	-12	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/0.25 0.25:67/0.25 0.5:69/0.25 0.75:70/0.25 1:67/0.25 1.25:70/0.25	p3 d16 p2 d16 p3 d16 p4 d16 p2 d16 p4 d16	
-bwv-bhvs/p-080/t02/b04	bwv-bhvs	p-080	2	4	112	36	T	-12	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/0.25 0.25:70/0.25 0.5:72/0.25 0.75:70/0.25 1:69/0.25 1.25:67/0.25	p3 d16 p4 d16 p5 d16 p4 d16 p3 d16 p2 d16	
+bwv-bhvs/p-080/t02/b04	bwv-bhvs	p-080	2	4	112	36	T	-12	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text	0:69/0.25 0.25:70/0.25 0.5:72/0.25 0.75:70/0.25 1:69/0.25 1.25:67/0.25	p3 d16 p4 d16 p5 d16 p4 d16 p3 d16 p2 d16	
 bwv-bhvs/p-080/t02/b05	bwv-bhvs	p-080	2	5	113	36	T	-12	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:65/0.5 0.5:64/0.5 1:62/0.5	p1 d8 p0 d8 p-1 d8	
 bwv-bhvs/p-080/t02/b06	bwv-bhvs	p-080	2	6	114	36	T	-12	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:67/0.5 0.5:69/0.5 1:67/0.5	p2 d8 p3 d8 p2 d8	
 bwv-bhvs/p-080/t02/b07	bwv-bhvs	p-080	2	7	115	36	T	-12	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/1 1:69/0.5	p3 d4 p3 d8	
@@ -1515,7 +1515,7 @@ bwv-bhvs/p-081/t06/b03	bwv-bhvs	p-081	6	3	146	36	S	0	G2	-1	3/8	clef:treble key:-
 bwv-bhvs/p-081/t06/b04	bwv-bhvs	p-081	6	4	147	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/1 1:69/0.5	p3 d4 p3 d8	
 bwv-bhvs/p-081/t06/b05	bwv-bhvs	p-081	6	5	148	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/1 1:69/0.5	p3 d4 p3 d8	
 bwv-bhvs/p-081/t06/b06	bwv-bhvs	p-081	6	6	149	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:71/0.25 0.25:69/0.25 0.5:71/0.25 0.75:72/0.25 1:69/0.25 1.25:72/0.25	acc:n p4 d16 p3 d16 p4 d16 p5 d16 p3 d16 p5 d16	
-bwv-bhvs/p-081/t06/b07	bwv-bhvs	p-081	6	7	150	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:71/0.25 0.25:72/0.25 0.5:74/0.25 0.75:72/0.25 1:71/0.25 1.25:69/0.25	acc:n p4 d16 p5 d16 p6 d16 p5 d16 p4 d16 p3 d16	
+bwv-bhvs/p-081/t06/b07	bwv-bhvs	p-081	6	7	150	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text	0:71/0.25 0.25:72/0.25 0.5:74/0.25 0.75:72/0.25 1:71/0.25 1.25:69/0.25	acc:n p4 d16 p5 d16 p6 d16 p5 d16 p4 d16 p3 d16	
 bwv-bhvs/p-081/t07/b01	bwv-bhvs	p-081	7	1	144	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:64/1 1:64/0.5	p0 d4 p0 d8	
 bwv-bhvs/p-081/t07/b02	bwv-bhvs	p-081	7	2	145	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:64/0.5 0.5:69/0.5 1:64/0.5	p0 d8 p3 d8 p0 d8	
 bwv-bhvs/p-081/t07/b03	bwv-bhvs	p-081	7	3	146	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:64/1 1:64/0.5	p0 d4 p0 d8	
@@ -1546,7 +1546,7 @@ bwv-bhvs/p-081/t12/b06	bwv-bhvs	p-081	12	6	156	36	S	0	G2	-1	3/8	clef:treble key:
 bwv-bhvs/p-081/t12/b07	bwv-bhvs	p-081	12	7	157	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:76/0.5 0.5:74/0.5 1:72/0.5	p7 d8 p6 d8 p5 d8	
 bwv-bhvs/p-081/t12/b08	bwv-bhvs	p-081	12	8	158	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text+tie_text	0:71/0.5 0.5:69/0.25 0.75:68/0.25 1:69/0.5~	acc:n p4 d8 p3 d16 acc:# p2 d16 p3 d8 ~	
 bwv-bhvs/p-081/t13/b01	bwv-bhvs	p-081	13	1	151	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:64/0.25 0.25:62/0.25 0.5:64/0.25 0.75:65/0.25 1:62/0.25 1.25:65/0.25	p0 d16 p-1 d16 p0 d16 p1 d16 p-1 d16 p1 d16	
-bwv-bhvs/p-081/t13/b02	bwv-bhvs	p-081	13	2	152	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:64/0.25 0.25:65/0.25 0.5:67/0.25 0.75:65/0.25 1:64/0.25 1.25:62/0.25	p0 d16 p1 d16 p2 d16 p1 d16 p0 d16 p-1 d16	
+bwv-bhvs/p-081/t13/b02	bwv-bhvs	p-081	13	2	152	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text	0:64/0.25 0.25:65/0.25 0.5:67/0.25 0.75:65/0.25 1:64/0.25 1.25:62/0.25	p0 d16 p1 d16 p2 d16 p1 d16 p0 d16 p-1 d16	
 bwv-bhvs/p-081/t13/b03	bwv-bhvs	p-081	13	3	153	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:60/1 1:60/0.5	p-2 d4 p-2 d8	
 bwv-bhvs/p-081/t13/b04	bwv-bhvs	p-081	13	4	154	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:62/0.5 0.5:64/0.5 1:65/0.5	p-1 d8 p0 d8 p1 d8	
 bwv-bhvs/p-081/t13/b05	bwv-bhvs	p-081	13	5	155	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:67/0.5 0.5:70/0.5 1:67/0.5	p2 d8 p4 d8 p2 d8	
@@ -1603,14 +1603,14 @@ bwv-bhvs/p-082/t03/b07	bwv-bhvs	p-082	3	7	165	36	B	0	F4	-1	3/8	clef:bass key:-1	
 bwv-bhvs/p-082/t03/b08	bwv-bhvs	p-082	3	8	166	36	B	0	F4	-1	3/8	clef:bass key:-1	bwv-train	label	text	0:46/0.5 0.5:53/0.5	p2 d8 p6 d8 r d8	
 bwv-bhvs/p-082/t06/b01	bwv-bhvs	p-082	6	1	167	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	masked				no text bar for this bar
 bwv-bhvs/p-082/t06/b02	bwv-bhvs	p-082	6	2	168	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	masked				no text bar for this bar
-bwv-bhvs/p-082/t06/b03	bwv-bhvs	p-082	6	3	169	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:74/0.25 0.25:76/0.25 0.5:76/0.75 1.25:74/0.125 1.375:76/0.125	p6 d16 p7 d16 p7 d8 . p6 d32 p7 d32	
+bwv-bhvs/p-082/t06/b03	bwv-bhvs	p-082	6	3	169	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text	0:74/0.25 0.25:76/0.25 0.5:76/0.75 1.25:74/0.125 1.375:76/0.125	p6 d16 p7 d16 p7 d8 . p6 d32 p7 d32	
 bwv-bhvs/p-082/t06/b04	bwv-bhvs	p-082	6	4	170	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text	0:77/0.5 0.5:76/0.25 0.75:74/0.25 1:72/0.25 1.25:70/0.25	p8 d8 p7 d16 p6 d16 p5 d16 p4 d16	
 bwv-bhvs/p-082/t06/b05	bwv-bhvs	p-082	6	5	171	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/0.5 0.5:74/0.5 1:70/0.5	p3 d8 p6 d8 p4 d8	
 bwv-bhvs/p-082/t06/b06	bwv-bhvs	p-082	6	6	172	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:67/1	p2 d4 r d8	
 bwv-bhvs/p-082/t06/b07	bwv-bhvs	p-082	6	7	173	36	S	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:72/1 1:72/0.5	p5 d4 p5 d8	
 bwv-bhvs/p-082/t07/b01	bwv-bhvs	p-082	7	1	167	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	masked				no text bar for this bar
 bwv-bhvs/p-082/t07/b02	bwv-bhvs	p-082	7	2	168	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	masked				no text bar for this bar
-bwv-bhvs/p-082/t07/b03	bwv-bhvs	p-082	7	3	169	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:65/0.25 0.25:67/0.25 0.5:67/0.75 1.25:65/0.125 1.375:67/0.125	p1 d16 p2 d16 p2 d8 . p1 d32 p2 d32	
+bwv-bhvs/p-082/t07/b03	bwv-bhvs	p-082	7	3	169	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-recur	label	text	0:65/0.25 0.25:67/0.25 0.5:67/0.75 1.25:65/0.125 1.375:67/0.125	p1 d16 p2 d16 p2 d8 . p1 d32 p2 d32	
 bwv-bhvs/p-082/t07/b04	bwv-bhvs	p-082	7	4	170	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:69/1 1:67/0.5	p3 d4 p2 d8	
 bwv-bhvs/p-082/t07/b05	bwv-bhvs	p-082	7	5	171	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:65/1 1:65/0.5	p1 d4 p1 d8	
 bwv-bhvs/p-082/t07/b06	bwv-bhvs	p-082	7	6	172	36	A	0	G2	-1	3/8	clef:treble key:-1	bwv-train	label	text	0:64/1	p0 d4 r d8	
@@ -2510,7 +2510,7 @@ bwv-bhvs/p-124/t04/b01	bwv-bhvs	p-124	4	1	30	51	S	0	G2	2	2/4	clef:treble key:2	b
 bwv-bhvs/p-124/t04/b02	bwv-bhvs	p-124	4	2	31	51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:71/0.5 0.5:74/0.5 1:74/0.5 1.5:71/0.5	p4 d8 p6 d8 p6 d8 p4 d8	
 bwv-bhvs/p-124/t04/b03	bwv-bhvs	p-124	4	3	32	51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:64/0.5 1:74/0.5	p7 d8 p0 d8 p6 d8 r d8	
 bwv-bhvs/p-124/t04/b04	bwv-bhvs	p-124	4	4	33	51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	1:69/0.5 1.5:68/0.5	r d4 p3 d8 acc:# p2 d8	
-bwv-bhvs/p-124/t04/b05	bwv-bhvs	p-124	4	5	34	51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0.5:71/0.5 1:72/0.25 1.25:71/0.25 1.5:72/0.5	r d8 p4 d8 acc:n p5 d16 p4 d16 p5 d8	
+bwv-bhvs/p-124/t04/b05	bwv-bhvs	p-124	4	5	34	51	S	0	G2	2	2/4	clef:treble key:2	bwv-recur	label	text	0.5:71/0.5 1:72/0.25 1.25:71/0.25 1.5:72/0.5	r d8 p4 d8 acc:n p5 d16 p4 d16 p5 d8	
 bwv-bhvs/p-124/t05/b01	bwv-bhvs	p-124	5	1	30	51	A+T	-12	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0.5:73/0.5 1:74/0.25 1.25:73/0.25 1.5:74/0.5	r d8 p5 d8 p6 d16 p5 d16 p6 d8	
 bwv-bhvs/p-124/t05/b02	bwv-bhvs	p-124	5	2	31	51	A+T	-12	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:74/2~	p6 d2 ~	
 bwv-bhvs/p-124/t05/b03	bwv-bhvs	p-124	5	3	32	51	A+T	-12	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:71/0.5 1:80/0.5 1.5:76/0.5	p6 d8 p4 d8 acc:# p9 d8 p7 d8	
@@ -2621,7 +2621,7 @@ bwv-bhvs/p-128/t09/b05	bwv-bhvs	p-128	9	5	135	51	A+T	-12	G2	2	2/4	clef:treble ke
 bwv-bhvs/p-128/t12/b01	bwv-bhvs	p-128	12	1	136	51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:63/0.25 0.25:64/0.25 0.5:66/0.25 0.75:67/0.25 1:69/0.5 1.5:67/0.5	acc:# p-1 d16 p0 d16 p1 d16 p2 d16 p3 d8 p2 d8	
 bwv-bhvs/p-128/t12/b02	bwv-bhvs	p-128	12	2	137	51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:67/0.5 0.5:66/0.5 1:69/0.5	p2 d8 p1 d8 p3 d8 r d8	
 bwv-bhvs/p-128/t12/b03	bwv-bhvs	p-128	12	3	138	51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	1:76/0.5 1.5:75/0.5	r d4 p7 d8 acc:# p6 d8	
-bwv-bhvs/p-128/t12/b04	bwv-bhvs	p-128	12	4	139	51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0.5:66/0.5 1:67/0.25 1.25:66/0.25 1.5:67/0.5	r d8 p1 d8 p2 d16 p1 d16 p2 d8	
+bwv-bhvs/p-128/t12/b04	bwv-bhvs	p-128	12	4	139	51	S	0	G2	2	2/4	clef:treble key:2	bwv-recur	label	text	0.5:66/0.5 1:67/0.25 1.25:66/0.25 1.5:67/0.5	r d8 p1 d8 p2 d16 p1 d16 p2 d8	
 bwv-bhvs/p-128/t12/b05	bwv-bhvs	p-128	12	5		51	S	0	G2	2	2/4	clef:treble key:2	bwv-train	masked				no text bar for this bar
 bwv-bhvs/p-128/t13/b01	bwv-bhvs	p-128	13	1	136	51	A+T	-12	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:72/0.5 0.5:71/1 1.5:76/0.5	acc:n p5 d8 p4 d4 p7 d8	
 bwv-bhvs/p-128/t13/b02	bwv-bhvs	p-128	13	2	137	51	A+T	-12	G2	2	2/4	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:75/0.5	p7 d8 acc:# p6 d8 r d4	
@@ -2737,7 +2737,7 @@ bwv-bhvs/p-133/t08/b01	bwv-bhvs	p-133	8	1	56	54	T	-12	G2	2	3/8	clef:treble key:2
 bwv-bhvs/p-133/t08/b02	bwv-bhvs	p-133	8	2	57	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text+tie_text	0:69/1.5~	p3 d4 . ~	
 bwv-bhvs/p-133/t08/b03	bwv-bhvs	p-133	8	3	58	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text+tie_text	0:69/1.5~	p3 d4 . ~	
 bwv-bhvs/p-133/t08/b04	bwv-bhvs	p-133	8	4	59	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:73/0.5 1:76/0.5	p3 d8 p5 d8 p7 d8	
-bwv-bhvs/p-133/t08/b05	bwv-bhvs	p-133	8	5	60	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:76/0.25 0.75:74/0.25 1:76/0.25 1.25:73/0.25	p6 d8 p7 d16 p6 d16 p7 d16 p5 d16	
+bwv-bhvs/p-133/t08/b05	bwv-bhvs	p-133	8	5	60	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:74/0.5 0.5:76/0.25 0.75:74/0.25 1:76/0.25 1.25:73/0.25	p6 d8 p7 d16 p6 d16 p7 d16 p5 d16	
 bwv-bhvs/p-133/t08/b06	bwv-bhvs	p-133	8	6	61	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text+tie_text	0:74/0.5 0.5:78/0.5 1:81/0.5~	p6 d8 p8 d8 p10 d8 ~	
 bwv-bhvs/p-133/t12/b01	bwv-bhvs	p-133	12	1	62	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.25 0.25:76/0.25 0.5:74/0.25 0.75:73/0.25 1:76/0.25 1.25:73/0.25	p8 d16 p7 d16 p6 d16 p5 d16 p7 d16 p5 d16	
 bwv-bhvs/p-133/t12/b02	bwv-bhvs	p-133	12	2	63	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.25 0.25:74/0.25 0.5:73/0.25 0.75:71/0.25 1:74/0.25 1.25:71/0.25	p7 d16 p6 d16 p5 d16 p4 d16 p6 d16 p4 d16	
@@ -2747,7 +2747,7 @@ bwv-bhvs/p-133/t12/b05	bwv-bhvs	p-133	12	5	66	54	S	0	G2	2	3/8	clef:treble key:2	
 bwv-bhvs/p-133/t12/b06	bwv-bhvs	p-133	12	6	67	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:73/0.5 1:76/0.5	p3 d8 p5 d8 p7 d8	
 bwv-bhvs/p-133/t13/b01	bwv-bhvs	p-133	13	1	62	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:62/0.25 0.25:61/0.25 0.5:64/1~	p-1 d16 p-2 d16 p0 d4 ~	
 bwv-bhvs/p-133/t13/b02	bwv-bhvs	p-133	13	2	63	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:64/0.5 0.5:68/0.5 1:71/0.5	p0 d8 acc:# p2 d8 p4 d8	
-bwv-bhvs/p-133/t13/b03	bwv-bhvs	p-133	13	3	64	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:71/0.25 0.75:69/0.25 1:71/0.25 1.25:68/0.25	p3 d8 p4 d16 p3 d16 p4 d16 acc:# p2 d16	
+bwv-bhvs/p-133/t13/b03	bwv-bhvs	p-133	13	3	64	54	A	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:69/0.5 0.5:71/0.25 0.75:69/0.25 1:71/0.25 1.25:68/0.25	p3 d8 p4 d16 p3 d16 p4 d16 acc:# p2 d16	
 bwv-bhvs/p-133/t13/b04	bwv-bhvs	p-133	13	4	65	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:73/0.5 1:76/0.5	p3 d8 p5 d8 p7 d8	
 bwv-bhvs/p-133/t13/b05	bwv-bhvs	p-133	13	5	66	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:69/0.5 1:66/0.5	p6 d8 p3 d8 p1 d8	
 bwv-bhvs/p-133/t13/b06	bwv-bhvs	p-133	13	6	67	54	A	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:64/0.5 0.5:69/0.25 0.75:67/0.25 1:69/0.5	p0 d8 p3 d16 p2 d16 p3 d8	
@@ -2801,7 +2801,7 @@ bwv-bhvs/p-134/t14/b05	bwv-bhvs	p-134	14	5	84	54	T	-12	G2	2	3/8	clef:treble key:
 bwv-bhvs/p-134/t14/b06	bwv-bhvs	p-134	14	6	85	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.25 0.25:78/0.25 0.5:79/0.25 0.75:76/0.25 1:81/0.5	p7 d16 p8 d16 p9 d16 p7 d16 p10 d8	
 bwv-bhvs/p-135/t00/b01	bwv-bhvs	p-135	0	1	86	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/1.5~	p3 d4 . ~	
 bwv-bhvs/p-135/t00/b02	bwv-bhvs	p-135	0	2	87	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:73/0.5 1:76/0.5	p3 d8 p5 d8 p7 d8	
-bwv-bhvs/p-135/t00/b03	bwv-bhvs	p-135	0	3	88	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:76/0.25 0.75:74/0.25 1:76/0.25 1.25:73/0.25	p6 d8 p7 d16 p6 d16 p7 d16 p5 d16	
+bwv-bhvs/p-135/t00/b03	bwv-bhvs	p-135	0	3	88	54	S	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:74/0.5 0.5:76/0.25 0.75:74/0.25 1:76/0.25 1.25:73/0.25	p6 d8 p7 d16 p6 d16 p7 d16 p5 d16	
 bwv-bhvs/p-135/t00/b04	bwv-bhvs	p-135	0	4	89	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:74/0.5	p6 d8 p6 d8 r d8	
 bwv-bhvs/p-135/t00/b05	bwv-bhvs	p-135	0	5	91	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	masked				no text bar for this bar
 bwv-bhvs/p-135/t00/b06	bwv-bhvs	p-135	0	6	92	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	masked				no text bar for this bar
@@ -2847,7 +2847,7 @@ bwv-bhvs/p-135/t12/b03	bwv-bhvs	p-135	12	3	100	54	S	0	G2	2	3/8	clef:treble key:2
 bwv-bhvs/p-135/t12/b04	bwv-bhvs	p-135	12	4	101	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.25 0.25:76/0.25 0.5:78/0.25 0.75:79/0.25 1:81/0.5	p8 d16 p7 d16 p8 d16 p9 d16 p10 d8	
 bwv-bhvs/p-135/t12/b05	bwv-bhvs	p-135	12	5	102	54	S	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:74/0.5 0.5:72/0.25 0.75:71/0.25 1:69/0.25 1.25:67/0.25	p6 d8 acc:n p5 d16 p4 d16 p3 d16 p2 d16	
 bwv-bhvs/p-135/t12/b06	bwv-bhvs	p-135	12	6	103	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/1 1:66/0.5	p6 d4 p1 d8	
-bwv-bhvs/p-135/t13/b01	bwv-bhvs	p-135	13	1	98	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:73/0.25 0.25:74/0.25 0.5:76/0.25 0.75:74/0.25 1:73/0.25 1.25:71/0.25	p5 d16 p6 d16 p7 d16 p6 d16 p5 d16 p4 d16	
+bwv-bhvs/p-135/t13/b01	bwv-bhvs	p-135	13	1	98	54	A	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:73/0.25 0.25:74/0.25 0.5:76/0.25 0.75:74/0.25 1:73/0.25 1.25:71/0.25	p5 d16 p6 d16 p7 d16 p6 d16 p5 d16 p4 d16	
 bwv-bhvs/p-135/t13/b02	bwv-bhvs	p-135	13	2	99	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:64/0.5 1:61/0.5	p3 d8 p0 d8 p-2 d8	
 bwv-bhvs/p-135/t13/b03	bwv-bhvs	p-135	13	3	100	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:62/0.5 0.5:69/0.5 1:69/0.5	p-1 d8 p3 d8 p3 d8	
 bwv-bhvs/p-135/t13/b04	bwv-bhvs	p-135	13	4	101	54	A	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/1.5~	p3 d4 . ~	
@@ -2856,7 +2856,7 @@ bwv-bhvs/p-135/t13/b06	bwv-bhvs	p-135	13	6	103	54	A	0	G2	2	3/8	clef:treble key:2
 bwv-bhvs/p-135/t14/b01	bwv-bhvs	p-135	14	1	98	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:64/0.5 0.5:76/0.5 1:76/0.5	p0 d8 p7 d8 p7 d8	
 bwv-bhvs/p-135/t14/b02	bwv-bhvs	p-135	14	2	99	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.25 0.25:74/0.25 0.5:73/0.25 0.75:74/0.25 1:76/0.5	p7 d16 p6 d16 p5 d16 p6 d16 p7 d8	
 bwv-bhvs/p-135/t14/b03	bwv-bhvs	p-135	14	3	100	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:69/0.5 0.5:74/0.5 1:73/0.5	p3 d8 p6 d8 p5 d8	
-bwv-bhvs/p-135/t14/b04	bwv-bhvs	p-135	14	4	101	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:72/0.25 0.75:71/0.25 1:72/0.25 1.25:74/0.25	p6 d8 acc:n p5 d16 p4 d16 p5 d16 p6 d16	
+bwv-bhvs/p-135/t14/b04	bwv-bhvs	p-135	14	4	101	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:74/0.5 0.5:72/0.25 0.75:71/0.25 1:72/0.25 1.25:74/0.25	p6 d8 acc:n p5 d16 p4 d16 p5 d16 p6 d16	
 bwv-bhvs/p-135/t14/b05	bwv-bhvs	p-135	14	5	102	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:71/0.5 1:72/0.5	p4 d8 r d8 acc:n p5 d8	
 bwv-bhvs/p-135/t14/b06	bwv-bhvs	p-135	14	6	103	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:72/0.5 0.5:71/0.25 0.75:69/0.25 1:71/0.5	acc:n p5 d8 p4 d16 p3 d16 p4 d8	
 bwv-bhvs/p-135/t15/b01	bwv-bhvs	p-135	15	1	98	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:49/0.25 0.25:47/0.25 0.5:49/0.25 0.75:50/0.25 1:52/0.5	p3 d16 p2 d16 p3 d16 p4 d16 p5 d8	
@@ -2887,7 +2887,7 @@ bwv-bhvs/p-136/t03/b01	bwv-bhvs	p-136	3	1	104	54	B	0	F4	2	3/8	clef:bass key:2	bw
 bwv-bhvs/p-136/t03/b02	bwv-bhvs	p-136	3	2	105	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:57/1.5~	p8 d4 . ~	
 bwv-bhvs/p-136/t03/b03	bwv-bhvs	p-136	3	3	106	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text+tie_text	0:57/0.5 0.5:50/0.5 1:59/0.5~	p8 d8 p4 d8 p9 d8 ~	
 bwv-bhvs/p-136/t03/b04	bwv-bhvs	p-136	3	4	107	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:59/0.5 0.5:49/0.5 1:57/0.5~	p9 d8 p3 d8 p8 d8 ~	
-bwv-bhvs/p-136/t03/b05	bwv-bhvs	p-136	3	5	108	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:57/0.25 0.25:55/0.25 0.5:54/0.25 0.75:52/0.25 1:54/0.25 1.25:50/0.25	p8 d16 p7 d16 p6 d16 p5 d16 p6 d16 p4 d16	
+bwv-bhvs/p-136/t03/b05	bwv-bhvs	p-136	3	5	108	54	B	0	F4	2	3/8	clef:bass key:2	bwv-recur	label	text	0:57/0.25 0.25:55/0.25 0.5:54/0.25 0.75:52/0.25 1:54/0.25 1.25:50/0.25	p8 d16 p7 d16 p6 d16 p5 d16 p6 d16 p4 d16	
 bwv-bhvs/p-136/t03/b06	bwv-bhvs	p-136	3	6	109	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:57/0.5 0.5:57/0.5 1:45/0.5	p8 d8 p8 d8 p1 d8	
 bwv-bhvs/p-136/t06/b01	bwv-bhvs	p-136	6	1	110	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.25 0.25:73/0.25 0.5:71/0.5 1:76/0.5	p6 d16 p5 d16 p4 d8 p7 d8	
 bwv-bhvs/p-136/t06/b02	bwv-bhvs	p-136	6	2	111	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:73/0.5 0.5:74/0.5 1:69/0.5	p5 d8 p6 d8 p3 d8	
@@ -3222,7 +3222,7 @@ bwv-bhvs/p-142/t03/b03	bwv-bhvs	p-142	3	3	220	54	B	0	F4	2	3/8	clef:bass key:2	bw
 bwv-bhvs/p-142/t03/b04	bwv-bhvs	p-142	3	4	221	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:52/0.5 0.5:55/0.5 1:59/0.5	p5 d8 p7 d8 p9 d8	
 bwv-bhvs/p-142/t03/b05	bwv-bhvs	p-142	3	5	222	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:64/0.5 1:62/0.5	p12 d8 r d8 p11 d8	
 bwv-bhvs/p-142/t03/b06	bwv-bhvs	p-142	3	6	223	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	masked				registration: differ
-bwv-bhvs/p-142/t06/b01	bwv-bhvs	p-142	6	1	224	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:76/0.5 0.5:78/0.25 0.75:76/0.25 1:74/0.25 1.25:73/0.25	p7 d8 p8 d16 p7 d16 p6 d16 p5 d16	
+bwv-bhvs/p-142/t06/b01	bwv-bhvs	p-142	6	1	224	54	S	0	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:76/0.5 0.5:78/0.25 0.75:76/0.25 1:74/0.25 1.25:73/0.25	p7 d8 p8 d16 p7 d16 p6 d16 p5 d16	
 bwv-bhvs/p-142/t06/b02	bwv-bhvs	p-142	6	2	225	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:69/0.5 1:74/0.5	p6 d8 p3 d8 p6 d8	
 bwv-bhvs/p-142/t06/b03	bwv-bhvs	p-142	6	3	226	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text+tie_text	0:74/1.5~	p6 d4 . ~	
 bwv-bhvs/p-142/t06/b04	bwv-bhvs	p-142	6	4	227	54	S	0	G2	2	3/8	clef:treble key:2	bwv-train	label	text+tie_text	0:74/1.5~	p6 d4 . ~	
@@ -3286,7 +3286,7 @@ bwv-bhvs/p-143/t02/b01	bwv-bhvs	p-143	2	1	236	54	T	-12	G2	2	3/8	clef:treble key:
 bwv-bhvs/p-143/t02/b02	bwv-bhvs	p-143	2	2	237	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5	p6 d8 r d8 r d8	
 bwv-bhvs/p-143/t02/b03	bwv-bhvs	p-143	2	3	238	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:74/0.5 0.5:77/0.25 0.75:76/0.25 1:77/0.5	p6 d8 acc:n p8 d16 p7 d16 p8 d8	
 bwv-bhvs/p-143/t02/b04	bwv-bhvs	p-143	2	4	239	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:77/0.5	acc:n p8 d8 r d8 r d8	
-bwv-bhvs/p-143/t02/b05	bwv-bhvs	p-143	2	5	240	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	label	text	0:78/0.5 0.5:76/0.25 0.75:74/0.25 1:76/0.5	acc:# p8 d8 p7 d16 p6 d16 p7 d8	
+bwv-bhvs/p-143/t02/b05	bwv-bhvs	p-143	2	5	240	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-recur	label	text	0:78/0.5 0.5:76/0.25 0.75:74/0.25 1:76/0.5	acc:# p8 d8 p7 d16 p6 d16 p7 d8	
 bwv-bhvs/p-143/t02/b06	bwv-bhvs	p-143	2	6	241	54	T	-12	G2	2	3/8	clef:treble key:2	bwv-train	masked				no target (pickup, bar that does not fill the metre, or a bar the label format cannot write)
 bwv-bhvs/p-143/t03/b01	bwv-bhvs	p-143	3	1	236	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:54/0.5 0.5:55/0.5 1:57/0.5	p6 d8 p7 d8 p8 d8	
 bwv-bhvs/p-143/t03/b02	bwv-bhvs	p-143	3	2	237	54	B	0	F4	2	3/8	clef:bass key:2	bwv-train	label	text	0:47/0.5	p2 d8 r d8 r d8	
@@ -3559,7 +3559,7 @@ bwv-bhvs/p-159/t15/b01	bwv-bhvs	p-159	15	1	7	63	B	0	F4	2	4/4	clef:bass key:2	bwv
 bwv-bhvs/p-159/t15/b02	bwv-bhvs	p-159	15	2	8	63	B	0	F4	2	4/4	clef:bass key:2	bwv-train	label	text	0:56/1.5 1.5:56/0.5 2:57/1	acc:# p7 d4 . p7 d8 p8 d4 r d4	
 bwv-bhvs/p-159/t15/b03	bwv-bhvs	p-159	15	3	9	63	B	0	F4	2	4/4	clef:bass key:2	bwv-train	masked				no text bar for this bar
 bwv-bhvs/p-160/t08/b01	bwv-bhvs	p-160	8	1	13	64	S	0	G2	2	4/4	clef:treble key:2	bwv-train	label	text	3:66/1	r d2 r d4 p1 d4	
-bwv-bhvs/p-160/t08/b02	bwv-bhvs	p-160	8	2	14	64	S	0	G2	2	4/4	clef:treble key:2	bwv-train	label	text	0:71/1 1:69/1 2:67/1 3:66/1	p4 d4 p3 d4 p2 d4 p1 d4	
+bwv-bhvs/p-160/t08/b02	bwv-bhvs	p-160	8	2	14	64	S	0	G2	2	4/4	clef:treble key:2	bwv-recur	label	text	0:71/1 1:69/1 2:67/1 3:66/1	p4 d4 p3 d4 p2 d4 p1 d4	
 bwv-bhvs/p-160/t08/b03	bwv-bhvs	p-160	8	3	15	64	S	0	G2	2	4/4	clef:treble key:2	bwv-train	label	text	0:64/2 2:66/1	p0 d2 p1 d4 r d4	
 bwv-bhvs/p-160/t10/b01	bwv-bhvs	p-160	10	1	13	64	T	-12	G2	2	4/4	clef:treble key:2	bwv-train	label	text	3:69/1	r d2 r d4 p3 d4	
 bwv-bhvs/p-160/t10/b02	bwv-bhvs	p-160	10	2	14	64	T	-12	G2	2	4/4	clef:treble key:2	bwv-train	label	text	0:71/0.5 0.5:73/0.5 1:74/1 2:67/1 3:69/1	p4 d8 p5 d8 p6 d4 p2 d4 p3 d4	
