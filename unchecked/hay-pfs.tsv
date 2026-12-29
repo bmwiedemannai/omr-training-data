@@ -174,7 +174,7 @@ hay-pfs/p-049/y1/t02/b02	hay-pfs	p-049	1	2	2	8	fag		F4	-2	6/8	3	0	test-ho	agree	
 hay-pfs/p-049/y1/t02/b03	hay-pfs	p-049	1	2	3	8	fag		F4	-2	6/8	3	0	test-ho	agree		0:58/0.75 0.75:57/0.25 1:58/0.5 1.5:60/0.5	flagged by a proofreader
 hay-pfs/p-049/y1/t02/b04	hay-pfs	p-049	1	2	4	8	fag		F4	-2	6/8	3	0	test-ho	agree		2.5:65/0.5	flagged by a proofreader
 hay-pfs/p-049/y1/t05/b02	hay-pfs	p-049	1	5	2	8	vla		C3	-2	6/8	3	0	test-ho	agree		0:63/0.5 1:64/0.5 1.5:65/0.5	flagged by a proofreader
-hay-pfs/p-049/y1/t05/b04	hay-pfs	p-049	1	5	4	8	vla		C3	-2	6/8	3	0	test-ho	agree		0:72/0.5 1:65/0.5~ 1.5:65/0.5	flagged by a proofreader
+hay-pfs/p-049/y1/t05/b04	hay-pfs	p-049	1	5	4	8	vla		C3	-2	6/8	3	0	test-ho	confirmed:edition		0:72/0.5 1:65/0.5 1.5:65/0.5	flagged by a proofreader
 hay-pfs/p-049/y1/t06/b05	hay-pfs	p-049	1	6	5	8	Gabriel		G2	-2	6/8	3	0	test-ho	agree		2.5:77/0.5	flagged by a proofreader
 hay-pfs/p-049/y1/t07/b02	hay-pfs	p-049	1	7	2	8	vc+cb		F4	-2	6/8	3	0	test-ho	agree_readers		0:51/0.5 1:52/0.5 1.5:53/0.5	flagged by a proofreader
 hay-pfs/p-049/y1/t07/b04	hay-pfs	p-049	1	7	4	8	vc+cb		F4	-2	6/8	3	0	test-ho	agree_readers		0:48/0.5 1:53/0.5 1.5:46/0.5	flagged by a proofreader

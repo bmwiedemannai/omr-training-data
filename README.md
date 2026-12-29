@@ -280,7 +280,7 @@ All values of `state` / `by` in `labels/`:
 | `corrected`, `tools_right` | `tie check` | 27 | read again blind because a note tied over a bar line did not fit its continuation (see "Known limits"); 7 of them `corrected` |
 | `corrected`, `tools_right` | `stem jury` | 76 | a note on a head with two stems, or another reading, settled by two blind readings and a jury (two bars: by two checks with another edition); 3 of them are the tools' word |
 | `confirmed:jury` | | 19 | `hay-pfs`: a missing note of a head with two stems added; two or three blind readings and a jury |
-| `confirmed:edition` | | 5 | `hay-pfs`: a tie that had been read as a slur; found by comparison with another edition, confirmed by two readers of the print |
+| `confirmed:edition` | | 5 | `hay-pfs`: a tie that had been read as a slur (one bar in `unchecked/`: a slur that had been read as a tie); found by comparison with another edition, confirmed by two readers of the print |
 
 In `unchecked/` the same values occur, and also `none`, `open`, `open:third`, `key_open` (reader and tools
 differ on the key and the key check did not settle it), `contradicted`, `bar_mark`, `misprint`,
@@ -805,6 +805,7 @@ classes from synthetic pages.
 
 ## Version
 
+Export of 29 Dec 2026, third version: one word in `unchecked/hay-pfs.tsv` corrected (`p-049/y1/t05/b04`, a slur, not a tie).
 Export of 29 Dec 2026, second version: `hay-pfs` compared with the Breitkopf full score, every difference that counts read twice on the print.
 22 more misprint bars (9 of them had a label), 5 labels corrected (ties read as slurs, one of them a natural for a flat), and the staves
 `p-049/y3/t01` and `p-113/y2/t04` are horns (`cor`), not clarinets and trumpets; their words stay.
