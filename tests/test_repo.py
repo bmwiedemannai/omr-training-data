@@ -115,18 +115,20 @@ class OtherTiers(unittest.TestCase):
         with self.assertRaises(ValueError):
             omrdata.labels("req-nov", "tools")
 
-    def test_a_print_is_in_one_tier_only(self):
+    def test_a_print_has_one_home_tier(self):
         table = omrdata.prints()
         self.assertEqual(set(e["tier"] for e in table.values()), set(omrdata.TIERS))
         for pid, e in table.items():
-            have = {d for d in ("labels", "unchecked", "bwv248", "tools")
+            have = {d for d in ("labels", "unchecked", "bwv248", "tools", "pairs")
                     if os.path.exists(omrdata.path(d, pid + ".tsv"))}
-            self.assertEqual(have, {"checked": {"labels", "unchecked"}, "bwv248": {"bwv248"}, "tools": {"tools"}}[e["tier"]], pid)
+            self.assertEqual(have, {"checked": {"labels", "unchecked"}, "bwv248": {"bwv248"}, "tools": {"tools"}, "pairs": {"pairs"}}[e["tier"]], pid)
+            self.assertEqual("picked" in e, os.path.exists(omrdata.path("picked", pid + ".tsv")))
+            if "picked" in e:                             # single bars, on prints that have no checked tier
+                self.assertIn(e["tier"], ("tools", "pairs"))
 
     def test_split_values_do_not_overlap(self):
-        self.assertFalse(set(omrdata.TOOL_SPLITS) & set(omrdata.SPLITS))
-        self.assertFalse(set(omrdata.TOOL_SPLITS) & set(omrdata.BWV_SPLITS))
-        self.assertFalse(set(omrdata.BWV_SPLITS) & set(omrdata.SPLITS))
+        every = omrdata.SPLITS + omrdata.BWV_SPLITS + omrdata.TOOL_SPLITS + omrdata.PICK_SPLITS + omrdata.PAIR_SPLITS
+        self.assertEqual(len(every), len(set(every)))
         for pid in omrdata.prints("bwv248"):
             self.assertLessEqual({r["split"] for r in omrdata.bwv248(pid)}, set(omrdata.BWV_SPLITS))
         for pid in omrdata.prints("tools"):
@@ -143,6 +145,46 @@ class OtherTiers(unittest.TestCase):
             for r in omrdata.bwv248(pid):
                 self.assertNotIn(int(r["movement"]), omrdata.BWV_HELD_OUT_MOVEMENTS)
                 self.assertEqual(bool(r["word"]), r["state"] == "label")
+
+    def test_picked_rows(self):
+        held = omrdata.held_out_passages()
+        n = {"tools": 0, "pairs": 0}
+        for pid in omrdata.picked_prints():
+            tier = omrdata.prints()[pid]["tier"]
+            tools = {r["bar_id"]: r for r in omrdata.tool_readings(pid)} if tier == "tools" else None
+            for r in omrdata.picked(pid):
+                self.assertEqual(bool(r["word"]), r["state"] != "open")
+                self.assertEqual(r["split"] == "picked-held-out", pid == "br-eul" or (pid, r["page"]) in held, r["bar_id"])
+                if tools is not None:
+                    self.assertIn(r["bar_id"], tools)
+                n[tier] += 1
+        self.assertTrue(all(n.values()))
+
+    def test_every_test_page_is_held_out_in_the_other_editions(self):
+        held = omrdata.held_out_passages()
+        other = {"dvo": ("dvo-fs",), "eli": ("eli-pfs",), "fau": ("fau-fs",), "mes": ("mes-nov",), "ver": ("ver-ric", "ver-sch")}
+        tests = [r["print"] + "/" + r["page"] for r in omrdata.pages() if r["gate"] == "np" and not r["print"].startswith("br-")]
+        self.assertEqual(len(tests), 80)
+        for t in tests:
+            for pid in other[t.split("-")[0]]:
+                self.assertTrue(any(p == pid and t in v for (p, _page), v in held.items()), (t, pid))
+
+    def test_pairs_rows(self):
+        for pid in omrdata.prints("pairs"):
+            checked = {r["bar_id"] for r in omrdata.picked(pid)}
+            for r in omrdata.pairs(pid):
+                self.assertNotIn(r["bar_id"], checked)
+                self.assertTrue(r["word"])
+                self.assertEqual(r["split"] == "pairs-weak", r["class"] == "both-open")
+
+    def test_cut_picked_and_pairs(self):
+        r0 = next(r for r in omrdata.picked("mes-nov") if r["state"] == "corrected")
+        out = self._cut_like("mes-nov", ("staff", "bar"), r0["page"], ("--picked",))
+        lines = [json.loads(l) for l in out["staff"]]
+        self.assertEqual({l["tier"] for l in lines}, {"picked"})
+        self.assertIn(r0["word"], [b["word"] for l in lines for b in l["bars"] if b["bar_id"] == r0["bar_id"]])
+        line = json.loads(self._cut_like("b9-lit", ("staff",), next(omrdata.pairs("b9-lit"))["page"])["staff"][0])
+        self.assertEqual((line["tier"], line["bars"][0].keys() >= {"x", "word", "class"}), ("pairs", True))
 
     def test_tool_rows(self):
         n = 0

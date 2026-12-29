@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-"""Read the tables of this repository: prints, labels of the three tiers, geometry, words.
+"""Read the tables of this repository: prints, labels of all tiers, geometry, words.
 
 Standard library only; `gray_sha256` and the crop helpers of cut.py need Pillow.
 Run it as a script for a summary:   python3 scripts/omrdata.py
@@ -26,7 +26,15 @@ TOOL_COLS = ["bar_id", "print", "page", "system", "staff", "bar", "clef", "key",
              "status", "reason", "conf", "word", "homr"]
 TOOL_SPLITS = ("tools", "tools-held-out")
 TOOL_HELD_OUT = ("br-eul", "hay-bk")                    # tool-only prints of held-out music
-TIERS = ("checked", "bwv248", "tools")
+TIERS = ("checked", "bwv248", "tools", "pairs")         # the home tier of a print
+# picked/: single bars checked one by one, on prints whose home tier is "tools" or "pairs"
+PICK_COLS = ["bar_id", "print", "page", "system", "staff", "bar", "clef", "key", "reader_clef", "reader_key", "len", "change", "split",
+             "state", "by", "class", "vote", "ties", "word", "why"]
+PICK_SPLITS = ("picked-train", "picked-held-out")
+# pairs/: places that two editions of a work were read the same
+PAIR_COLS = ["bar_id", "print", "page", "system", "staff", "bar", "movement", "number", "part", "clef", "key", "len", "change",
+             "split", "class", "vote", "ties", "word"]
+PAIR_SPLITS = ("pairs", "pairs-weak")
 HELD_OUT_WORK = ("br-bw17", "br-pvs", "br-rb")          # Brahms op. 45: every print of the work
 HELD_OUT_NUMBERS = (8, 11, 22, 29)                      # of Die Schöpfung in hay-pfs
 
@@ -47,7 +55,7 @@ def read_tsv(name):
 
 
 def prints(tier=None):
-    """sources/prints.jsonl as {print id: entry}; with tier ("checked", "bwv248", "tools") only that tier's."""
+    """sources/prints.jsonl as {print id: entry}; with tier (one of TIERS) only that tier's."""
     out = collections.OrderedDict()
     with open(path("sources", "prints.jsonl"), encoding="utf-8") as f:
         for line in f:
@@ -60,7 +68,7 @@ def prints(tier=None):
 def labels(print_id, tier="labels"):
     """The bars of one print of the checked tier: "labels" (checked) or "unchecked"."""
     if tier not in ("labels", "unchecked"):
-        raise ValueError("labels() reads labels/ or unchecked/; the other tiers have bwv248() and tool_readings()")
+        raise ValueError("labels() reads labels/ or unchecked/; the other tiers have bwv248(), tool_readings(), picked() and pairs()")
     return read_tsv(path(tier, print_id + ".tsv"))
 
 
@@ -78,6 +86,27 @@ def bwv248(print_id):
 def tool_readings(print_id):
     """The bar spaces of one tool-only print (status accepted / open / none). Tool output, not checked truth."""
     return read_tsv(path("tools", print_id + ".tsv"))
+
+
+def picked_prints():
+    """The prints that have single checked bars in picked/."""
+    return [pid for pid, e in prints().items() if "picked" in e]
+
+
+def picked(print_id):
+    """The bars of one print that were checked one by one (state tools_right / corrected, or open: no word). Where a bar is
+    also in tool_readings(), this row counts: the ids are the same."""
+    return read_tsv(path("picked", print_id + ".tsv"))
+
+
+def pairs(print_id):
+    """The bars of one print that the tools read the same in another edition of the work. Not checked one by one."""
+    return read_tsv(path("pairs", print_id + ".tsv"))
+
+
+def held_out_passages():
+    """sources/held-out-passages.tsv: {(print, page): [test pages of the checked tier whose music the page may hold]}."""
+    return {(r["print"], r["page"]): r["test_pages"].split() for r in read_tsv(path("sources", "held-out-passages.tsv"))}
 
 
 def staves(print_id):
@@ -199,6 +228,22 @@ def main():
         for k in ("accepted", "open", "none"):
             tot[k] += c[k]
     print("%-12s %8d %8d %8d" % ("all", tot["accepted"], tot["open"], tot["none"]))
+    print("\nsingle bars checked one by one (picked/), on prints of the tiers tools and pairs")
+    print("%-12s %8s %8s %8s  %s" % ("print", "train", "held out", "open", "work"))
+    tot = collections.Counter()
+    for pid in picked_prints():
+        e = prints()[pid]
+        print("%-12s %8d %8d %8d  %s, %s" % (pid, e["picked"]["train"], e["picked"]["held_out"], e["picked"]["open"], e["composer"], e["work"]))
+        tot.update(e["picked"])
+    print("%-12s %8d %8d %8d" % ("all", tot["train"], tot["held_out"], tot["open"]))
+    print("\ntwo editions read the same (pairs/): not checked bar by bar")
+    print("%-12s %13s %12s %9s  %s" % ("print", "both accepted", "one accepted", "both open", "work"))
+    tot = collections.Counter()
+    for pid, e in prints("pairs").items():
+        c = e["counts"]
+        print("%-12s %13d %12d %9d  %s, %s" % (pid, c["both_accepted"], c["one_accepted"], c["both_open"], e["composer"], e["work"]))
+        tot.update(c)
+    print("%-12s %13d %12d %9d" % ("all", tot["both_accepted"], tot["one_accepted"], tot["both_open"]))
 
 
 if __name__ == "__main__":

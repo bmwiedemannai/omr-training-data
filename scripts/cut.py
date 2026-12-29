@@ -3,7 +3,7 @@
 """Cut staff strips or single bars out of the rendered pages, with their labels beside them.
 
     python3 scripts/cut.py [--pages DIR] [--out DIR] [--unit staff|bar] [--split train,test-np,...]
-                           [--pad-x S] [--pad-y S] [--only p-012,p-013] PRINT ...
+                           [--picked] [--pad-x S] [--pad-y S] [--only p-012,p-013] PRINT ...
 
 The table a print is cut with is the one of its tier (sources/prints.jsonl, "tier"):
   checked  labels/<print>.tsv: the checked bars.
@@ -12,6 +12,9 @@ The table a print is cut with is the one of its tier (sources/prints.jsonl, "tie
   tools    tools/<print>.tsv: tool readings without any check; a bar has a word only where status = accepted,
            and each bar carries its own clef, key and reader context (the staff's clef and key are those of
            its first accepted bar).
+  pairs    pairs/<print>.tsv: bars that two editions were read the same; all rows have a word.
+With --picked the table is picked/<print>.tsv instead: the bars of a tools or pairs print that were checked one by
+one ("tier": "picked"); a bar has a word unless its state is open.
 Every index line carries "tier", so that strips of different tiers are not mixed by accident.
 
 --unit staff (default): one PNG per staff that has at least one labelled bar, OUT/<print>/<page>/<staff>.png,
@@ -44,6 +47,7 @@ def main():
     ap.add_argument("--split", default="", help="comma-separated splits to cut (default: all)")
     ap.add_argument("--pad-x", type=float, default=None)
     ap.add_argument("--pad-y", type=float, default=4.5)
+    ap.add_argument("--picked", action="store_true", help="use picked/<print>.tsv, the bars checked one by one")
     ap.add_argument("--only", default="", help="comma-separated page ids")
     ap.add_argument("prints", nargs="+")
     a = ap.parse_args()
@@ -57,6 +61,10 @@ def main():
         if pid not in table:
             sys.exit("unknown print %r; known: %s" % (pid, " ".join(table)))
         tier = table[pid]["tier"]
+        if a.picked:
+            if "picked" not in table[pid]:
+                sys.exit("%s has no bars in picked/; prints with some: %s" % (pid, " ".join(omrdata.picked_prints())))
+            tier = "picked"
         if tier == "bwv248" and a.unit == "bar":
             sys.exit("%s: the bwv248 rows are staff rows without bar positions; use --unit staff" % pid)
         staves, barx = omrdata.staves(pid), omrdata.bars(pid)
@@ -64,6 +72,10 @@ def main():
             cols, table_rows = omrdata.LABEL_COLS, omrdata.labels(pid)
         elif tier == "bwv248":
             cols, table_rows = omrdata.BWV_COLS, omrdata.bwv248(pid)
+        elif tier == "picked":
+            cols, table_rows = omrdata.PICK_COLS, omrdata.picked(pid)
+        elif tier == "pairs":
+            cols, table_rows = omrdata.PAIR_COLS, omrdata.pairs(pid)
         else:
             cols, table_rows = omrdata.TOOL_COLS, omrdata.tool_readings(pid)
         by_staff = collections.defaultdict(dict)       # staff -> its rows that carry a label
@@ -75,7 +87,7 @@ def main():
             every[sid][r["bar_id"]] = r
             if splits and r["split"] not in splits:    # a bar of another split stays in the strip, without label
                 continue
-            if tier == "checked" or (tier == "bwv248" and r["state"] == "label") or \
+            if tier in ("checked", "pairs") or (tier == "picked" and r["state"] != "open") or (tier == "bwv248" and r["state"] == "label") or \
                     (tier == "tools" and r["status"] == "accepted"):
                 by_staff[sid][r["bar_id"]] = r
         spaces = collections.defaultdict(list)
@@ -124,6 +136,8 @@ def main():
                             b.update(number=int(e["number"]) if e["number"] else None, tokens=r["tokens"] if r else None,
                                      state=e["state"] if r or e["state"] == "masked" else "other split",
                                      split=e["split"])
+                        elif tier in ("picked", "pairs"):
+                            b.update({c: r[c] if r else None for c in ("len", "class", "clef", "key") + (("state",) if tier == "picked" else ())})
                         else:
                             e = every[sid].get(bid)
                             b.update(len=e["len"] if e else None, status=e["status"] if e else "none",
