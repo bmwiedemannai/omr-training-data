@@ -13,7 +13,7 @@ in `picked/` and one in `tools/`, the `picked/` row counts (same `bar_id`).
 | tier | directory | what | rows | trust |
 |---|---|---|---|---|
 | **checked** | `labels/` | bars checked one by one (tools, blind reader, judge, further stages) | **78,288 bars**, 15 prints of 8 works (18 print ids) | the tier to score on; measured error rates per class below |
-| **bwv248** | `bwv248/` | staves of Bach's Christmas Oratorio labelled from our checked text of the work, which was aligned to each print | **79,810 label bars**, 14 print ids (seven editions) | the text is checked, the single bar on the single print is not: see "BWV 248 from the text" |
+| **bwv248** | `bwv248/` | staves of Bach's Christmas Oratorio labelled from our checked text of the work, which was aligned to each print | **79,805 label bars**, 14 print ids (seven editions) | the text is checked, the single bar on the single print is not: see "BWV 248 from the text" |
 | **tools** | `tools/` | what our tools read on 12 more prints, in one tool state | 128,357 accepted bars, 56,280 open | **not labels.** Nobody checked a bar. For pretraining, pseudo-labels, or as the first step of your own checking |
 | **picked** | `picked/` | single bars on 7 prints of the tools tier and the 2 Beethoven prints, read blind by an LLM and, where it differed from the tools, decided by a judge | **8,816 bars** (5,453 train, 3,363 held out), 82 open | as `reader` and `reader+judge` in the checked tier, without its further stages. Not a random sample: see its section |
 | **pairs** | `pairs/` | Beethoven's Ninth: bars the tools read the same in two editions, bar full | 20,120 bars, and 4,536 in a weaker class | not checked one by one. On checked samples 1 of 296, 1 of 341 and (weak class) 3 of 298 decided bars were wrong |
@@ -101,9 +101,9 @@ edition and not two witnesses).
 | `bwv-bhvs` | vocal score, Breitkopf & Härtel (1876) | 134 | 718 | 3,607 | 3,173 | 3,071 | 0 | 102 | 434 |
 | `bwv-chvs` | vocal score with French text, Choudens | 124 | 630 | 3,283 | 2,909 | 2,812 | 0 | 97 | 374 |
 | `bwv-franz` | Sinfonia of Part II arranged by R. Franz, full score, Leuckart ca. 1882 | 16 | 93 | 365 | 268 | 262 | 0 | 6 | 97 |
-| `bwv-nba` | full score, Neue Bach-Ausgabe II/6, Bärenreiter 1960 | 260 | 3,585 | 19,851 | 19,712 | 18,904 | 466 | 342 | 139 |
+| `bwv-nba` | full score, Neue Bach-Ausgabe II/6, Bärenreiter 1960 | 260 | 3,585 | 19,851 | 19,707 | 18,899 | 466 | 342 | 144 |
 | `bwv-sib` | vocal score, Bote & Bock [1857] | 121 | 565 | 3,166 | 2,501 | 2,416 | 0 | 85 | 665 |
-| all | | 1,249 | 13,533 | 82,581 | 79,810 | 75,669 | 2,623 | 1,518 | 2,771 |
+| all | | 1,249 | 13,533 | 82,581 | 79,805 | 75,664 | 2,623 | 1,518 | 2,776 |
 
 ### Tools tier (`tools/`)
 
@@ -468,7 +468,7 @@ bwv-sib/p-016/t12/b01  bwv-sib  p-016  12    1   9      3        A    0      G2 
   `no text bar for this bar`, `registration: differ`, `no target (…)`, a rule that could not decide
   (`tie_text: …`, `rest_form: …`, `heads_print: …`, `ferm_print: …`, `reg_rest: …`), `override: checked:
   unclear` (the separate check of the bar ended without a reading) or `screen: <kind>: readers … agree with
-  each other, not with the label`. **Mask these bars in training; do not read them as empty.** 2,771 of
+  each other, not with the label`. **Mask these bars in training; do not read them as empty.** 2,776 of
   82,581 bars are masked.
 - `word`: the notes, in the same form as in `labels/`. Grace notes are not in the word.
 - `tokens`: the bar as printed, the label our own readers train on. One note is `[g] [acc:X] pP dD [.] [t3] [~]
@@ -500,8 +500,8 @@ Labels by `by`:
 
 | by | label bars | meaning |
 |---|---|---|
-| `text` | 46,034 | the text's bar as decoded, no rule changed it |
-| `text+tie_text` | 2,238 | a tie set or removed by the text's ties and the detected arcs |
+| `text` | 46,030 | the text's bar as decoded, no rule changed it |
+| `text+tie_text` | 2,237 | a tie set or removed by the text's ties and the detected arcs |
 | `text+checked` | 99 | the reading checked by eye replaces the label |
 | `text+ferm_print` | 99 | a fermata set or dropped by what is detected |
 | `text+tie_acc` | 90 | a sign on a note that continues a tie dropped where none is printed |
