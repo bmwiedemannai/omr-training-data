@@ -206,7 +206,7 @@ mes-lit/p-156/s03/t02/b01	mes-lit	p-156	3	2	1				F4	0		4	0	train	none			state no
 mes-lit/p-156/s03/t02/b02	mes-lit	p-156	3	2	2				F4	0		4	0	train	tools_right	reader	0:45/0.5 0.5:57/0.5 1:45/0.5 1.5:57/0.5 2:45/0.5 2.5:57/0.5 3:45/0.5 3.5:57/0.5	odd neighbour: next to a bar space with no or two readings
 mes-lit/p-156/s04/t00/b02	mes-lit	p-156	4	0	2				?	?		4	0	train	none			staff: key not settled; state none
 mes-lit/p-156/s04/t02/b02	mes-lit	p-156	4	2	2				F4	0		4	0	train	none			state none
-mes-lit/p-157/s00/t00/b01	mes-lit	p-157	0	0	1				F4	?		6	0	train	tools_right	reader	0:54/0.5 0.5:55/0.5 1:54/0.5 1.5:52/0.5 2:54/0.5 2.5:50/0.5 3:56/0.5 3.5:57/0.5 4:56/0.5 4.5:54/0.5 5:56/0.5 5.5:52/0.5	staff: key not settled
+mes-lit/p-157/s00/t00/b01	mes-lit	p-157	0	0	1				F4	?		4	0	train	corrected	triplet check	0:54/0.333333 0.333333:55/0.333333 0.666667:54/0.333333 1:52/0.333333 1.33333:54/0.333333 1.66667:50/0.333333 2:56/0.333333 2.33333:57/0.333333 2.66667:56/0.333333 3:54/0.333333 3.33333:56/0.333333 3.66667:52/0.333333	staff: key not settled
 mes-lit/p-157/s03/t00/b01	mes-lit	p-157	3	0	1				F4	0		4	0	train	open			state open
 mes-lit/p-159/s00/t05/b04	mes-lit	p-159	0	5	4				F4	?		3	0	train	key_open			staff: key not settled; state key_open
 mes-lit/p-159/s00/t05/b05	mes-lit	p-159	0	5	5				F4	?		3	0	train	tools_right	reader	0:55/1 1.5:55/0.5 2:55/0.5 2.5:55/0.5	staff: key not settled

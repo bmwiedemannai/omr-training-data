@@ -263,7 +263,6 @@ dvo-sim/p-019/s02/t00/b06	dvo-sim	p-019	2	0	6				G2	2		6	0	train	tools_right	rea
 dvo-sim/p-019/s02/t01/b01	dvo-sim	p-019	2	1	1				G2	2		6	0	train	tools_right	reader	0:67/6
 dvo-sim/p-019/s02/t02/b01	dvo-sim	p-019	2	2	1				G2	2		6	0	train	tools_right	reader	0:71/4 4:73/1.5 5.5:74/0.5
 dvo-sim/p-019/s02/t02/b04	dvo-sim	p-019	2	2	4				G2	2		6	0	train	tools_right	reader	0:76/2 2:74/2 4:73/1 5:71/1
-dvo-sim/p-019/s02/t02/b05	dvo-sim	p-019	2	2	5				G2	2		6	0	train	tools_right	reader	0:78/4
 dvo-sim/p-019/s02/t02/b06	dvo-sim	p-019	2	2	6				G2	2		6	0	train	tools_right	reader	0:78/2
 dvo-sim/p-019/s02/t03/b01	dvo-sim	p-019	2	3	1				F4	2		6	0	train	tools_right	reader	0:52/6
 dvo-sim/p-019/s02/t03/b02	dvo-sim	p-019	2	3	2				F4	2		6	0	train	tools_right	reader	0:53/2
@@ -357,7 +356,6 @@ dvo-sim/p-024/s04/t01/b03	dvo-sim	p-024	4	1	3				G2	1		3	0	train	tools_right	rea
 dvo-sim/p-024/s04/t01/b04	dvo-sim	p-024	4	1	4				G2	1		3	0	train	tools_right	reader	2:74/0.75 2.75:73/0.25
 dvo-sim/p-024/s04/t01/b05	dvo-sim	p-024	4	1	5				G2	1		3	0	train	tools_right	reader	0:70/1 1:71/1
 dvo-sim/p-025/s00/t01/b03	dvo-sim	p-025	0	1	3				G2	1		3	0	train	tools_right	reader	0:81/1 1:79/1 2:79/0.75 2.75:78/0.25
-dvo-sim/p-025/s00/t01/b04	dvo-sim	p-025	0	1	4				G2	1		11/4	0	train	tools_right	reader	0:75/1 1:76/0.5 2:78/0.5 2.5:76/0.25
 dvo-sim/p-025/s00/t01/b05	dvo-sim	p-025	0	1	5				G2	1		3	0	train	tools_right	reader	0:73/1 1:74/0.5 2:76/0.75 2.75:74/0.25
 dvo-sim/p-025/s01/t00/b01	dvo-sim	p-025	1	0	1				G2	1		3	0	train	tools_right	reader	0:63/1 1:64/1 2:65/0.75 2.75:65/0.25
 dvo-sim/p-025/s01/t00/b02	dvo-sim	p-025	1	0	2				G2	1		3	0	train	tools_right	reader	0:66/1.5
@@ -509,21 +507,20 @@ dvo-sim/p-033/s00/t00/b01	dvo-sim	p-033	0	0	1				G2	1		3	0	train	tools_right	rea
 dvo-sim/p-033/s00/t00/b02	dvo-sim	p-033	0	0	2				G2	1		3	0	train	tools_right	reader	R
 dvo-sim/p-033/s00/t00/b03	dvo-sim	p-033	0	0	3				G2	1		3	0	train	tools_right	reader	2:72/0.75 2.75:72/0.25
 dvo-sim/p-033/s00/t00/b04	dvo-sim	p-033	0	0	4				G2	1		3	0	train	tools_right	reader	0:68/2 2:68/1
-dvo-sim/p-033/s00/t00/b05	dvo-sim	p-033	0	0	5				G2	1		15/4	0	train	tools_right	reader	2:72/0.75 2.75:72/0.25
+dvo-sim/p-033/s00/t00/b05	dvo-sim	p-033	0	0	5				G2	1		3	0	train	tools_right	reader	2:72/0.75 2.75:72/0.25
 dvo-sim/p-033/s00/t00/b06	dvo-sim	p-033	0	0	6				G2	1		3	0	train	tools_right	reader	0:68/2 2:68/1
 dvo-sim/p-033/s00/t00/b07	dvo-sim	p-033	0	0	7				G2	1		3	0	train	tools_right	reader	2:72/0.75 2.75:72/0.25
 dvo-sim/p-033/s00/t01/b01	dvo-sim	p-033	0	1	1				G2	1		3	0	train	tools_right	reader	R
 dvo-sim/p-033/s00/t01/b02	dvo-sim	p-033	0	1	2				G2	1		3	0	train	tools_right	reader	R
 dvo-sim/p-033/s00/t01/b03	dvo-sim	p-033	0	1	3				G2	1		3	0	train	tools_right	reader	2:67/0.75 2.75:67/0.25
 dvo-sim/p-033/s00/t01/b04	dvo-sim	p-033	0	1	4				G2	1		3	0	train	tools_right	reader	0:65/2 2:65/1
-dvo-sim/p-033/s00/t01/b05	dvo-sim	p-033	0	1	5				G2	1		15/4	0	train	corrected	reader+judge	2:67/0.75 2.75:67/1
 dvo-sim/p-033/s00/t01/b06	dvo-sim	p-033	0	1	6				G2	1		3	0	train	tools_right	reader	0:68/2 2:68/1
 dvo-sim/p-033/s00/t01/b07	dvo-sim	p-033	0	1	7				G2	1		3	0	train	tools_right	reader	2:64/0.75 2.75:64/0.25
 dvo-sim/p-033/s00/t02/b01	dvo-sim	p-033	0	2	1				G2	1		3	0	train	tools_right	reader	R
 dvo-sim/p-033/s00/t02/b02	dvo-sim	p-033	0	2	2				G2	1		3	0	train	tools_right	reader	R
 dvo-sim/p-033/s00/t02/b03	dvo-sim	p-033	0	2	3				G2	1		3	0	train	tools_right	reader	2:76/0.75 2.75:76/0.25
 dvo-sim/p-033/s00/t02/b04	dvo-sim	p-033	0	2	4				G2	1		3	0	train	tools_right	reader	0:77/2 2:77/1
-dvo-sim/p-033/s00/t02/b05	dvo-sim	p-033	0	2	5				G2	1		15/4	0	train	tools_right	reader	2:76/0.75 2.75:76/0.25
+dvo-sim/p-033/s00/t02/b05	dvo-sim	p-033	0	2	5				G2	1		3	0	train	tools_right	reader	2:76/0.75 2.75:76/0.25
 dvo-sim/p-033/s00/t02/b06	dvo-sim	p-033	0	2	6				G2	1		3	0	train	tools_right	reader	0:79/1 1:77/1 2:77/1
 dvo-sim/p-033/s00/t02/b07	dvo-sim	p-033	0	2	7				G2	1		3	0	train	tools_right	reader	2:72/0.75 2.75:72/0.25
 dvo-sim/p-033/s01/t01/b01	dvo-sim	p-033	1	1	1				G2	1		3	0	train	tools_right	reader	0:65/1 1:65/1
@@ -544,7 +541,7 @@ dvo-sim/p-033/s02/t01/b02	dvo-sim	p-033	2	1	2				G2	1		3	0	train	tools_right	rea
 dvo-sim/p-033/s02/t01/b03	dvo-sim	p-033	2	1	3				G2	1		3	0	train	tools_right	reader	R
 dvo-sim/p-035/s01/t00/b01	dvo-sim	p-035	1	0	1				G2	-3		4	0	train	tools_right	reader	R
 dvo-sim/p-035/s01/t00/b02	dvo-sim	p-035	1	0	2				G2	-3		4	0	train	tools_right	reader	R
-dvo-sim/p-035/s01/t00/b03	dvo-sim	p-035	1	0	3				G2	-3		4	0	train	corrected	reader+judge	1:67/0.5 1.5:68/0.5 2:67/1 3:67/1
+dvo-sim/p-035/s01/t00/b03	dvo-sim	p-035	1	0	3				G2	-3		4	0	train	corrected	print check	1:67/0.75 1.75:68/0.25 2:67/1 3:67/1
 dvo-sim/p-035/s01/t00/b04	dvo-sim	p-035	1	0	4				G2	-3		4	0	train	tools_right	reader	1:67/0.75 1.75:68/0.25 2:67/1 3:67/1
 dvo-sim/p-035/s01/t00/b05	dvo-sim	p-035	1	0	5				G2	-3		4	0	train	tools_right	reader	1:67/0.75 1.75:68/0.25 2:67/1 3:68/1
 dvo-sim/p-035/s01/t01/b01	dvo-sim	p-035	1	1	1				G2	-3		4	0	train	tools_right	reader	R

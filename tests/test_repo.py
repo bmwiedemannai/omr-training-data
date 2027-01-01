@@ -11,7 +11,21 @@ from fractions import Fraction as F
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import check  # noqa: E402
 import omrdata  # noqa: E402
+
+
+class Ties(unittest.TestCase):
+    def test_tie_over_the_bar_line(self):
+        self.assertEqual(check.open_ties("0:60/2 2:62/2~", "0:62/1 1:60/1"), [])
+        self.assertEqual(check.open_ties("0:60/2 2:62/2~", "0:61/1 1:62/1"), [62])      # the sign of the tied note was lost
+        self.assertEqual(check.open_ties("2:62/2~", "R"), [62])
+        self.assertEqual(check.open_ties("2:60/2~ 2:64/2~", "0:60/1 0:65/1"), [64])
+
+    def test_ties_inside_the_bar_do_not_count(self):
+        self.assertEqual(check.open_ties("0:60/2~ 2:60/2", "0:62/4"), [])
+        self.assertEqual(check.open_ties("0:60/3~ 0:48/4", "0:62/4"), [])      # ends before the bar does: not over the bar line
+        self.assertEqual(check.open_ties("0:60/0.333333~", "0:60/1"), [])
 
 
 class Words(unittest.TestCase):

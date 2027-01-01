@@ -28,7 +28,7 @@ import omrdata  # noqa: E402
 STATES = {"tools_right", "corrected",                                   # prints read from the queue
           "agree", "agree_readers", "agree_regrouped", "fix:third",     # hay-pfs (skeleton)
           "judged:corrected", "judged:tools_right", "judged:second", "judged:third",
-          "confirmed:jury", "confirmed:edition"}
+          "confirmed:jury", "confirmed:edition", "confirmed:tie", "confirmed:print"}
 CLEFS = {"G2", "F4", "C1", "C2", "C3", "C4", "G2-8", "F4-8"}
 
 
@@ -279,8 +279,8 @@ def check_picked(pid, e, staves, barx, held, err):
     for r in check_rows("picked", pid, list(omrdata.picked(pid)), omrdata.PICK_COLS, staves, barx, err):
         bid, is_open = r["bar_id"], r["state"] == "open"
         ids.add(bid)
-        if r["state"] not in ("tools_right", "corrected", "open") or r["by"] not in (("",) if is_open else ("reader", "reader+judge")) \
-                or (r["state"] == "corrected" and r["by"] != "reader+judge"):
+        if r["state"] not in ("tools_right", "corrected", "open") or r["by"] not in (("",) if is_open else ("reader", "reader+judge", "triplet check")) \
+                or (r["state"] == "corrected" and r["by"] == "reader") or (r["state"] != "corrected" and r["by"] == "triplet check"):
             err("%s: state %r, by %r" % (bid, r["state"], r["by"]))
         if is_open == bool(r["word"]) or is_open != bool(r["why"]) or (r["state"] == "tools_right") != (r["ties"] in ("same", "differ")):
             err("%s: word, why or ties do not fit state %s" % (bid, r["state"]))
@@ -311,6 +311,37 @@ def check_pairs(pid, staves, barx, picked, err, count):
         count[r["class"].replace("-", "_")] += 1
     if used != set(staves):
         err("%s: a staff without a row" % pid)
+
+
+def open_ties(word, following):
+    """pitches tied over the bar line (~ on a note that lasts to the end of the word) that `following`, the word of the
+    next bar on the same staff, does not start with"""
+    notes = omrdata.parse_word(word)
+    end = max((o + d for o, _m, d, _t in notes), default=0)
+    start = {m for o, m, _d, _t in omrdata.parse_word(following) if o == 0}
+    return sorted({m for o, m, d, t in notes if t and o + d == end and m not in start})
+
+
+def broken_ties():
+    """[(tier, bar_id, pitches)] over all tiers: ties whose next word does not go on with the pitch. Old cases are known, so they
+    are reported, not counted as errors. Of a bar with rows in two tiers the checked one counts; the last bar of a line is left out."""
+    words = {}
+    for tier in ("tools", "pairs", "picked", "bwv248", "unchecked", "labels"):
+        folder = omrdata.path(tier)
+        for name in sorted(os.listdir(folder)):
+            for r in omrdata.read_tsv(os.path.join(folder, name)):
+                if r["word"]:
+                    words[r["bar_id"]] = (tier, r["word"])
+    out = []
+    for bid in sorted(words):
+        tier, word = words[bid]
+        staff, bar = bid.rsplit("/b", 1)
+        following = words.get("%s/b%02d" % (staff, int(bar) + 1))
+        if "~" in word and following:
+            pitches = open_ties(word, following[1])
+            if pitches:
+                out.append((tier, bid, pitches))
+    return out
 
 
 def main():
@@ -477,6 +508,8 @@ def main():
                         err("%s: misprint bar with a word" % bid)
         if e["tier"] == "bwv248":
             seen = {r["bar_id"] for r in omrdata.bwv248(pid) if r["why"].startswith("misprint")}   # masked, with this reason
+        elif e["tier"] != "checked" and "picked" in e:          # masked in picked/, with this reason
+            seen = {r["bar_id"] for r in omrdata.picked(pid) if r["why"].startswith("misprint") and not r["word"]}
         for m in mis:
             if m["print"] == pid and m["bar_id"] not in seen:
                 err("%s: misprint bar is in no table" % m["bar_id"])
@@ -546,6 +579,10 @@ def main():
     t = collections.Counter({k: v for (tier, k), v in total.items() if tier == "pairs"})
     print("pairs tier: prints %d, pages %d, staves %d: both accepted %d, one accepted %d, both open %d (weak)" % (
         len(omrdata.prints("pairs")), t["pages"], t["staves"], t["both_accepted"], t["one_accepted"], t["both_open"]))
+    ties = broken_ties()
+    print("ties over a bar line that the next bar does not continue: %d (reported, no error)" % len(ties))
+    for tier, bid, pitches in ties[:40]:
+        print("  %s %s: %s" % (tier, bid, " ".join(map(str, pitches))))
     if errors:
         more = errors[-1] == "... more"
         print("\n".join(errors))

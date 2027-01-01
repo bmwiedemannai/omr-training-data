@@ -1561,7 +1561,7 @@ br-pvs/p-30/s00/t04/b04	br-pvs	p-30	0	4	4				F4	-1		4	0	test-op45	tools_right	re
 br-pvs/p-30/s00/t04/b05	br-pvs	p-30	0	4	5				F4	-1		4	0	test-op45	tools_right	reader	0:54/2 2:54/2
 br-pvs/p-30/s01/t00/b01	br-pvs	p-30	1	0	1				G2	-1		4	0	test-op45	tools_right	reader	2:70/2
 br-pvs/p-30/s01/t00/b02	br-pvs	p-30	1	0	2				G2	-1		4	0	test-op45	tools_right	reader	0:71/4
-br-pvs/p-30/s01/t00/b03	br-pvs	p-30	1	0	3				G2	-1		4	0	test-op45	corrected	stage3 high	0:70/1
+br-pvs/p-30/s01/t00/b03	br-pvs	p-30	1	0	3				G2	-1		4	0	test-op45	tools_right	tie check	0:71/1
 br-pvs/p-30/s01/t00/b04	br-pvs	p-30	1	0	4				G2	-1		4	0	test-op45	tools_right	reader	2:72/2
 br-pvs/p-30/s01/t00/b05	br-pvs	p-30	1	0	5				G2	-1		4	0	test-op45	tools_right	reader	2:73/2
 br-pvs/p-30/s01/t01/b01	br-pvs	p-30	1	1	1				G2	-1		4	0	test-op45	tools_right	reader	2:66/2
@@ -1833,14 +1833,14 @@ br-pvs/p-35/s02/t02/b03	br-pvs	p-35	2	2	3				G2	-1		6	0	test-op45	tools_right	re
 br-pvs/p-35/s02/t03/b01	br-pvs	p-35	2	3	1				F4	-1		6	0	test-op45	tools_right	reader	0:62/2 2:55/2
 br-pvs/p-35/s02/t03/b02	br-pvs	p-35	2	3	2				F4	-1		6	0	test-op45	tools_right	reader	2:52/2 4:52/2
 br-pvs/p-35/s02/t03/b03	br-pvs	p-35	2	3	3				F4	-1		6	0	test-op45	tools_right	reader	1:45/1 2:49/1 3:52/1 4:61/1 5:59/0.5 5.5:57/0.5
-br-pvs/p-36/s00/t00/b01	br-pvs	p-36	0	0	1				G2	-1		9	0	test-op45	tools_right	reader	2:73/2 4:73/2
+br-pvs/p-36/s00/t00/b01	br-pvs	p-36	0	0	1				G2	-1		6	0	test-op45	tools_right	reader	2:73/2 4:73/2
 br-pvs/p-36/s00/t00/b02	br-pvs	p-36	0	0	2				G2	-1		6	0	test-op45	tools_right	reader	1:62/1 2:66/1 3:69/1 4:78/1 5:76/0.5 5.5:74/0.5
-br-pvs/p-36/s00/t01/b01	br-pvs	p-36	0	1	1				G2	-1		9	0	test-op45	tools_right	reader	2:64/2 4:64/2
-br-pvs/p-36/s00/t02/b01	br-pvs	p-36	0	2	1				G2	-1		9	0	test-op45	tools_right	reader	0:82/2 2:79/2
+br-pvs/p-36/s00/t01/b01	br-pvs	p-36	0	1	1				G2	-1		6	0	test-op45	tools_right	reader	2:64/2 4:64/2
+br-pvs/p-36/s00/t02/b01	br-pvs	p-36	0	2	1				G2	-1		6	0	test-op45	tools_right	reader	0:82/2 2:79/2
 br-pvs/p-36/s00/t02/b02	br-pvs	p-36	0	2	2				G2	-1		6	0	test-op45	tools_right	reader	2:62/1 3:66/1 4:69/1 5:78/1
-br-pvs/p-36/s00/t03/b01	br-pvs	p-36	0	3	1				F4	-1		9	0	test-op45	corrected	stage3 medium	0:64/1 1:61/2 3:58/1 4:58/2
+br-pvs/p-36/s00/t03/b01	br-pvs	p-36	0	3	1				F4	-1		6	0	test-op45	corrected	stage3 medium	0:64/1 1:61/2 3:58/1 4:58/2
 br-pvs/p-36/s00/t03/b02	br-pvs	p-36	0	3	2				F4	-1		6	0	test-op45	tools_right	reader	2:57/2 4:57/2
-br-pvs/p-36/s00/t05/b01	br-pvs	p-36	0	5	1				F4	-1		9	0	test-op45	tools_right	reader	0:31/0.5 0.5:43/0.5 1:31/0.5 1.5:43/0.5 2:31/0.5 2.5:43/0.5 3:31/0.5 3.5:43/0.5 4:31/0.5 4.5:43/0.5 5:31/0.5 5.5:43/0.5 6:31/0.5 6.5:43/0.5 7:31/0.5 7.5:43/0.5 8:31/0.5 8.5:43/0.5
+br-pvs/p-36/s00/t05/b01	br-pvs	p-36	0	5	1				F4	-1		6	0	test-op45	corrected	triplet check	0:31/0.333333 0.333333:43/0.333333 0.666667:31/0.333333 1:43/0.333333 1.33333:31/0.333333 1.66667:43/0.333333 2:31/0.333333 2.33333:43/0.333333 2.66667:31/0.333333 3:43/0.333333 3.33333:31/0.333333 3.66667:43/0.333333 4:31/0.333333 4.33333:43/0.333333 4.66667:31/0.333333 5:43/0.333333 5.33333:31/0.333333 5.66667:43/0.333333
 br-pvs/p-36/s01/t00/b01	br-pvs	p-36	1	0	1				G2	-1		6	0	test-op45	tools_right	reader	0:79/1 1:76/2 3:73/1
 br-pvs/p-36/s01/t00/b02	br-pvs	p-36	1	0	2				G2	-1		6	0	test-op45	tools_right	reader	2:62/1 3:66/1 4:69/1 5:78/1
 br-pvs/p-36/s01/t01/b02	br-pvs	p-36	1	1	2				G2	-1		6	0	test-op45	tools_right	reader	2:69/2 4:69/2

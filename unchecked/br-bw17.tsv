@@ -11,7 +11,7 @@ br-bw17/p-002/s00/t14/b09	br-bw17	p-002	0	14	9				F4	?		4	0	test-op45	tools_righ
 br-bw17/p-002/s00/t14/b10	br-bw17	p-002	0	14	10				F4	?		4	0	test-op45	tools_right	reader	R	staff: key not settled
 br-bw17/p-002/s00/t14/b11	br-bw17	p-002	0	14	11				F4	?		4	0	test-op45	tools_right	reader	R	staff: key not settled
 br-bw17/p-006/s00/t06/b04	br-bw17	p-006	0	6	4				F4	-5		4	0	test-op45	open			state open
-br-bw17/p-011/s00/t02/b03	br-bw17	p-011	0	2	3				F4	-1		6	0	test-op45	open			state open
+br-bw17/p-011/s00/t02/b03	br-bw17	p-011	0	2	3				F4	-1		4	0	test-op45	open			state open
 br-bw17/p-017/s00/t06/b05	br-bw17	p-017	0	6	5				F4	?		4	0	test-op45	tools_right	reader	R	staff: key not settled
 br-bw17/p-017/s00/t06/b06	br-bw17	p-017	0	6	6				F4	?		4	0	test-op45	corrected	stage3 high	2:36/0.25 2.25:41/0.25 2.5:45/0.25 2.75:48/0.25 3:53/0.25 3.25:57/0.25	staff: key not settled
 br-bw17/p-017/s00/t06/b07	br-bw17	p-017	0	6	7				F4	?		4	0	test-op45	corrected	stage3 high	0:48/0.25 0.25:53/0.25 0.5:57/0.25 0.75:60/0.25 2:60/0.333333 2.33333:65/0.333333 2.66667:69/0.333333	staff: key not settled
@@ -53,8 +53,8 @@ br-bw17/p-031/s00/t17/b07	br-bw17	p-031	0	17	7				F4	?		3	0	test-op45	tools_righ
 br-bw17/p-031/s00/t17/b08	br-bw17	p-031	0	17	8				F4	?		3	0	test-op45	tools_right	reader	R	staff: key not settled
 br-bw17/p-031/s00/t17/b09	br-bw17	p-031	0	17	9				F4	?		3	0	test-op45	tools_right	reader	R	staff: key not settled
 br-bw17/p-032/s00/t05/b06	br-bw17	p-032	0	5	6				F4	-5		3	0	test-op45	misprint			misprint: no label, see misprints/misprints.jsonl
-br-bw17/p-042/s00/t16/b04	br-bw17	p-042	0	16	4				G2	-2		6	0	test-op45	open			state open
-br-bw17/p-042/s00/t16/b05	br-bw17	p-042	0	16	5				G2	-2		6	0	test-op45	open			state open
+br-bw17/p-042/s00/t16/b04	br-bw17	p-042	0	16	4				G2	-2		4	0	test-op45	open			state open
+br-bw17/p-042/s00/t16/b05	br-bw17	p-042	0	16	5				G2	-2		4	0	test-op45	open			state open
 br-bw17/p-043/s00/t03/b04	br-bw17	p-043	0	3	4				G2	0		4	0	test-op45	contradicted			state contradicted
 br-bw17/p-047/s00/t20/b06	br-bw17	p-047	0	20	6				F4	-2		4	0	test-op45	open			state open
 br-bw17/p-047/s00/t20/b07	br-bw17	p-047	0	20	7				F4	-2		4	0	test-op45	open			state open

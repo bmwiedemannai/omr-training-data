@@ -43,6 +43,7 @@ mes-pet/p-050/s00/t00/b05	mes-pet	p-050	0	0	5				G2	0		4	0	train	none			state no
 mes-pet/p-051/s00/t00/b02	mes-pet	p-051	0	0	2				G2	0		4	0	train	open			state open
 mes-pet/p-051/s04/t00/b02	mes-pet	p-051	4	0	2				G2	2		4	0	train	none			odd neighbour: next to a bar space with no or two readings
 mes-pet/p-051/s04/t00/b03	mes-pet	p-051	4	0	3				G2	2		4	0	train	none			odd neighbour: next to a bar space with no or two readings
+mes-pet/p-052/s01/t02/b02	mes-pet	p-052	1	2	2				G2	2		4	0	train	misprint			misprint: no label, see misprints/misprints.jsonl
 mes-pet/p-052/s02/t02/b05	mes-pet	p-052	2	2	5				G2	2		4	0	train	tools_right	reader	R	odd neighbour: next to a bar space with no or two readings
 mes-pet/p-052/s02/t02/b06	mes-pet	p-052	2	2	6				G2	2		4	0	train	none			state none
 mes-pet/p-059/s01/t00/b03	mes-pet	p-059	1	0	3				G2	-2		4	0	train	none			state none
