@@ -164,6 +164,8 @@ ver-esc/p-077/s00/t04/b01	ver-esc	p-077	0	4	1				G2	0		4	0	train	none			odd neig
 ver-esc/p-077/s00/t04/b02	ver-esc	p-077	0	4	2				G2	0		4	0	train	none			odd neighbour: next to a bar space with no or two readings
 ver-esc/p-077/s00/t05/b01	ver-esc	p-077	0	5	1				G2	0		4	0	train	none			odd neighbour: next to a bar space with no or two readings
 ver-esc/p-077/s00/t05/b02	ver-esc	p-077	0	5	2				G2	0		4	0	train	none			odd neighbour: next to a bar space with no or two readings
+ver-esc/p-079/s00/t00/b03	ver-esc	p-079	0	0	3				G2	0		4	0	train	misprint			misprint: no label, see misprints/misprints.jsonl
+ver-esc/p-079/s00/t01/b03	ver-esc	p-079	0	1	3				G2	0		4	0	train	misprint			misprint: no label, see misprints/misprints.jsonl
 ver-esc/p-088/s01/t00/b02	ver-esc	p-088	1	0	2				G2	-1		4	0	train	none			state none
 ver-esc/p-088/s01/t00/b03	ver-esc	p-088	1	0	3				G2	-1		4	0	train	tools_right	reader	0:82/1 1:71/0.5 1.5:72/0.5 2:73/0.5 2.5:72/0.5	odd neighbour: next to a bar space with no or two readings
 ver-esc/p-088/s01/t01/b02	ver-esc	p-088	1	1	2				G2	-1		4	0	train	none			state none
@@ -810,6 +812,7 @@ ver-esc/p-168/s00/t06/b03	ver-esc	p-168	0	6	3				G2	-1		4	0	train	none			state n
 ver-esc/p-168/s00/t06/b04	ver-esc	p-168	0	6	4				G2	-1		4	0	train	tools_right	reader	2:72/2~	odd neighbour: next to a bar space with no or two readings
 ver-esc/p-168/s00/t07/b03	ver-esc	p-168	0	7	3				F4	-1		4	0	train	none			state none
 ver-esc/p-168/s00/t07/b04	ver-esc	p-168	0	7	4				F4	-1		4	0	train	tools_right	reader	2:53/2	odd neighbour: next to a bar space with no or two readings
+ver-esc/p-170/s00/t00/b04	ver-esc	p-170	0	0	4				G2	-1		4	0	train	misprint			misprint: no label, see misprints/misprints.jsonl
 ver-esc/p-171/s02/t00/b03	ver-esc	p-171	2	0	3				G2	0		4	0	train	none			state none
 ver-esc/p-171/s02/t00/b04	ver-esc	p-171	2	0	4				G2	0		4	0	train	tools_right	reader	0:74/1.75 1.75:72/0.25 2:72/1	odd neighbour: next to a bar space with no or two readings
 ver-esc/p-172/s01/t03/b01	ver-esc	p-172	1	3	1				F4	0		4	0	train	none			state none

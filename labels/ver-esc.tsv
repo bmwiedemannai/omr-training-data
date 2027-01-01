@@ -1047,10 +1047,8 @@ ver-esc/p-078/s00/t07/b02	ver-esc	p-078	0	7	2				F4	0		4	0	train	tools_right	rea
 ver-esc/p-078/s00/t07/b03	ver-esc	p-078	0	7	3				F4	0		4	0	train	corrected	reader+judge	0:61/1.875 1.875:60/0.125 2:58/0.875 2.875:55/0.125 3:52/0.875 3.875:49/0.125
 ver-esc/p-079/s00/t00/b01	ver-esc	p-079	0	0	1				G2	0		4	0	train	corrected	reader+judge	0:76/3 3:77/0.875 3.875:79/0.125
 ver-esc/p-079/s00/t00/b02	ver-esc	p-079	0	0	2				G2	0		4	0	train	tools_right	reader	0:78/2
-ver-esc/p-079/s00/t00/b03	ver-esc	p-079	0	0	3				G2	0		4	0	train	corrected	reader+judge	0:78/3 3:79/0.75 3.75:81/0.125
 ver-esc/p-079/s00/t01/b01	ver-esc	p-079	0	1	1				G2	0		4	0	train	corrected	reader+judge	0:70/3 3:68/0.875 3.875:67/0.125
 ver-esc/p-079/s00/t01/b02	ver-esc	p-079	0	1	2				G2	0		4	0	train	tools_right	reader	0:72/2
-ver-esc/p-079/s00/t01/b03	ver-esc	p-079	0	1	3				G2	0		4	0	train	corrected	reader+judge	0:72/3 3:70/0.75 3.75:69/0.125
 ver-esc/p-079/s00/t02/b02	ver-esc	p-079	0	2	2				G2	0		4	0	train	tools_right	reader	0:75/2
 ver-esc/p-079/s00/t02/b03	ver-esc	p-079	0	2	3				G2	0		4	0	train	tools_right	reader	0:81/3 3:74/1
 ver-esc/p-079/s00/t03/b01	ver-esc	p-079	0	3	1				F4	0		4	0	train	corrected	reader+judge	0:61/0.875 0.875:60/0.125 1:61/0.875 1.875:60/0.125 2:61/1 3:60/0.5 3.5:58/0.5
@@ -2122,7 +2120,6 @@ ver-esc/p-169/s00/t07/b02	ver-esc	p-169	0	7	2				F4	-1		4	0	train	tools_right	re
 ver-esc/p-170/s00/t00/b01	ver-esc	p-170	0	0	1				G2	-1		4	0	train	tools_right	reader	3.5:72/0.5
 ver-esc/p-170/s00/t00/b02	ver-esc	p-170	0	0	2				G2	-1		4	0	train	tools_right	reader	0:72/1.5 1.5:72/0.5 2:72/1.5 3.5:72/0.5
 ver-esc/p-170/s00/t00/b03	ver-esc	p-170	0	0	3				G2	-1		4	0	train	tools_right	reader	0:79/4
-ver-esc/p-170/s00/t00/b04	ver-esc	p-170	0	0	4				G2	-1		4	0	train	tools_right	reader	0:81/3 3:79/0.5
 ver-esc/p-170/s00/t00/b05	ver-esc	p-170	0	0	5				G2	-1		4	0	train	tools_right	reader	0:77/2
 ver-esc/p-170/s00/t00/b06	ver-esc	p-170	0	0	6				G2	-1		4	0	train	tools_right	reader	R
 ver-esc/p-170/s00/t00/b07	ver-esc	p-170	0	0	7				G2	-1		4	0	train	tools_right	reader	R

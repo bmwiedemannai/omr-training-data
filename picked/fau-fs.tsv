@@ -140,41 +140,41 @@ fau-fs/p-029/s00/t22/b01	fau-fs	p-029	0	22	1	F4	2	F4	2	4	0	picked-held-out	corre
 fau-fs/p-029/s00/t22/b02	fau-fs	p-029	0	22	2	F4	2	F4	2	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:52/0.5 0.5:50/0.5 1:52/0.5 1.5:54/0.5 2:55/0.5 2.5:52/1 3.5:53/0.5	
 fau-fs/p-029/s00/t22/b03	fau-fs	p-029	0	22	3	F4	2	F4	2	4	0	picked-held-out	tools_right	reader	a	open	same	0:54/1 1:54/1~ 2:54/0.5 2.5:52/0.5 2.5:55/0.5 3:54/0.5 3.5:52/0.5 3.5:55/0.5	
 fau-fs/p-029/s00/t22/b04	fau-fs	p-029	0	22	4	F4	2	F4	2	4	0	picked-held-out	tools_right	reader	a	open	differ	0:50/0.5 0:54/0.5 0.5:47/0.5 0.5:56/0.5 1:47/0.5 1:56/0.5 1.5:50/0.5~ 1.5:54/0.5~ 2:50/1.5 2:54/1.5 3.5:52/0.5 3.5:55/0.5	
-fau-fs/p-032/s00/t21/b01	fau-fs	p-032	0	21	1	G2	2	G2	2	4	0	picked-train	tools_right	reader+judge	a	open	same	0:57/3~ 0:65/0.5 0.5:67/0.5 1:67/0.5 1.5:65/0.5~ 2:65/0.5 2.5:64/0.5	
-fau-fs/p-032/s00/t21/b02	fau-fs	p-032	0	21	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:57/3~ 0:62/0.5 0.5:64/0.5 1:64/0.5 1.5:62/0.5~ 2:62/0.5 2.5:64/0.5	
-fau-fs/p-032/s00/t21/b03	fau-fs	p-032	0	21	3	G2	2	G2	2	4	0	picked-train	tools_right	reader+judge	a	open	same	0:57/3~ 0:65/0.5 0.5:67/0.5 1:67/0.5 1.5:65/0.5~ 2:65/0.5 2.5:64/0.5	
-fau-fs/p-032/s00/t21/b04	fau-fs	p-032	0	21	4	G2	2	G2	2	4	0	picked-train	corrected	reader+judge	a	open		0:57/2 0:62/0.5 0.5:64/0.5 1:64/0.5 1.5:62/0.5~ 2:62/0.5 2:62/1 2.5:64/0.5	
-fau-fs/p-033/s00/t21/b01	fau-fs	p-033	0	21	1	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:54/0.5 0:57/0.5 0.5:53/0.5 0.5:59/0.5 1:53/0.5 1:59/0.5 1.5:54/0.5~ 1.5:57/0.5~ 2:54/0.5 2:57/0.5 2.5:53/0.5 2.5:59/0.5	
-fau-fs/p-033/s00/t21/b02	fau-fs	p-033	0	21	2	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	same	0:52/0.5 0:55/0.5 0.5:50/0.5 0.5:54/0.5~ 1:51/0.5 1:54/0.5 1.5:52/0.5 1.5:55/0.5 2:53/0.5 2:59/0.5 2.5:54/0.5 2.5:57/0.5	
-fau-fs/p-033/s00/t21/b03	fau-fs	p-033	0	21	3	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:49/0.5 0:56/0.5 0.5:45/0.5 0.5:55/0.5 1:45/0.5 1:55/0.5 1.5:49/0.5~ 1.5:56/0.5~ 2:49/0.5 2:56/0.5 2.5:45/0.5 2.5:56/0.5	
-fau-fs/p-033/s00/t21/b04	fau-fs	p-033	0	21	4	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	accepted	same	0:45/2~ 0:54/1~ 1:54/0.5 1.5:55/0.5 2:45/0.5 2:57/0.5 2.5:43/0.5 2.5:59/0.5	
-fau-fs/p-034/s00/t21/b01	fau-fs	p-034	0	21	1	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:62/0.5 0:69/1 0.5:64/0.5 1:60/1 2:59/0.5 2:61/1 2.5:57/0.5	
-fau-fs/p-034/s00/t21/b02	fau-fs	p-034	0	21	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:57/3~ 0:62/0.5 0.5:64/0.5 1:64/0.5 1.5:62/0.5~ 2:62/0.5 2.5:64/0.5	
-fau-fs/p-034/s00/t21/b03	fau-fs	p-034	0	21	3	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:57/3~ 0:65/0.5 0.5:67/0.5 1:67/0.5 1.5:65/0.5~ 2:65/0.5 2.5:64/0.5	
-fau-fs/p-034/s00/t21/b04	fau-fs	p-034	0	21	4	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	differ	0:57/3~ 0:62/0.5 0.5:64/0.5 1:64/0.5 1.5:62/0.5~ 2:62/0.5 2.5:64/0.5	
-fau-fs/p-034/s00/t22/b01	fau-fs	p-034	0	22	1	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	same	0:42/1 0:61/1 1:43/1 1:52/0.5 1.5:54/0.5 2:45/1 2:55/1	
-fau-fs/p-034/s00/t22/b02	fau-fs	p-034	0	22	2	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:50/0.5 0:54/0.5 0.5:49/0.5 0.5:55/0.5 1:49/0.5 1:55/0.5 1.5:50/0.5~ 1.5:54/0.5~ 2:50/0.5 2:54/0.5 2.5:49/0.5 2.5:55/0.5	
-fau-fs/p-034/s00/t22/b03	fau-fs	p-034	0	22	3	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:41/1 0:48/0.5 0:51/0.5 0.5:47/0.5 0.5:50/0.5 1:47/0.5 1:50/0.5 1.5:48/0.5~ 1.5:51/0.5~ 2:45/1 2:48/0.5 2:51/0.5 2.5:49/0.5 2.5:55/0.5	
-fau-fs/p-034/s00/t22/b04	fau-fs	p-034	0	22	4	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	same	0:50/0.5 0:54/0.5 0.5:49/0.5 0.5:55/0.5 1:49/0.5 1:55/0.5 1.5:50/0.5 1.5:54/0.5 2:45/1 2:50/0.5 2:54/0.5 2.5:49/0.5 2.5:55/0.5	
+fau-fs/p-032/s00/t21/b01	fau-fs	p-032	0	21	1	G2	2	G2	2	3	0	picked-train	tools_right	reader+judge	a	open	same	0:57/3~ 0:65/0.5 0.5:67/0.5 1:67/0.5 1.5:65/0.5~ 2:65/0.5 2.5:64/0.5	
+fau-fs/p-032/s00/t21/b02	fau-fs	p-032	0	21	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:57/3~ 0:62/0.5 0.5:64/0.5 1:64/0.5 1.5:62/0.5~ 2:62/0.5 2.5:64/0.5	
+fau-fs/p-032/s00/t21/b03	fau-fs	p-032	0	21	3	G2	2	G2	2	3	0	picked-train	tools_right	reader+judge	a	open	same	0:57/3~ 0:65/0.5 0.5:67/0.5 1:67/0.5 1.5:65/0.5~ 2:65/0.5 2.5:64/0.5	
+fau-fs/p-032/s00/t21/b04	fau-fs	p-032	0	21	4	G2	2	G2	2	3	0	picked-train	corrected	reader+judge	a	open		0:57/2 0:62/0.5 0.5:64/0.5 1:64/0.5 1.5:62/0.5~ 2:62/0.5 2:62/1 2.5:64/0.5	
+fau-fs/p-033/s00/t21/b01	fau-fs	p-033	0	21	1	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:54/0.5 0:57/0.5 0.5:53/0.5 0.5:59/0.5 1:53/0.5 1:59/0.5 1.5:54/0.5~ 1.5:57/0.5~ 2:54/0.5 2:57/0.5 2.5:53/0.5 2.5:59/0.5	
+fau-fs/p-033/s00/t21/b02	fau-fs	p-033	0	21	2	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	same	0:52/0.5 0:55/0.5 0.5:50/0.5 0.5:54/0.5~ 1:51/0.5 1:54/0.5 1.5:52/0.5 1.5:55/0.5 2:53/0.5 2:59/0.5 2.5:54/0.5 2.5:57/0.5	
+fau-fs/p-033/s00/t21/b03	fau-fs	p-033	0	21	3	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:49/0.5 0:56/0.5 0.5:45/0.5 0.5:55/0.5 1:45/0.5 1:55/0.5 1.5:49/0.5~ 1.5:56/0.5~ 2:49/0.5 2:56/0.5 2.5:45/0.5 2.5:56/0.5	
+fau-fs/p-033/s00/t21/b04	fau-fs	p-033	0	21	4	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:45/2~ 0:54/1~ 1:54/0.5 1.5:55/0.5 2:45/0.5 2:57/0.5 2.5:43/0.5 2.5:59/0.5	
+fau-fs/p-034/s00/t21/b01	fau-fs	p-034	0	21	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:62/0.5 0:69/1 0.5:64/0.5 1:60/1 2:59/0.5 2:61/1 2.5:57/0.5	
+fau-fs/p-034/s00/t21/b02	fau-fs	p-034	0	21	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:57/3~ 0:62/0.5 0.5:64/0.5 1:64/0.5 1.5:62/0.5~ 2:62/0.5 2.5:64/0.5	
+fau-fs/p-034/s00/t21/b03	fau-fs	p-034	0	21	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:57/3~ 0:65/0.5 0.5:67/0.5 1:67/0.5 1.5:65/0.5~ 2:65/0.5 2.5:64/0.5	
+fau-fs/p-034/s00/t21/b04	fau-fs	p-034	0	21	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	differ	0:57/3~ 0:62/0.5 0.5:64/0.5 1:64/0.5 1.5:62/0.5~ 2:62/0.5 2.5:64/0.5	
+fau-fs/p-034/s00/t22/b01	fau-fs	p-034	0	22	1	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	same	0:42/1 0:61/1 1:43/1 1:52/0.5 1.5:54/0.5 2:45/1 2:55/1	
+fau-fs/p-034/s00/t22/b02	fau-fs	p-034	0	22	2	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:50/0.5 0:54/0.5 0.5:49/0.5 0.5:55/0.5 1:49/0.5 1:55/0.5 1.5:50/0.5~ 1.5:54/0.5~ 2:50/0.5 2:54/0.5 2.5:49/0.5 2.5:55/0.5	
+fau-fs/p-034/s00/t22/b03	fau-fs	p-034	0	22	3	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:41/1 0:48/0.5 0:51/0.5 0.5:47/0.5 0.5:50/0.5 1:47/0.5 1:50/0.5 1.5:48/0.5~ 1.5:51/0.5~ 2:45/1 2:48/0.5 2:51/0.5 2.5:49/0.5 2.5:55/0.5	
+fau-fs/p-034/s00/t22/b04	fau-fs	p-034	0	22	4	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	same	0:50/0.5 0:54/0.5 0.5:49/0.5 0.5:55/0.5 1:49/0.5 1:55/0.5 1.5:50/0.5 1.5:54/0.5 2:45/1 2:50/0.5 2:54/0.5 2.5:49/0.5 2.5:55/0.5	
 fau-fs/p-036/s00/t21/b01	fau-fs	p-036	0	21	1	G2	2	G2	2	3	1	picked-train	tools_right	reader	a	open	same	0:57/3~ 0:64/0.5 0.5:62/0.5 1:62/1 2:62/1	
 fau-fs/p-036/s00/t21/b02	fau-fs	p-036	0	21	2	G2	2	G2	2	3	1	picked-train	tools_right	reader	a	open	same	0:57/1 0:62/1 1:50/1 1:54/1 1:57/1 2:52/1 2:55/1 2:62/1	
 fau-fs/p-036/s00/t21/b03	fau-fs	p-036	0	21	3	F4	2	G2	2	3	1	picked-train	tools_right	reader	a	open	same	0:54/1 0:57/1 0:61/1 1:55/1 1:59/1 1:62/1 2:57/1 2:67/1	
 fau-fs/p-036/s00/t21/b04	fau-fs	p-036	0	21	4	F4	2	F4	2	3	1	picked-train	tools_right	reader	a	open	differ	0:58/1 0:66/1 1:59/1 1:64/1 2:54/1~ 2:66/1	
 fau-fs/p-036/s00/t21/b05	fau-fs	p-036	0	21	5	F4	2	F4	2	3	1	picked-train	tools_right	reader	a	open	same	0:54/1 0:62/1 1:57/0.5 1:61/1 1.5:56/0.5 2:54/1 2:59/1	
 fau-fs/p-036/s00/t21/b06	fau-fs	p-036	0	21	6	F4	2	F4	2	3	1	picked-train	tools_right	reader	a	open	same	0:52/1 0:57/1 1:57/1.5 1:64/1 2:69/1 2.5:59/0.5	
-fau-fs/p-037/s00/t18/b01	fau-fs	p-037	0	18	1	C4	2	C4	2	4	1	picked-train	tools_right	reader	a	accepted	same	0:61/1.5 1.5:62/0.5 2:64/1~	
-fau-fs/p-037/s00/t18/b02	fau-fs	p-037	0	18	2	C4	2	C4	2	4	1	picked-train	tools_right	reader	a	accepted	same	0:64/0.5 0.5:65/0.5 1:66/0.5 1.5:69/1 2.5:68/0.5	
+fau-fs/p-037/s00/t18/b01	fau-fs	p-037	0	18	1	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	accepted	same	0:61/1.5 1.5:62/0.5 2:64/1~	
+fau-fs/p-037/s00/t18/b02	fau-fs	p-037	0	18	2	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	accepted	same	0:64/0.5 0.5:65/0.5 1:66/0.5 1.5:69/1 2.5:68/0.5	
 fau-fs/p-037/s00/t18/b03	fau-fs	p-037	0	18	3	C4	2	C4	2	4	1	picked-train	tools_right	reader	a	accepted	same	0:61/0.5 0.5:59/0.5 1:57/0.5 1.5:56/0.5 2:54/1	
-fau-fs/p-037/s00/t18/b04	fau-fs	p-037	0	18	4	F4	2	C4	2	4	1	picked-train	tools_right	reader	a	open	same	0:53/0.5 0.5:54/0.5 1:54/0.5 1.5:53/0.5~ 2:53/0.5 2.5:54/0.5	
-fau-fs/p-037/s00/t22/b01	fau-fs	p-037	0	22	1	F4	2	F4	2	4	0	picked-train	corrected	reader+judge	b	open		0:45/2 0:52/1 1:54/1 2:47/1 2:56/1	
-fau-fs/p-037/s00/t22/b02	fau-fs	p-037	0	22	2	F4	2	F4	2	4	0	picked-train	tools_right	reader	b	accepted	same	0:49/1 0:57/2 1:51/1 2:53/1 2:59/1	
+fau-fs/p-037/s00/t18/b04	fau-fs	p-037	0	18	4	F4	2	C4	2	3	1	picked-train	tools_right	reader	a	open	same	0:53/0.5 0.5:54/0.5 1:54/0.5 1.5:53/0.5~ 2:53/0.5 2.5:54/0.5	
+fau-fs/p-037/s00/t22/b01	fau-fs	p-037	0	22	1	F4	2	F4	2	3	0	picked-train	corrected	reader+judge	b	open		0:45/2 0:52/1 1:54/1 2:47/1 2:56/1	
+fau-fs/p-037/s00/t22/b02	fau-fs	p-037	0	22	2	F4	2	F4	2	3	0	picked-train	tools_right	reader	b	accepted	same	0:49/1 0:57/2 1:51/1 2:53/1 2:59/1	
 fau-fs/p-037/s00/t22/b03	fau-fs	p-037	0	22	3	F4	2	F4	2	4	0	picked-train	corrected	reader+judge	b	accepted		0:54/1 0.5:59/0.5 1:51/1 1:57/0.5 1.5:56/0.5 2:44/1 2:54/1	
-fau-fs/p-037/s00/t22/b04	fau-fs	p-037	0	22	4	F4	2	F4	2	4	0	picked-train	tools_right	reader	b	open	differ	0:49/0.5 0:53/0.5 0.5:48/0.5 0.5:54/0.5 1:48/0.5 1:54/0.5 1.5:49/0.5~ 1.5:53/0.5~ 2:49/0.5 2:53/0.5 2.5:48/0.5 2.5:54/0.5	
-fau-fs/p-038/s00/t16/b01	fau-fs	p-038	0	16	1	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	same	0:64/0.5 0.5:66/0.5 1:67/0.5 1.5:61/0.5~ 2:61/0.5 2.5:60/0.5	
-fau-fs/p-038/s00/t16/b02	fau-fs	p-038	0	16	2	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	same	0:61/0.5 0.5:63/0.5 1:63/0.5 1.5:61/0.5~ 2:61/0.5 2.5:63/0.5	
-fau-fs/p-038/s00/t16/b03	fau-fs	p-038	0	16	3	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	same	0:64/0.5 0.5:66/0.5 1:67/0.5 1.5:63/0.5~ 2:63/0.5 2.5:64/0.5	
-fau-fs/p-038/s00/t16/b04	fau-fs	p-038	0	16	4	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	same	0:65/1~ 1:65/0.5	
-fau-fs/p-038/s00/t16/b05	fau-fs	p-038	0	16	5	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	accepted	same	0:53/0.5 0.5:60/0.5 1:59/0.5 1.5:60/0.5 2:65/0.5 2.5:64/0.5	
+fau-fs/p-037/s00/t22/b04	fau-fs	p-037	0	22	4	F4	2	F4	2	3	0	picked-train	tools_right	reader	b	open	differ	0:49/0.5 0:53/0.5 0.5:48/0.5 0.5:54/0.5 1:48/0.5 1:54/0.5 1.5:49/0.5~ 1.5:53/0.5~ 2:49/0.5 2:53/0.5 2.5:48/0.5 2.5:54/0.5	
+fau-fs/p-038/s00/t16/b01	fau-fs	p-038	0	16	1	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/0.5 0.5:66/0.5 1:67/0.5 1.5:61/0.5~ 2:61/0.5 2.5:60/0.5	
+fau-fs/p-038/s00/t16/b02	fau-fs	p-038	0	16	2	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	same	0:61/0.5 0.5:63/0.5 1:63/0.5 1.5:61/0.5~ 2:61/0.5 2.5:63/0.5	
+fau-fs/p-038/s00/t16/b03	fau-fs	p-038	0	16	3	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/0.5 0.5:66/0.5 1:67/0.5 1.5:63/0.5~ 2:63/0.5 2.5:64/0.5	
+fau-fs/p-038/s00/t16/b04	fau-fs	p-038	0	16	4	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	same	0:65/1~ 1:65/0.5	
+fau-fs/p-038/s00/t16/b05	fau-fs	p-038	0	16	5	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:53/0.5 0.5:60/0.5 1:59/0.5 1.5:60/0.5 2:65/0.5 2.5:64/0.5	
 fau-fs/p-041/s00/t21/b01	fau-fs	p-041	0	21	1	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:57/2 0:62/2 3:66/1	
 fau-fs/p-041/s00/t21/b02	fau-fs	p-041	0	21	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	open	differ	0:66/1 0.5:69/0.5 1:62/0.75 1:66/0.75 1.75:61/0.25~ 1.75:64/0.25 2:61/0.5 2:66/1 2.5:59/0.5 3:62/0.5 3:67/0.5 3.5:64/0.5 3.5:69/0.5	
 fau-fs/p-041/s00/t21/b03	fau-fs	p-041	0	21	3	G2	2	G2	2	4	0	picked-train	open		c	open			print doubtful: a flag seems to be missing, the lower voice is an eighth too long
@@ -185,107 +185,107 @@ fau-fs/p-044/s00/t13/b03	fau-fs	p-044	0	13	3	G2	5	G2	5	4	1	picked-held-out	tools
 fau-fs/p-044/s00/t13/b04	fau-fs	p-044	0	13	4	G2	5	G2	5	4	1	picked-held-out	corrected	reader+judge	a	open		0:76/0.5 0.5:75/0.5 1:73/0.5 1.5:71/0.5 2:70/1 2:70/1.5 3:76/1 3.5:71/0.5	
 fau-fs/p-044/s00/t13/b05	fau-fs	p-044	0	13	5	G2	5	G2	5	4	1	picked-held-out	tools_right	reader	a	open	same	0:71/4~ 0:75/4~	
 fau-fs/p-044/s00/t13/b06	fau-fs	p-044	0	13	6	G2	5	G2	5	4	1	picked-held-out	tools_right	reader	a	open	same	0:71/1 0:75/1	
-fau-fs/p-047/s00/t18/b01	fau-fs	p-047	0	18	1	C4	-3	C4	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:55/1~ 0:63/1~ 1:55/0.5 1:63/0.5	
-fau-fs/p-047/s00/t18/b02	fau-fs	p-047	0	18	2	C4	-3	C4	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-fau-fs/p-047/s00/t18/b03	fau-fs	p-047	0	18	3	C4	-3	C4	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:55/3~ 0:63/3~	
-fau-fs/p-047/s00/t18/b04	fau-fs	p-047	0	18	4	C4	-3	C4	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:55/3~ 0:63/3~	
-fau-fs/p-049/s00/t16/b01	fau-fs	p-049	0	16	1	C4	-3	C4	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:63/0.25 0.25:60/0.25 0.5:55/0.25 0.75:51/0.25 1:51/0.25 1.25:56/0.25 1.5:60/0.25 1.75:63/0.25 2:63/0.25 2.25:60/0.25 2.5:58/0.25 2.75:51/0.25	
-fau-fs/p-049/s00/t16/b02	fau-fs	p-049	0	16	2	C4	-3	C4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:51/0.25 0.25:58/0.25 0.5:60/0.25 0.75:63/0.25 1:63/0.25 1.25:60/0.25 1.5:55/0.25 1.75:51/0.25 2:51/0.25 2.25:53/0.25 2.5:60/0.25 2.75:63/0.25	
-fau-fs/p-049/s00/t16/b03	fau-fs	p-049	0	16	3	C4	-3	C4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:63/0.25 0.25:60/0.25 0.5:55/0.25 0.75:51/0.25 1:51/0.25 1.25:56/0.25 1.5:60/0.25 1.75:63/0.25 2:62/0.25 2.25:59/0.25 2.5:55/0.25 2.75:52/0.25	
-fau-fs/p-049/s00/t16/b04	fau-fs	p-049	0	16	4	C4	-3	C4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:53/0.25 0.25:55/0.25 0.5:58/0.25 0.75:62/0.25 1:62/0.25 1.25:58/0.25 1.5:55/0.25 1.75:53/0.25 2:53/0.25 2.25:55/0.25 2.5:58/0.25 2.75:62/0.25	
-fau-fs/p-049/s00/t18/b01	fau-fs	p-049	0	18	1	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:58/1~ 0:66/1~ 1:58/0.5 1:66/0.5	
-fau-fs/p-049/s00/t18/b02	fau-fs	p-049	0	18	2	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-fau-fs/p-049/s00/t18/b03	fau-fs	p-049	0	18	3	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:58/2 0:67/2 2:60/1~ 2:68/1~	
-fau-fs/p-049/s00/t18/b04	fau-fs	p-049	0	18	4	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:60/3 0:68/3	
-fau-fs/p-049/s00/t19/b01	fau-fs	p-049	0	19	1	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:63/1~ 1:63/0.5	
-fau-fs/p-049/s00/t19/b02	fau-fs	p-049	0	19	2	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-fau-fs/p-049/s00/t19/b03	fau-fs	p-049	0	19	3	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:58/1 1:60/1 2:62/1~	
-fau-fs/p-049/s00/t19/b04	fau-fs	p-049	0	19	4	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:62/3	
+fau-fs/p-047/s00/t18/b01	fau-fs	p-047	0	18	1	C4	-3	C4	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:55/1~ 0:63/1~ 1:55/0.5 1:63/0.5	
+fau-fs/p-047/s00/t18/b02	fau-fs	p-047	0	18	2	C4	-3	C4	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+fau-fs/p-047/s00/t18/b03	fau-fs	p-047	0	18	3	C4	-3	C4	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:55/3~ 0:63/3~	
+fau-fs/p-047/s00/t18/b04	fau-fs	p-047	0	18	4	C4	-3	C4	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:55/3~ 0:63/3~	
+fau-fs/p-049/s00/t16/b01	fau-fs	p-049	0	16	1	C4	-3	C4	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:63/0.25 0.25:60/0.25 0.5:55/0.25 0.75:51/0.25 1:51/0.25 1.25:56/0.25 1.5:60/0.25 1.75:63/0.25 2:63/0.25 2.25:60/0.25 2.5:58/0.25 2.75:51/0.25	
+fau-fs/p-049/s00/t16/b02	fau-fs	p-049	0	16	2	C4	-3	C4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:51/0.25 0.25:58/0.25 0.5:60/0.25 0.75:63/0.25 1:63/0.25 1.25:60/0.25 1.5:55/0.25 1.75:51/0.25 2:51/0.25 2.25:53/0.25 2.5:60/0.25 2.75:63/0.25	
+fau-fs/p-049/s00/t16/b03	fau-fs	p-049	0	16	3	C4	-3	C4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:63/0.25 0.25:60/0.25 0.5:55/0.25 0.75:51/0.25 1:51/0.25 1.25:56/0.25 1.5:60/0.25 1.75:63/0.25 2:62/0.25 2.25:59/0.25 2.5:55/0.25 2.75:52/0.25	
+fau-fs/p-049/s00/t16/b04	fau-fs	p-049	0	16	4	C4	-3	C4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:53/0.25 0.25:55/0.25 0.5:58/0.25 0.75:62/0.25 1:62/0.25 1.25:58/0.25 1.5:55/0.25 1.75:53/0.25 2:53/0.25 2.25:55/0.25 2.5:58/0.25 2.75:62/0.25	
+fau-fs/p-049/s00/t18/b01	fau-fs	p-049	0	18	1	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:58/1~ 0:66/1~ 1:58/0.5 1:66/0.5	
+fau-fs/p-049/s00/t18/b02	fau-fs	p-049	0	18	2	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+fau-fs/p-049/s00/t18/b03	fau-fs	p-049	0	18	3	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:58/2 0:67/2 2:60/1~ 2:68/1~	
+fau-fs/p-049/s00/t18/b04	fau-fs	p-049	0	18	4	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:60/3 0:68/3	
+fau-fs/p-049/s00/t19/b01	fau-fs	p-049	0	19	1	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:63/1~ 1:63/0.5	
+fau-fs/p-049/s00/t19/b02	fau-fs	p-049	0	19	2	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+fau-fs/p-049/s00/t19/b03	fau-fs	p-049	0	19	3	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:58/1 1:60/1 2:62/1~	
+fau-fs/p-049/s00/t19/b04	fau-fs	p-049	0	19	4	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:62/3	
 fau-fs/p-051/s03/t00/b01	fau-fs	p-051	3	0	1	G2	0			3	0	picked-train	open		a	open			no clef visible: not read
 fau-fs/p-051/s03/t00/b02	fau-fs	p-051	3	0	2	G2	0			3	0	picked-train	open		a	accepted			no clef visible: not read
 fau-fs/p-051/s03/t00/b03	fau-fs	p-051	3	0	3	G2	0			3	0	picked-train	open		a	accepted			no clef visible: not read
-fau-fs/p-052/s00/t14/b01	fau-fs	p-052	0	14	1	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:70/1	
-fau-fs/p-052/s00/t14/b02	fau-fs	p-052	0	14	2	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-052/s00/t14/b03	fau-fs	p-052	0	14	3	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	c	open	same	0:70/0.5 0:82/0.5 0.5:75/0.5 0.5:87/0.5 1:74/0.5 1:86/0.5 1.5:75/0.5 1.5:87/0.5 2:80/0.5 2:92/0.5 2.5:79/0.5 2.5:91/0.5	
-fau-fs/p-052/s00/t14/b04	fau-fs	p-052	0	14	4	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	c	open	same	0:77/0.5 0:89/0.5 0.5:79/0.5 0.5:91/0.5 1:76/0.5 1:88/0.5 1.5:74/0.5 1.5:86/0.5 2:72/1 2:84/1	
-fau-fs/p-052/s00/t21/b01	fau-fs	p-052	0	21	1	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	b	open	same	0:55/3~ 0:58/2 2:60/1	
-fau-fs/p-052/s00/t21/b02	fau-fs	p-052	0	21	2	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	b	accepted	differ	0:55/3~ 0:60/1 1:58/1 2:56/1	
-fau-fs/p-052/s00/t21/b03	fau-fs	p-052	0	21	3	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:55/3 0:58/3	
-fau-fs/p-052/s00/t21/b04	fau-fs	p-052	0	21	4	F4	-3	F4	-3	4	0	picked-train	open		b	open			disputed: the judge picked another reading than the reader's
-fau-fs/p-053/s00/t13/b03	fau-fs	p-053	0	13	3	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	l	accepted	same	0:58/3	
+fau-fs/p-052/s00/t14/b01	fau-fs	p-052	0	14	1	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	c	accepted	same	0:70/1	
+fau-fs/p-052/s00/t14/b02	fau-fs	p-052	0	14	2	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-052/s00/t14/b03	fau-fs	p-052	0	14	3	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	c	open	same	0:70/0.5 0:82/0.5 0.5:75/0.5 0.5:87/0.5 1:74/0.5 1:86/0.5 1.5:75/0.5 1.5:87/0.5 2:80/0.5 2:92/0.5 2.5:79/0.5 2.5:91/0.5	
+fau-fs/p-052/s00/t14/b04	fau-fs	p-052	0	14	4	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	c	open	same	0:77/0.5 0:89/0.5 0.5:79/0.5 0.5:91/0.5 1:76/0.5 1:88/0.5 1.5:74/0.5 1.5:86/0.5 2:72/1 2:84/1	
+fau-fs/p-052/s00/t21/b01	fau-fs	p-052	0	21	1	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	b	open	same	0:55/3~ 0:58/2 2:60/1	
+fau-fs/p-052/s00/t21/b02	fau-fs	p-052	0	21	2	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	b	accepted	differ	0:55/3~ 0:60/1 1:58/1 2:56/1	
+fau-fs/p-052/s00/t21/b03	fau-fs	p-052	0	21	3	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:55/3 0:58/3	
+fau-fs/p-052/s00/t21/b04	fau-fs	p-052	0	21	4	F4	-3	F4	-3	3	0	picked-train	open		b	open			disputed: the judge picked another reading than the reader's
+fau-fs/p-053/s00/t13/b03	fau-fs	p-053	0	13	3	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	l	accepted	same	0:58/3	
 fau-fs/p-053/s00/t13/b04	fau-fs	p-053	0	13	4	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	l	accepted	same	0:58/3	
-fau-fs/p-053/s00/t16/b01	fau-fs	p-053	0	16	1	C3	-3	C3	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:55/0.25 0.25:58/0.25 0.5:63/0.25 0.75:67/0.25 1:67/0.25 1.25:63/0.25 1.5:58/0.25 1.75:55/0.25 2:55/0.25 2.25:60/0.25 2.5:63/0.25 2.75:67/0.25	
-fau-fs/p-053/s00/t16/b02	fau-fs	p-053	0	16	2	C3	-3	C3	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:67/0.25 0.25:63/0.25 0.5:60/0.25 0.75:55/0.25 1:55/0.25 1.25:58/0.25 1.5:62/0.25 1.75:67/0.25 2:67/0.25 2.25:60/0.25 2.5:56/0.25 2.75:55/0.25	
-fau-fs/p-053/s00/t16/b03	fau-fs	p-053	0	16	3	C3	-3	C3	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:55/0.25 0.25:58/0.25 0.5:63/0.25 0.75:67/0.25 1:67/0.25 1.25:63/0.25 1.5:58/0.25 1.75:55/0.25 2:55/0.25 2.25:58/0.25 2.5:63/0.25 2.75:67/0.25	
+fau-fs/p-053/s00/t16/b01	fau-fs	p-053	0	16	1	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	c	accepted	same	0:55/0.25 0.25:58/0.25 0.5:63/0.25 0.75:67/0.25 1:67/0.25 1.25:63/0.25 1.5:58/0.25 1.75:55/0.25 2:55/0.25 2.25:60/0.25 2.5:63/0.25 2.75:67/0.25	
+fau-fs/p-053/s00/t16/b02	fau-fs	p-053	0	16	2	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	c	accepted	same	0:67/0.25 0.25:63/0.25 0.5:60/0.25 0.75:55/0.25 1:55/0.25 1.25:58/0.25 1.5:62/0.25 1.75:67/0.25 2:67/0.25 2.25:60/0.25 2.5:56/0.25 2.75:55/0.25	
+fau-fs/p-053/s00/t16/b03	fau-fs	p-053	0	16	3	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	c	accepted	same	0:55/0.25 0.25:58/0.25 0.5:63/0.25 0.75:67/0.25 1:67/0.25 1.25:63/0.25 1.5:58/0.25 1.75:55/0.25 2:55/0.25 2.25:58/0.25 2.5:63/0.25 2.75:67/0.25	
 fau-fs/p-053/s00/t16/b04	fau-fs	p-053	0	16	4	C3	-3	C3	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:70/0.25 0.25:64/0.25 0.5:60/0.25 0.75:58/0.25 1:58/0.25 1.25:60/0.25 1.5:64/0.25 1.75:70/0.25 2:70/0.25 2.25:64/0.25 2.5:60/0.25 2.75:58/0.25	
-fau-fs/p-053/s00/t17/b01	fau-fs	p-053	0	17	1	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	c	open	differ	0:55/1~ 0:63/1~ 1:55/0.5 1:63/0.5	
-fau-fs/p-053/s00/t17/b02	fau-fs	p-053	0	17	2	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-053/s00/t17/b03	fau-fs	p-053	0	17	3	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	c	open	differ	0:55/3~ 0:63/3	
+fau-fs/p-053/s00/t17/b01	fau-fs	p-053	0	17	1	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	c	open	differ	0:55/1~ 0:63/1~ 1:55/0.5 1:63/0.5	
+fau-fs/p-053/s00/t17/b02	fau-fs	p-053	0	17	2	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-053/s00/t17/b03	fau-fs	p-053	0	17	3	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	c	open	differ	0:55/3~ 0:63/3	
 fau-fs/p-053/s00/t17/b04	fau-fs	p-053	0	17	4	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:55/3 0:64/3	
-fau-fs/p-054/s00/t09/b01	fau-fs	p-054	0	9	1	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	same	0.5:61/0.25 0.75:65/0.25 1.5:61/0.25 1.75:65/0.25 2.5:61/0.25 2.75:65/0.25	
-fau-fs/p-054/s00/t09/b02	fau-fs	p-054	0	9	2	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	same	0.5:61/0.25 0.75:65/0.25 1.5:61/0.25 1.75:65/0.25 2.5:61/0.25 2.75:65/0.25	
-fau-fs/p-054/s00/t09/b03	fau-fs	p-054	0	9	3	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	same	0.5:61/0.25 0.75:65/0.25 1.5:61/0.25 1.75:65/0.25 2.25:60/0.25 2.5:63/0.25 2.75:66/0.25	
-fau-fs/p-054/s00/t09/b04	fau-fs	p-054	0	9	4	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	same	0.5:62/0.25 0.75:65/0.25 1.5:62/0.25 1.75:67/0.25 2.5:62/0.25 2.75:68/0.25	
-fau-fs/p-054/s00/t18/b01	fau-fs	p-054	0	18	1	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:58/3~ 0:65/3~	
-fau-fs/p-054/s00/t18/b02	fau-fs	p-054	0	18	2	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	accepted	same	0:58/3 0:65/3~	
-fau-fs/p-054/s00/t18/b03	fau-fs	p-054	0	18	3	C4	-3	C4	-3	4	0	picked-train	corrected	reader+judge	a	open		0:61/2 0:65/2 2:63/1 2:66/1	
-fau-fs/p-054/s00/t18/b04	fau-fs	p-054	0	18	4	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	open	same	0:62/3 0:65/1 1:67/1 2:68/1	
-fau-fs/p-055/s00/t09/b01	fau-fs	p-055	0	9	1	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.25 0.25:60/0.25 0.5:67/0.25 0.75:70/0.25 1:58/0.25 1.25:60/0.25 1.5:67/0.25 1.75:70/0.25 2:58/0.25 2.25:62/0.25 2.5:68/0.25 2.75:70/0.25	
-fau-fs/p-055/s00/t09/b02	fau-fs	p-055	0	9	2	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.25 0.25:63/0.25 0.5:67/0.25 0.75:70/0.25 1:58/0.25 1.25:63/0.25 1.5:67/0.25 1.75:70/0.25 2:60/0.25 2.25:63/0.25 2.5:67/0.25 2.75:72/0.25	
-fau-fs/p-055/s00/t09/b03	fau-fs	p-055	0	9	3	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.25 0.25:63/0.25 0.5:68/0.25 0.75:70/0.25 1:58/0.25 1.25:63/0.25 1.5:68/0.25 1.75:70/0.25 2:58/0.25 2.25:62/0.25 2.5:68/0.25 2.75:70/0.25	
-fau-fs/p-055/s00/t09/b04	fau-fs	p-055	0	9	4	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.5 0:63/0.5 0:67/0.5 0:70/0.5 1:58/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
-fau-fs/p-055/s00/t17/b01	fau-fs	p-055	0	17	1	C3	-3	C3	-3	4	0	picked-train	tools_right	reader	a	open	same	0:58/0.25 0.25:60/0.25 0.5:67/0.25 0.75:70/0.25 1:70/0.25 1.25:67/0.25 1.5:60/0.25 1.75:58/0.25 2:58/0.25 2.25:62/0.25 2.5:68/0.25 2.75:70/0.25	
-fau-fs/p-055/s00/t17/b02	fau-fs	p-055	0	17	2	C3	-3	C3	-3	4	0	picked-train	tools_right	reader	a	accepted	same	0:70/0.25 0.25:67/0.25 0.5:63/0.25 0.75:58/0.25 1:58/0.25 1.25:62/0.25 1.5:67/0.25 1.75:70/0.25 2:72/0.25 2.25:67/0.25 2.5:63/0.25 2.75:60/0.25	
-fau-fs/p-055/s00/t17/b03	fau-fs	p-055	0	17	3	C3	-3	C3	-3	4	0	picked-train	tools_right	reader	a	open	same	0:58/0.25 0.25:63/0.25 0.5:68/0.25 0.75:70/0.25 1:70/0.25 1.25:68/0.25 1.5:63/0.25 1.75:58/0.25 2:58/0.25 2.25:62/0.25 2.5:68/0.25 2.75:70/0.25	
-fau-fs/p-055/s00/t17/b04	fau-fs	p-055	0	17	4	C3	-3	C3	-3	4	0	picked-train	tools_right	reader	a	open	same	0:70/0.5 1:55/0.5 1:67/0.5 2:58/0.5 2:70/0.5	
-fau-fs/p-055/s00/t20/b01	fau-fs	p-055	0	20	1	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:40/2 0:52/2 2:41/1 2:53/1	
-fau-fs/p-055/s00/t20/b02	fau-fs	p-055	0	20	2	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:43/2 0:55/2 2:44/1 2:56/1	
-fau-fs/p-055/s00/t20/b03	fau-fs	p-055	0	20	3	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:46/3 0:58/3	
-fau-fs/p-055/s00/t20/b04	fau-fs	p-055	0	20	4	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:51/0.5 1:51/0.5 2:55/0.5	
-fau-fs/p-056/s00/t03/b01	fau-fs	p-056	0	3	1	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	open	same	0:70/0.5 0.5:70/0.5 1:77/1 2:70/1~	
-fau-fs/p-056/s00/t03/b02	fau-fs	p-056	0	3	2	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	open	differ	0:70/3~	
-fau-fs/p-056/s00/t03/b03	fau-fs	p-056	0	3	3	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	accepted	same	0:70/1	
-fau-fs/p-056/s00/t03/b04	fau-fs	p-056	0	3	4	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	open	differ	2:70/1~	
-fau-fs/p-056/s00/t09/b01	fau-fs	p-056	0	9	1	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:63/1 0:68/1 0:72/1 0:75/1 1:67/1 1:70/1 1:74/1 2:63/1 2:68/1 2:72/1	
-fau-fs/p-056/s00/t09/b02	fau-fs	p-056	0	9	2	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	1:58/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
-fau-fs/p-056/s00/t09/b03	fau-fs	p-056	0	9	3	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	open	same	0:63/1 0:68/1 0:72/1 0:75/1 1:67/1 1:70/1 1:74/1 2:63/1 2:68/1 2:72/1	
-fau-fs/p-056/s00/t09/b04	fau-fs	p-056	0	9	4	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	1:60/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
-fau-fs/p-057/s00/t09/b01	fau-fs	p-057	0	9	1	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	0:63/1 0:68/1 0:72/1 0:75/1 1:67/1 1:70/1 1:74/1 2:63/1 2:68/1 2:72/1	
-fau-fs/p-057/s00/t09/b02	fau-fs	p-057	0	9	2	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	1:58/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
-fau-fs/p-057/s00/t09/b03	fau-fs	p-057	0	9	3	G2	-3	G2	-3	4	0	picked-train	tools_right	reader+judge	b	open	same	0:63/1 0:68/1 0:72/1 0:75/1 1:67/1 1:70/1 1:74/1 2:63/1 2:68/1 2:72/1	
-fau-fs/p-057/s00/t09/b04	fau-fs	p-057	0	9	4	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	b	accepted	same	1:58/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
-fau-fs/p-057/s00/t14/b01	fau-fs	p-057	0	14	1	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:56/1 1:58/1 2:60/1	
-fau-fs/p-057/s00/t14/b02	fau-fs	p-057	0	14	2	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:63/3	
-fau-fs/p-057/s00/t14/b03	fau-fs	p-057	0	14	3	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	c	open	same	0:63/1~ 1:63/0.5	
-fau-fs/p-057/s00/t14/b04	fau-fs	p-057	0	14	4	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-058/s00/t09/b01	fau-fs	p-058	0	9	1	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	c	accepted	same	0:53/1 0:56/1 0:60/1 1:55/1 1:58/1 1:62/1 2:51/1 2:56/1 2:60/1	
-fau-fs/p-058/s00/t09/b02	fau-fs	p-058	0	9	2	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	c	open	same	0:55/0.25 0.25:58/0.25 1:55/0.25 1.25:58/0.25 2:55/0.25 2.25:58/0.25	
-fau-fs/p-058/s00/t09/b03	fau-fs	p-058	0	9	3	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	c	open	same	0:55/0.25 0.25:58/0.25 1:55/0.25 1.25:58/0.25 2:55/0.25 2.25:58/0.25	
-fau-fs/p-058/s00/t09/b04	fau-fs	p-058	0	9	4	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	c	open	same	0:55/0.25 0.25:58/0.25 1:55/0.25 1.25:58/0.25 2:55/0.25 2.25:56/0.25	
-fau-fs/p-058/s00/t17/b01	fau-fs	p-058	0	17	1	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	accepted	same	0:53/1 0:63/1 1:55/1 1:63/1 2:56/1 2:63/1	
-fau-fs/p-058/s00/t17/b02	fau-fs	p-058	0	17	2	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
-fau-fs/p-058/s00/t17/b03	fau-fs	p-058	0	17	3	C4	-3	C4	-3	4	0	picked-train	corrected	reader+judge	a	open		0:51/3~ 0:58/3~	
-fau-fs/p-058/s00/t17/b04	fau-fs	p-058	0	17	4	C4	-3	C4	-3	4	0	picked-train	corrected	reader+judge	a	open		0:51/3~ 0:58/3~	
-fau-fs/p-058/s00/t21/b01	fau-fs	p-058	0	21	1	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	a	open	same	0:41/0.5 0:51/0.5 0:53/0.5 1:43/0.5 1:51/0.5 1:55/0.5 2:44/0.5 2:51/0.5 2:56/0.5	
-fau-fs/p-058/s00/t21/b02	fau-fs	p-058	0	21	2	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:39/3~ 0:46/3~ 0:55/3~ 0:58/3~	
-fau-fs/p-058/s00/t21/b03	fau-fs	p-058	0	21	3	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:39/3~ 0:46/3~ 0:55/3~ 0:58/3~	
-fau-fs/p-058/s00/t21/b04	fau-fs	p-058	0	21	4	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:39/3~ 0:46/3~ 0:55/3~ 0:58/3~	
-fau-fs/p-059/s00/t09/b01	fau-fs	p-059	0	9	1	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	same	0.5:63/0.25 0.75:67/0.25 1.5:63/0.25 1.75:67/0.25 2.5:63/0.25 2.75:67/0.25	
-fau-fs/p-059/s00/t09/b02	fau-fs	p-059	0	9	2	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	same	0.5:63/0.25 0.75:67/0.25 1.5:63/0.25 1.75:67/0.25 2.5:63/0.25 2.75:67/0.25	
-fau-fs/p-059/s00/t09/b03	fau-fs	p-059	0	9	3	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	same	0.5:63/0.25 0.75:67/0.25 1.5:63/0.25 1.75:67/0.25 2.5:63/0.25 2.75:65/0.25	
-fau-fs/p-059/s00/t09/b04	fau-fs	p-059	0	9	4	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	same	0.5:63/0.25 0.75:67/0.25 1.5:63/0.25 1.75:67/0.25 2.5:63/0.25 2.75:65/0.25	
-fau-fs/p-059/s00/t18/b01	fau-fs	p-059	0	18	1	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
-fau-fs/p-059/s00/t18/b02	fau-fs	p-059	0	18	2	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
-fau-fs/p-059/s00/t18/b03	fau-fs	p-059	0	18	3	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
-fau-fs/p-059/s00/t18/b04	fau-fs	p-059	0	18	4	C4	-3	C4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
-fau-fs/p-059/s00/t19/b01	fau-fs	p-059	0	19	1	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:46/3~ 0:55/3~	
-fau-fs/p-059/s00/t19/b02	fau-fs	p-059	0	19	2	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:46/3~ 0:55/3~	
-fau-fs/p-059/s00/t19/b03	fau-fs	p-059	0	19	3	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:46/2~ 0:55/2 2:46/1~ 2:56/1	
-fau-fs/p-059/s00/t19/b04	fau-fs	p-059	0	19	4	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:46/2~ 0:55/2 2:46/1 2:56/1	
-fau-fs/p-060/s00/t21/b01	fau-fs	p-060	0	21	1	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:63/2~ 0:67/2 2:63/1~ 2:65/1	
-fau-fs/p-060/s00/t21/b02	fau-fs	p-060	0	21	2	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:63/3~ 0:67/3~	
-fau-fs/p-060/s00/t21/b03	fau-fs	p-060	0	21	3	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	open	differ	0:63/3~ 0:67/3~	
-fau-fs/p-060/s00/t21/b04	fau-fs	p-060	0	21	4	G2	-3	G2	-3	4	0	picked-train	tools_right	reader	a	accepted	same	0:63/3 0:67/3	
+fau-fs/p-054/s00/t09/b01	fau-fs	p-054	0	9	1	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	same	0.5:61/0.25 0.75:65/0.25 1.5:61/0.25 1.75:65/0.25 2.5:61/0.25 2.75:65/0.25	
+fau-fs/p-054/s00/t09/b02	fau-fs	p-054	0	9	2	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	same	0.5:61/0.25 0.75:65/0.25 1.5:61/0.25 1.75:65/0.25 2.5:61/0.25 2.75:65/0.25	
+fau-fs/p-054/s00/t09/b03	fau-fs	p-054	0	9	3	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	same	0.5:61/0.25 0.75:65/0.25 1.5:61/0.25 1.75:65/0.25 2.25:60/0.25 2.5:63/0.25 2.75:66/0.25	
+fau-fs/p-054/s00/t09/b04	fau-fs	p-054	0	9	4	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	same	0.5:62/0.25 0.75:65/0.25 1.5:62/0.25 1.75:67/0.25 2.5:62/0.25 2.75:68/0.25	
+fau-fs/p-054/s00/t18/b01	fau-fs	p-054	0	18	1	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:58/3~ 0:65/3~	
+fau-fs/p-054/s00/t18/b02	fau-fs	p-054	0	18	2	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	accepted	same	0:58/3 0:65/3~	
+fau-fs/p-054/s00/t18/b03	fau-fs	p-054	0	18	3	C4	-3	C4	-3	3	0	picked-train	corrected	reader+judge	a	open		0:61/2 0:65/2 2:63/1 2:66/1	
+fau-fs/p-054/s00/t18/b04	fau-fs	p-054	0	18	4	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	open	same	0:62/3 0:65/1 1:67/1 2:68/1	
+fau-fs/p-055/s00/t09/b01	fau-fs	p-055	0	9	1	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.25 0.25:60/0.25 0.5:67/0.25 0.75:70/0.25 1:58/0.25 1.25:60/0.25 1.5:67/0.25 1.75:70/0.25 2:58/0.25 2.25:62/0.25 2.5:68/0.25 2.75:70/0.25	
+fau-fs/p-055/s00/t09/b02	fau-fs	p-055	0	9	2	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.25 0.25:63/0.25 0.5:67/0.25 0.75:70/0.25 1:58/0.25 1.25:63/0.25 1.5:67/0.25 1.75:70/0.25 2:60/0.25 2.25:63/0.25 2.5:67/0.25 2.75:72/0.25	
+fau-fs/p-055/s00/t09/b03	fau-fs	p-055	0	9	3	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.25 0.25:63/0.25 0.5:68/0.25 0.75:70/0.25 1:58/0.25 1.25:63/0.25 1.5:68/0.25 1.75:70/0.25 2:58/0.25 2.25:62/0.25 2.5:68/0.25 2.75:70/0.25	
+fau-fs/p-055/s00/t09/b04	fau-fs	p-055	0	9	4	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.5 0:63/0.5 0:67/0.5 0:70/0.5 1:58/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
+fau-fs/p-055/s00/t17/b01	fau-fs	p-055	0	17	1	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	open	same	0:58/0.25 0.25:60/0.25 0.5:67/0.25 0.75:70/0.25 1:70/0.25 1.25:67/0.25 1.5:60/0.25 1.75:58/0.25 2:58/0.25 2.25:62/0.25 2.5:68/0.25 2.75:70/0.25	
+fau-fs/p-055/s00/t17/b02	fau-fs	p-055	0	17	2	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	accepted	same	0:70/0.25 0.25:67/0.25 0.5:63/0.25 0.75:58/0.25 1:58/0.25 1.25:62/0.25 1.5:67/0.25 1.75:70/0.25 2:72/0.25 2.25:67/0.25 2.5:63/0.25 2.75:60/0.25	
+fau-fs/p-055/s00/t17/b03	fau-fs	p-055	0	17	3	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	open	same	0:58/0.25 0.25:63/0.25 0.5:68/0.25 0.75:70/0.25 1:70/0.25 1.25:68/0.25 1.5:63/0.25 1.75:58/0.25 2:58/0.25 2.25:62/0.25 2.5:68/0.25 2.75:70/0.25	
+fau-fs/p-055/s00/t17/b04	fau-fs	p-055	0	17	4	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	open	same	0:70/0.5 1:55/0.5 1:67/0.5 2:58/0.5 2:70/0.5	
+fau-fs/p-055/s00/t20/b01	fau-fs	p-055	0	20	1	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:40/2 0:52/2 2:41/1 2:53/1	
+fau-fs/p-055/s00/t20/b02	fau-fs	p-055	0	20	2	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:43/2 0:55/2 2:44/1 2:56/1	
+fau-fs/p-055/s00/t20/b03	fau-fs	p-055	0	20	3	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:46/3 0:58/3	
+fau-fs/p-055/s00/t20/b04	fau-fs	p-055	0	20	4	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:51/0.5 1:51/0.5 2:55/0.5	
+fau-fs/p-056/s00/t03/b01	fau-fs	p-056	0	3	1	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	open	same	0:70/0.5 0.5:70/0.5 1:77/1 2:70/1~	
+fau-fs/p-056/s00/t03/b02	fau-fs	p-056	0	3	2	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	open	differ	0:70/3~	
+fau-fs/p-056/s00/t03/b03	fau-fs	p-056	0	3	3	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	accepted	same	0:70/1	
+fau-fs/p-056/s00/t03/b04	fau-fs	p-056	0	3	4	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	open	differ	2:70/1~	
+fau-fs/p-056/s00/t09/b01	fau-fs	p-056	0	9	1	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:63/1 0:68/1 0:72/1 0:75/1 1:67/1 1:70/1 1:74/1 2:63/1 2:68/1 2:72/1	
+fau-fs/p-056/s00/t09/b02	fau-fs	p-056	0	9	2	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	1:58/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
+fau-fs/p-056/s00/t09/b03	fau-fs	p-056	0	9	3	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	open	same	0:63/1 0:68/1 0:72/1 0:75/1 1:67/1 1:70/1 1:74/1 2:63/1 2:68/1 2:72/1	
+fau-fs/p-056/s00/t09/b04	fau-fs	p-056	0	9	4	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	1:60/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
+fau-fs/p-057/s00/t09/b01	fau-fs	p-057	0	9	1	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	0:63/1 0:68/1 0:72/1 0:75/1 1:67/1 1:70/1 1:74/1 2:63/1 2:68/1 2:72/1	
+fau-fs/p-057/s00/t09/b02	fau-fs	p-057	0	9	2	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	1:58/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
+fau-fs/p-057/s00/t09/b03	fau-fs	p-057	0	9	3	G2	-3	G2	-3	3	0	picked-train	tools_right	reader+judge	b	open	same	0:63/1 0:68/1 0:72/1 0:75/1 1:67/1 1:70/1 1:74/1 2:63/1 2:68/1 2:72/1	
+fau-fs/p-057/s00/t09/b04	fau-fs	p-057	0	9	4	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	b	accepted	same	1:58/1 1:63/1 1:67/1 2:63/1 2:67/1 2:70/1	
+fau-fs/p-057/s00/t14/b01	fau-fs	p-057	0	14	1	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	c	accepted	same	0:56/1 1:58/1 2:60/1	
+fau-fs/p-057/s00/t14/b02	fau-fs	p-057	0	14	2	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	c	accepted	same	0:63/3	
+fau-fs/p-057/s00/t14/b03	fau-fs	p-057	0	14	3	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	c	open	same	0:63/1~ 1:63/0.5	
+fau-fs/p-057/s00/t14/b04	fau-fs	p-057	0	14	4	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-058/s00/t09/b01	fau-fs	p-058	0	9	1	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	c	accepted	same	0:53/1 0:56/1 0:60/1 1:55/1 1:58/1 1:62/1 2:51/1 2:56/1 2:60/1	
+fau-fs/p-058/s00/t09/b02	fau-fs	p-058	0	9	2	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	c	open	same	0:55/0.25 0.25:58/0.25 1:55/0.25 1.25:58/0.25 2:55/0.25 2.25:58/0.25	
+fau-fs/p-058/s00/t09/b03	fau-fs	p-058	0	9	3	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	c	open	same	0:55/0.25 0.25:58/0.25 1:55/0.25 1.25:58/0.25 2:55/0.25 2.25:58/0.25	
+fau-fs/p-058/s00/t09/b04	fau-fs	p-058	0	9	4	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	c	open	same	0:55/0.25 0.25:58/0.25 1:55/0.25 1.25:58/0.25 2:55/0.25 2.25:56/0.25	
+fau-fs/p-058/s00/t17/b01	fau-fs	p-058	0	17	1	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	accepted	same	0:53/1 0:63/1 1:55/1 1:63/1 2:56/1 2:63/1	
+fau-fs/p-058/s00/t17/b02	fau-fs	p-058	0	17	2	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
+fau-fs/p-058/s00/t17/b03	fau-fs	p-058	0	17	3	C4	-3	C4	-3	3	0	picked-train	corrected	reader+judge	a	open		0:51/3~ 0:58/3~	
+fau-fs/p-058/s00/t17/b04	fau-fs	p-058	0	17	4	C4	-3	C4	-3	3	0	picked-train	corrected	reader+judge	a	open		0:51/3~ 0:58/3~	
+fau-fs/p-058/s00/t21/b01	fau-fs	p-058	0	21	1	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	a	open	same	0:41/0.5 0:51/0.5 0:53/0.5 1:43/0.5 1:51/0.5 1:55/0.5 2:44/0.5 2:51/0.5 2:56/0.5	
+fau-fs/p-058/s00/t21/b02	fau-fs	p-058	0	21	2	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:39/3~ 0:46/3~ 0:55/3~ 0:58/3~	
+fau-fs/p-058/s00/t21/b03	fau-fs	p-058	0	21	3	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:39/3~ 0:46/3~ 0:55/3~ 0:58/3~	
+fau-fs/p-058/s00/t21/b04	fau-fs	p-058	0	21	4	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:39/3~ 0:46/3~ 0:55/3~ 0:58/3~	
+fau-fs/p-059/s00/t09/b01	fau-fs	p-059	0	9	1	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	same	0.5:63/0.25 0.75:67/0.25 1.5:63/0.25 1.75:67/0.25 2.5:63/0.25 2.75:67/0.25	
+fau-fs/p-059/s00/t09/b02	fau-fs	p-059	0	9	2	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	same	0.5:63/0.25 0.75:67/0.25 1.5:63/0.25 1.75:67/0.25 2.5:63/0.25 2.75:67/0.25	
+fau-fs/p-059/s00/t09/b03	fau-fs	p-059	0	9	3	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	same	0.5:63/0.25 0.75:67/0.25 1.5:63/0.25 1.75:67/0.25 2.5:63/0.25 2.75:65/0.25	
+fau-fs/p-059/s00/t09/b04	fau-fs	p-059	0	9	4	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	same	0.5:63/0.25 0.75:67/0.25 1.5:63/0.25 1.75:67/0.25 2.5:63/0.25 2.75:65/0.25	
+fau-fs/p-059/s00/t18/b01	fau-fs	p-059	0	18	1	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
+fau-fs/p-059/s00/t18/b02	fau-fs	p-059	0	18	2	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
+fau-fs/p-059/s00/t18/b03	fau-fs	p-059	0	18	3	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
+fau-fs/p-059/s00/t18/b04	fau-fs	p-059	0	18	4	C4	-3	C4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:51/3~ 0:58/3~	
+fau-fs/p-059/s00/t19/b01	fau-fs	p-059	0	19	1	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:46/3~ 0:55/3~	
+fau-fs/p-059/s00/t19/b02	fau-fs	p-059	0	19	2	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:46/3~ 0:55/3~	
+fau-fs/p-059/s00/t19/b03	fau-fs	p-059	0	19	3	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:46/2~ 0:55/2 2:46/1~ 2:56/1	
+fau-fs/p-059/s00/t19/b04	fau-fs	p-059	0	19	4	F4	-3	F4	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:46/2~ 0:55/2 2:46/1 2:56/1	
+fau-fs/p-060/s00/t21/b01	fau-fs	p-060	0	21	1	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:63/2~ 0:67/2 2:63/1~ 2:65/1	
+fau-fs/p-060/s00/t21/b02	fau-fs	p-060	0	21	2	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:63/3~ 0:67/3~	
+fau-fs/p-060/s00/t21/b03	fau-fs	p-060	0	21	3	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	open	differ	0:63/3~ 0:67/3~	
+fau-fs/p-060/s00/t21/b04	fau-fs	p-060	0	21	4	G2	-3	G2	-3	3	0	picked-train	tools_right	reader	a	accepted	same	0:63/3 0:67/3	
 fau-fs/p-063/s00/t18/b01	fau-fs	p-063	0	18	1	C3	-2	C3	-2	4	0	picked-train	tools_right	reader	c	accepted	same	0:53/0.5 0:65/0.5 0.5:57/0.5 0.5:69/0.5 1:53/0.5 1:65/0.5 1.5:51/0.5 1.5:63/0.5 2:53/0.5 2:65/0.5 2.5:57/0.5 2.5:69/0.5 3:53/0.5 3:65/0.5 3.5:51/0.5 3.5:63/0.5	
 fau-fs/p-063/s00/t18/b02	fau-fs	p-063	0	18	2	C3	-2	C3	-2	4	0	picked-train	tools_right	reader	c	accepted	same	0:53/4 0:57/4 0:65/4	
 fau-fs/p-063/s00/t18/b03	fau-fs	p-063	0	18	3	C3	-2	C3	-2	4	0	picked-train	tools_right	reader	c	accepted	same	R	
@@ -307,81 +307,81 @@ fau-fs/p-069/s00/t22/b01	fau-fs	p-069	0	22	1	F4	-2	F4	-2	4	0	picked-train	tools_
 fau-fs/p-069/s00/t22/b02	fau-fs	p-069	0	22	2	F4	-2	F4	-2	4	0	picked-train	tools_right	reader	b	accepted	same	0:41/2 0:50/0.5 0.5:53/0.5 1:50/0.5 1.5:48/0.5 2:46/2 2:50/0.5 2.5:53/0.5 3:50/0.5 3.5:51/0.5	
 fau-fs/p-069/s00/t22/b03	fau-fs	p-069	0	22	3	F4	-2	F4	-2	4	0	picked-train	tools_right	reader	b	accepted	same	0:50/0.5 0:53/1.5 0.5:53/0.5 1:50/0.5 1.5:48/0.5 1.5:51/0.5 2:50/0.5 2:53/1.5 2.5:53/0.5 3:50/0.5 3.5:48/0.5 3.5:51/0.5	
 fau-fs/p-069/s00/t22/b04	fau-fs	p-069	0	22	4	F4	-2	F4	-2	4	0	picked-train	tools_right	reader	b	accepted	same	0:50/0.5 0:53/1.5 0.5:53/0.5 1:50/0.5 1.5:48/0.5 1.5:51/0.5 2:46/2 2:53/2	
-fau-fs/p-071/s00/t18/b01	fau-fs	p-071	0	18	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	open	same	0:60/1 0:69/1 1:55/1 1:64/1~ 2:57/1 2:64/1	
-fau-fs/p-071/s00/t18/b02	fau-fs	p-071	0	18	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:53/1 0:65/1 1:60/1 2:58/1	
-fau-fs/p-071/s00/t18/b03	fau-fs	p-071	0	18	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:57/0.5 0.5:53/0.5 1:57/0.5 1.5:60/0.5 2:58/1	
-fau-fs/p-071/s00/t18/b04	fau-fs	p-071	0	18	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	differ	0:57/1 1:57/1 2:53/1~	
-fau-fs/p-071/s00/t19/b01	fau-fs	p-071	0	19	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:60/1 1:58/1 2:48/1 2:57/1	
-fau-fs/p-071/s00/t19/b02	fau-fs	p-071	0	19	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:50/1 1:45/1 1:53/1 2:48/1 2:55/1	
-fau-fs/p-071/s00/t19/b03	fau-fs	p-071	0	19	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:41/1 0:48/1 1:50/1 2:48/1	
-fau-fs/p-071/s00/t19/b04	fau-fs	p-071	0	19	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:41/2 2:45/1	
-fau-fs/p-071/s00/t21/b01	fau-fs	p-071	0	21	1	G2	-1	G2	-1	4	0	picked-train	tools_right	reader+judge	a	open	same	0:69/1 0:77/0.5 0.5:76/0.5 1:64/1~ 1:74/0.5 1.5:72/0.25 1.75:70/0.25 2:64/1 2:72/0.25 2.25:69/0.25 2.5:64/0.25 2.75:60/0.25	
-fau-fs/p-071/s00/t21/b02	fau-fs	p-071	0	21	2	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	open	same	0:57/0.5 0.5:58/0.5 1:60/0.5 1:60/1 1.5:62/0.5~ 2:58/1 2:62/0.5 2.5:64/0.25 2.75:65/0.25	
-fau-fs/p-071/s00/t21/b03	fau-fs	p-071	0	21	3	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	open	same	0:57/0.5 0:65/0.5 0.5:60/0.5 0.5:69/0.5 1:65/0.5 1:72/0.5 1.5:69/0.5 1.5:74/0.5~ 2:67/1 2:74/0.5 2.5:76/0.25 2.75:77/0.25	
-fau-fs/p-071/s00/t21/b04	fau-fs	p-071	0	21	4	G2	-1	G2	-1	4	0	picked-train	tools_right	reader+judge	a	open	same	0:65/1 0:77/0.5 0.5:65/0.5 1:60/2 1:69/0.5 1.5:72/0.5~ 2:72/0.5 2.5:64/0.25 2.75:62/0.25	
-fau-fs/p-071/s00/t22/b01	fau-fs	p-071	0	22	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:60/1 1:55/1 1:58/1 2:48/1 2:57/1	
-fau-fs/p-071/s00/t22/b02	fau-fs	p-071	0	22	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	open	same	0:50/1 0:53/1~ 1:45/1 1:53/1 2:48/1 2:55/1	
-fau-fs/p-071/s00/t22/b03	fau-fs	p-071	0	22	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:41/1 0:48/0.5 0.5:53/0.5 1:50/1 1:57/0.5 1.5:60/0.5 2:48/1 2:58/1	
-fau-fs/p-071/s00/t22/b04	fau-fs	p-071	0	22	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	open	differ	0:53/2 0:57/2 2:45/1 2:53/1~	
-fau-fs/p-073/s00/t13/b01	fau-fs	p-073	0	13	1	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	open	same	0:65/1~ 1:65/0.5 2:72/1	
-fau-fs/p-073/s00/t13/b02	fau-fs	p-073	0	13	2	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:72/1 1:74/1 2:76/1	
-fau-fs/p-073/s00/t13/b03	fau-fs	p-073	0	13	3	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:76/1 1:77/1 2:76/0.5 2.5:74/0.5	
-fau-fs/p-073/s00/t13/b04	fau-fs	p-073	0	13	4	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:72/1 1:70/1 2:69/1	
-fau-fs/p-073/s00/t16/b01	fau-fs	p-073	0	16	1	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	open	same	0:65/0.5 0.5:65/0.5 1:69/0.5 1.5:72/0.5~ 2:72/0.5 2.5:64/0.25 2.75:62/0.25	
-fau-fs/p-073/s00/t16/b02	fau-fs	p-073	0	16	2	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	open	same	0:62/0.5 0.5:64/0.5 1:65/0.5 1.5:70/0.5~ 2:70/0.5 2.5:74/0.25 2.75:72/0.25	
-fau-fs/p-073/s00/t16/b03	fau-fs	p-073	0	16	3	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	differ	0:72/0.5 0.5:69/0.5 1:72/0.5 1.5:77/0.5~ 2:77/0.5 2.5:79/0.25 2.75:77/0.25	
-fau-fs/p-073/s00/t16/b04	fau-fs	p-073	0	16	4	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:77/0.5 0.5:76/0.5 1:74/0.5 1.5:72/0.25 1.75:70/0.25 2:72/0.25 2.25:69/0.25 2.5:64/0.25 2.75:60/0.25	
-fau-fs/p-073/s00/t21/b01	fau-fs	p-073	0	21	1	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	open	same	0:65/0.5 0:65/1 0.5:65/0.5 1:60/2~ 1:69/0.5 1.5:72/0.5 2:72/0.5 2.5:64/0.25 2.75:62/0.25	
-fau-fs/p-073/s00/t21/b02	fau-fs	p-073	0	21	2	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	open	same	0:60/1 0:62/0.5 0.5:64/0.5 1:62/1 1:65/0.5 1.5:70/0.5 2:64/1~ 2:70/0.5 2.5:74/0.25 2.75:72/0.25	
-fau-fs/p-073/s00/t21/b03	fau-fs	p-073	0	21	3	G2	-1	G2	-1	4	0	picked-train	tools_right	reader+judge	a	open	same	0:64/1 0:72/0.5 0.5:69/0.5 1:65/1 1:72/0.5 1.5:77/0.5 2:67/1 2:77/0.5 2.5:79/0.25 2.75:77/0.25	
-fau-fs/p-073/s00/t21/b04	fau-fs	p-073	0	21	4	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	open	same	0:69/1 0:77/0.5 0.5:76/0.5 1:64/2 1:74/0.5 1.5:72/0.25 1.75:70/0.25 2:72/0.25 2.25:69/0.25 2.5:64/0.25 2.75:60/0.25	
-fau-fs/p-074/s00/t21/b01	fau-fs	p-074	0	21	1	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	open	same	0:57/0.5 0.5:60/0.5 1:60/1 1:64/0.5 1.5:66/0.5~ 2:62/1 2:66/0.5 2.5:68/0.25 2.75:69/0.25	
-fau-fs/p-074/s00/t21/b02	fau-fs	p-074	0	21	2	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:60/0.5 0:69/0.5 0.5:64/0.5 0.5:72/0.5 1:69/0.5 1:76/0.5 1.5:72/0.5 1.5:78/0.5~ 2:71/1 2:78/0.5 2.5:80/0.25 2.75:81/0.25	
-fau-fs/p-074/s00/t21/b03	fau-fs	p-074	0	21	3	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	accepted	differ	0:69/0.5 0:81/0.5 2:58/1~ 2:63/1~ 2:67/1~	
-fau-fs/p-074/s00/t21/b04	fau-fs	p-074	0	21	4	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	open	differ	0:58/1 0:63/1 0:67/1 1:57/1 1:63/1 1:66/1 2:63/1~	
-fau-fs/p-075/s00/t13/b01	fau-fs	p-075	0	13	1	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:66/1 1:67/1 2:68/1	
-fau-fs/p-075/s00/t13/b02	fau-fs	p-075	0	13	2	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	open	same	0:69/1 1:72/1 2:74/1	
-fau-fs/p-075/s00/t13/b03	fau-fs	p-075	0	13	3	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	open	same	0:76/1~ 1:76/0.5 2:70/1	
-fau-fs/p-075/s00/t13/b04	fau-fs	p-075	0	13	4	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:70/1 1:69/1	
-fau-fs/p-078/s00/t16/b01	fau-fs	p-078	0	16	1	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	a	accepted	same	R	
-fau-fs/p-078/s00/t16/b02	fau-fs	p-078	0	16	2	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	a	open	same	2:60/1~	
-fau-fs/p-078/s00/t16/b03	fau-fs	p-078	0	16	3	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	a	open	same	0:60/1 1:62/1 2:64/1~	
-fau-fs/p-078/s00/t16/b04	fau-fs	p-078	0	16	4	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	a	open	same	0:64/0.5 0.5:69/0.5 1:72/0.5 1.5:77/0.5~ 2:77/0.5 2.5:76/0.25 2.75:74/0.25	
-fau-fs/p-078/s00/t18/b01	fau-fs	p-078	0	18	1	F4	-1	F4	-1	4	1	picked-train	tools_right	reader	a	accepted	same	R	
-fau-fs/p-078/s00/t18/b02	fau-fs	p-078	0	18	2	C4	-1	F4	-1	4	1	picked-train	tools_right	reader	a	open	same	0.5:60/0.5 1:65/0.5 1.5:69/0.5 2:72/0.5 2.5:64/0.25 2.75:62/0.25	
-fau-fs/p-078/s00/t18/b03	fau-fs	p-078	0	18	3	C4	-1	C4	-1	4	1	picked-train	tools_right	reader	a	open	same	0:62/0.5 0.5:64/0.5 1:65/0.5 1.5:70/0.5~ 2:70/0.5 2.5:74/0.25 2.75:72/0.25	
-fau-fs/p-078/s00/t18/b04	fau-fs	p-078	0	18	4	C4	-1	C4	-1	4	1	picked-train	tools_right	reader	a	open	differ	0:72/0.5 0.5:64/0.5 1:65/1 2:69/1~	
-fau-fs/p-079/s00/t15/b01	fau-fs	p-079	0	15	1	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	open	same	0:74/0.5 0.5:70/0.5 1:72/0.5 1.5:74/0.5~ 2:74/0.5 2.5:72/0.25 2.75:70/0.25	
-fau-fs/p-079/s00/t15/b02	fau-fs	p-079	0	15	2	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	open	same	0:70/0.5 0.5:67/0.5 1:69/0.5 1.5:64/0.5~ 2:64/0.5 2.5:60/0.25 2.75:62/0.25	
-fau-fs/p-079/s00/t15/b03	fau-fs	p-079	0	15	3	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	open	same	0:64/0.5 0.5:65/0.5 1:67/0.5 1.5:69/0.5~ 2:69/0.5 2.5:71/0.25 2.75:72/0.25	
-fau-fs/p-079/s00/t15/b04	fau-fs	p-079	0	15	4	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	a	accepted	same	0:72/1	
-fau-fs/p-079/s00/t18/b01	fau-fs	p-079	0	18	1	C4	-1	C4	-1	4	0	picked-train	tools_right	reader	a	open	same	0:69/1 1:67/1 2:65/1	
-fau-fs/p-079/s00/t18/b02	fau-fs	p-079	0	18	2	C4	-1	C4	-1	4	0	picked-train	tools_right	reader	a	open	same	0:64/2 2:57/1	
-fau-fs/p-079/s00/t18/b03	fau-fs	p-079	0	18	3	C4	-1	C4	-1	4	0	picked-train	tools_right	reader	a	open	same	0:64/2 2:62/1	
-fau-fs/p-079/s00/t18/b04	fau-fs	p-079	0	18	4	C4	-1	C4	-1	4	0	picked-train	tools_right	reader+judge	a	open	same	0:60/0.5 0.5:64/0.5 1:60/0.5 1.5:55/0.5 2:52/0.5 2.5:54/0.5	
-fau-fs/p-079/s00/t20/b01	fau-fs	p-079	0	20	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:58/1 2:57/1	
-fau-fs/p-079/s00/t20/b02	fau-fs	p-079	0	20	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:55/1 2:53/1	
-fau-fs/p-079/s00/t20/b03	fau-fs	p-079	0	20	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:52/1 2:55/1	
-fau-fs/p-079/s00/t20/b04	fau-fs	p-079	0	20	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:48/1	
-fau-fs/p-080/s00/t18/b01	fau-fs	p-080	0	18	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:56/0.5 0.5:59/0.5 1:64/0.5	
-fau-fs/p-080/s00/t18/b02	fau-fs	p-080	0	18	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0.5:64/0.5 1:60/0.5 1.5:55/0.5 2:52/0.5 2.5:54/0.5	
-fau-fs/p-080/s00/t18/b03	fau-fs	p-080	0	18	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:55/0.5 0.5:59/0.5 1:64/0.5	
-fau-fs/p-080/s00/t18/b04	fau-fs	p-080	0	18	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:52/0.5 0.5:64/0.5 1:60/0.5 1.5:55/0.5 2:52/0.5 2.5:50/0.5	
-fau-fs/p-080/s00/t18/b05	fau-fs	p-080	0	18	5	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:48/1	
-fau-fs/p-081/s00/t13/b01	fau-fs	p-081	0	13	1	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-081/s00/t13/b02	fau-fs	p-081	0	13	2	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:72/2 0:75/2 2:72/1 2:75/1	
-fau-fs/p-081/s00/t13/b03	fau-fs	p-081	0	13	3	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:71/2 0:75/2 2:71/1 2:75/1	
-fau-fs/p-081/s00/t13/b04	fau-fs	p-081	0	13	4	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:70/1 0:73/1 1:70/1 1:73/1 2:70/1 2:73/1	
-fau-fs/p-081/s00/t13/b05	fau-fs	p-081	0	13	5	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:69/2 0:73/2 2:69/1 2:73/1	
-fau-fs/p-081/s00/t16/b01	fau-fs	p-081	0	16	1	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-081/s00/t16/b02	fau-fs	p-081	0	16	2	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	1.5:60/0.5 2:63/0.5 2.5:72/0.5	
-fau-fs/p-081/s00/t16/b03	fau-fs	p-081	0	16	3	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	1.5:59/0.5 2:63/0.5 2.5:71/0.5	
-fau-fs/p-081/s00/t16/b04	fau-fs	p-081	0	16	4	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	1.5:58/0.5 2:61/0.5 2.5:70/0.5	
-fau-fs/p-081/s00/t16/b05	fau-fs	p-081	0	16	5	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	1.5:57/0.5 2:61/0.5 2.5:69/0.5	
-fau-fs/p-082/s00/t18/b01	fau-fs	p-082	0	18	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-082/s00/t18/b02	fau-fs	p-082	0	18	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-082/s00/t18/b03	fau-fs	p-082	0	18	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:55/1 1:56/1 2:58/1	
-fau-fs/p-082/s00/t18/b04	fau-fs	p-082	0	18	4	F4	-1	F4	-1	4	0	picked-train	corrected	reader+judge	c	accepted		0.5:51/0.5 1:56/0.5 1.5:60/0.5 2:63/0.5 2.5:68/0.5	
+fau-fs/p-071/s00/t18/b01	fau-fs	p-071	0	18	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	open	same	0:60/1 0:69/1 1:55/1 1:64/1~ 2:57/1 2:64/1	
+fau-fs/p-071/s00/t18/b02	fau-fs	p-071	0	18	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:53/1 0:65/1 1:60/1 2:58/1	
+fau-fs/p-071/s00/t18/b03	fau-fs	p-071	0	18	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:57/0.5 0.5:53/0.5 1:57/0.5 1.5:60/0.5 2:58/1	
+fau-fs/p-071/s00/t18/b04	fau-fs	p-071	0	18	4	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	differ	0:57/1 1:57/1 2:53/1~	
+fau-fs/p-071/s00/t19/b01	fau-fs	p-071	0	19	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:60/1 1:58/1 2:48/1 2:57/1	
+fau-fs/p-071/s00/t19/b02	fau-fs	p-071	0	19	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:50/1 1:45/1 1:53/1 2:48/1 2:55/1	
+fau-fs/p-071/s00/t19/b03	fau-fs	p-071	0	19	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:41/1 0:48/1 1:50/1 2:48/1	
+fau-fs/p-071/s00/t19/b04	fau-fs	p-071	0	19	4	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:41/2 2:45/1	
+fau-fs/p-071/s00/t21/b01	fau-fs	p-071	0	21	1	G2	-1	G2	-1	3	0	picked-train	tools_right	reader+judge	a	open	same	0:69/1 0:77/0.5 0.5:76/0.5 1:64/1~ 1:74/0.5 1.5:72/0.25 1.75:70/0.25 2:64/1 2:72/0.25 2.25:69/0.25 2.5:64/0.25 2.75:60/0.25	
+fau-fs/p-071/s00/t21/b02	fau-fs	p-071	0	21	2	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:57/0.5 0.5:58/0.5 1:60/0.5 1:60/1 1.5:62/0.5~ 2:58/1 2:62/0.5 2.5:64/0.25 2.75:65/0.25	
+fau-fs/p-071/s00/t21/b03	fau-fs	p-071	0	21	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:57/0.5 0:65/0.5 0.5:60/0.5 0.5:69/0.5 1:65/0.5 1:72/0.5 1.5:69/0.5 1.5:74/0.5~ 2:67/1 2:74/0.5 2.5:76/0.25 2.75:77/0.25	
+fau-fs/p-071/s00/t21/b04	fau-fs	p-071	0	21	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader+judge	a	open	same	0:65/1 0:77/0.5 0.5:65/0.5 1:60/2 1:69/0.5 1.5:72/0.5~ 2:72/0.5 2.5:64/0.25 2.75:62/0.25	
+fau-fs/p-071/s00/t22/b01	fau-fs	p-071	0	22	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:60/1 1:55/1 1:58/1 2:48/1 2:57/1	
+fau-fs/p-071/s00/t22/b02	fau-fs	p-071	0	22	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	open	same	0:50/1 0:53/1~ 1:45/1 1:53/1 2:48/1 2:55/1	
+fau-fs/p-071/s00/t22/b03	fau-fs	p-071	0	22	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:41/1 0:48/0.5 0.5:53/0.5 1:50/1 1:57/0.5 1.5:60/0.5 2:48/1 2:58/1	
+fau-fs/p-071/s00/t22/b04	fau-fs	p-071	0	22	4	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	open	differ	0:53/2 0:57/2 2:45/1 2:53/1~	
+fau-fs/p-073/s00/t13/b01	fau-fs	p-073	0	13	1	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	open	same	0:65/1~ 1:65/0.5 2:72/1	
+fau-fs/p-073/s00/t13/b02	fau-fs	p-073	0	13	2	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:72/1 1:74/1 2:76/1	
+fau-fs/p-073/s00/t13/b03	fau-fs	p-073	0	13	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:76/1 1:77/1 2:76/0.5 2.5:74/0.5	
+fau-fs/p-073/s00/t13/b04	fau-fs	p-073	0	13	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:72/1 1:70/1 2:69/1	
+fau-fs/p-073/s00/t16/b01	fau-fs	p-073	0	16	1	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	open	same	0:65/0.5 0.5:65/0.5 1:69/0.5 1.5:72/0.5~ 2:72/0.5 2.5:64/0.25 2.75:62/0.25	
+fau-fs/p-073/s00/t16/b02	fau-fs	p-073	0	16	2	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	open	same	0:62/0.5 0.5:64/0.5 1:65/0.5 1.5:70/0.5~ 2:70/0.5 2.5:74/0.25 2.75:72/0.25	
+fau-fs/p-073/s00/t16/b03	fau-fs	p-073	0	16	3	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	accepted	differ	0:72/0.5 0.5:69/0.5 1:72/0.5 1.5:77/0.5~ 2:77/0.5 2.5:79/0.25 2.75:77/0.25	
+fau-fs/p-073/s00/t16/b04	fau-fs	p-073	0	16	4	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:77/0.5 0.5:76/0.5 1:74/0.5 1.5:72/0.25 1.75:70/0.25 2:72/0.25 2.25:69/0.25 2.5:64/0.25 2.75:60/0.25	
+fau-fs/p-073/s00/t21/b01	fau-fs	p-073	0	21	1	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:65/0.5 0:65/1 0.5:65/0.5 1:60/2~ 1:69/0.5 1.5:72/0.5 2:72/0.5 2.5:64/0.25 2.75:62/0.25	
+fau-fs/p-073/s00/t21/b02	fau-fs	p-073	0	21	2	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:60/1 0:62/0.5 0.5:64/0.5 1:62/1 1:65/0.5 1.5:70/0.5 2:64/1~ 2:70/0.5 2.5:74/0.25 2.75:72/0.25	
+fau-fs/p-073/s00/t21/b03	fau-fs	p-073	0	21	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader+judge	a	open	same	0:64/1 0:72/0.5 0.5:69/0.5 1:65/1 1:72/0.5 1.5:77/0.5 2:67/1 2:77/0.5 2.5:79/0.25 2.75:77/0.25	
+fau-fs/p-073/s00/t21/b04	fau-fs	p-073	0	21	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:69/1 0:77/0.5 0.5:76/0.5 1:64/2 1:74/0.5 1.5:72/0.25 1.75:70/0.25 2:72/0.25 2.25:69/0.25 2.5:64/0.25 2.75:60/0.25	
+fau-fs/p-074/s00/t21/b01	fau-fs	p-074	0	21	1	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	open	same	0:57/0.5 0.5:60/0.5 1:60/1 1:64/0.5 1.5:66/0.5~ 2:62/1 2:66/0.5 2.5:68/0.25 2.75:69/0.25	
+fau-fs/p-074/s00/t21/b02	fau-fs	p-074	0	21	2	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:60/0.5 0:69/0.5 0.5:64/0.5 0.5:72/0.5 1:69/0.5 1:76/0.5 1.5:72/0.5 1.5:78/0.5~ 2:71/1 2:78/0.5 2.5:80/0.25 2.75:81/0.25	
+fau-fs/p-074/s00/t21/b03	fau-fs	p-074	0	21	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	accepted	differ	0:69/0.5 0:81/0.5 2:58/1~ 2:63/1~ 2:67/1~	
+fau-fs/p-074/s00/t21/b04	fau-fs	p-074	0	21	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	open	differ	0:58/1 0:63/1 0:67/1 1:57/1 1:63/1 1:66/1 2:63/1~	
+fau-fs/p-075/s00/t13/b01	fau-fs	p-075	0	13	1	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:66/1 1:67/1 2:68/1	
+fau-fs/p-075/s00/t13/b02	fau-fs	p-075	0	13	2	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	open	same	0:69/1 1:72/1 2:74/1	
+fau-fs/p-075/s00/t13/b03	fau-fs	p-075	0	13	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	open	same	0:76/1~ 1:76/0.5 2:70/1	
+fau-fs/p-075/s00/t13/b04	fau-fs	p-075	0	13	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:70/1 1:69/1	
+fau-fs/p-078/s00/t16/b01	fau-fs	p-078	0	16	1	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	a	accepted	same	R	
+fau-fs/p-078/s00/t16/b02	fau-fs	p-078	0	16	2	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	a	open	same	2:60/1~	
+fau-fs/p-078/s00/t16/b03	fau-fs	p-078	0	16	3	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	a	open	same	0:60/1 1:62/1 2:64/1~	
+fau-fs/p-078/s00/t16/b04	fau-fs	p-078	0	16	4	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	a	open	same	0:64/0.5 0.5:69/0.5 1:72/0.5 1.5:77/0.5~ 2:77/0.5 2.5:76/0.25 2.75:74/0.25	
+fau-fs/p-078/s00/t18/b01	fau-fs	p-078	0	18	1	F4	-1	F4	-1	3	1	picked-train	tools_right	reader	a	accepted	same	R	
+fau-fs/p-078/s00/t18/b02	fau-fs	p-078	0	18	2	C4	-1	F4	-1	3	1	picked-train	tools_right	reader	a	open	same	0.5:60/0.5 1:65/0.5 1.5:69/0.5 2:72/0.5 2.5:64/0.25 2.75:62/0.25	
+fau-fs/p-078/s00/t18/b03	fau-fs	p-078	0	18	3	C4	-1	C4	-1	3	1	picked-train	tools_right	reader	a	open	same	0:62/0.5 0.5:64/0.5 1:65/0.5 1.5:70/0.5~ 2:70/0.5 2.5:74/0.25 2.75:72/0.25	
+fau-fs/p-078/s00/t18/b04	fau-fs	p-078	0	18	4	C4	-1	C4	-1	3	1	picked-train	tools_right	reader	a	open	differ	0:72/0.5 0.5:64/0.5 1:65/1 2:69/1~	
+fau-fs/p-079/s00/t15/b01	fau-fs	p-079	0	15	1	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:74/0.5 0.5:70/0.5 1:72/0.5 1.5:74/0.5~ 2:74/0.5 2.5:72/0.25 2.75:70/0.25	
+fau-fs/p-079/s00/t15/b02	fau-fs	p-079	0	15	2	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:70/0.5 0.5:67/0.5 1:69/0.5 1.5:64/0.5~ 2:64/0.5 2.5:60/0.25 2.75:62/0.25	
+fau-fs/p-079/s00/t15/b03	fau-fs	p-079	0	15	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:64/0.5 0.5:65/0.5 1:67/0.5 1.5:69/0.5~ 2:69/0.5 2.5:71/0.25 2.75:72/0.25	
+fau-fs/p-079/s00/t15/b04	fau-fs	p-079	0	15	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	accepted	same	0:72/1	
+fau-fs/p-079/s00/t18/b01	fau-fs	p-079	0	18	1	C4	-1	C4	-1	3	0	picked-train	tools_right	reader	a	open	same	0:69/1 1:67/1 2:65/1	
+fau-fs/p-079/s00/t18/b02	fau-fs	p-079	0	18	2	C4	-1	C4	-1	3	0	picked-train	tools_right	reader	a	open	same	0:64/2 2:57/1	
+fau-fs/p-079/s00/t18/b03	fau-fs	p-079	0	18	3	C4	-1	C4	-1	3	0	picked-train	tools_right	reader	a	open	same	0:64/2 2:62/1	
+fau-fs/p-079/s00/t18/b04	fau-fs	p-079	0	18	4	C4	-1	C4	-1	3	0	picked-train	tools_right	reader+judge	a	open	same	0:60/0.5 0.5:64/0.5 1:60/0.5 1.5:55/0.5 2:52/0.5 2.5:54/0.5	
+fau-fs/p-079/s00/t20/b01	fau-fs	p-079	0	20	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:58/1 2:57/1	
+fau-fs/p-079/s00/t20/b02	fau-fs	p-079	0	20	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:55/1 2:53/1	
+fau-fs/p-079/s00/t20/b03	fau-fs	p-079	0	20	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:52/1 2:55/1	
+fau-fs/p-079/s00/t20/b04	fau-fs	p-079	0	20	4	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:48/1	
+fau-fs/p-080/s00/t18/b01	fau-fs	p-080	0	18	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:56/0.5 0.5:59/0.5 1:64/0.5	
+fau-fs/p-080/s00/t18/b02	fau-fs	p-080	0	18	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0.5:64/0.5 1:60/0.5 1.5:55/0.5 2:52/0.5 2.5:54/0.5	
+fau-fs/p-080/s00/t18/b03	fau-fs	p-080	0	18	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:55/0.5 0.5:59/0.5 1:64/0.5	
+fau-fs/p-080/s00/t18/b04	fau-fs	p-080	0	18	4	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:52/0.5 0.5:64/0.5 1:60/0.5 1.5:55/0.5 2:52/0.5 2.5:50/0.5	
+fau-fs/p-080/s00/t18/b05	fau-fs	p-080	0	18	5	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:48/1	
+fau-fs/p-081/s00/t13/b01	fau-fs	p-081	0	13	1	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-081/s00/t13/b02	fau-fs	p-081	0	13	2	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:72/2 0:75/2 2:72/1 2:75/1	
+fau-fs/p-081/s00/t13/b03	fau-fs	p-081	0	13	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:71/2 0:75/2 2:71/1 2:75/1	
+fau-fs/p-081/s00/t13/b04	fau-fs	p-081	0	13	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:70/1 0:73/1 1:70/1 1:73/1 2:70/1 2:73/1	
+fau-fs/p-081/s00/t13/b05	fau-fs	p-081	0	13	5	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:69/2 0:73/2 2:69/1 2:73/1	
+fau-fs/p-081/s00/t16/b01	fau-fs	p-081	0	16	1	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-081/s00/t16/b02	fau-fs	p-081	0	16	2	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	accepted	same	1.5:60/0.5 2:63/0.5 2.5:72/0.5	
+fau-fs/p-081/s00/t16/b03	fau-fs	p-081	0	16	3	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	accepted	same	1.5:59/0.5 2:63/0.5 2.5:71/0.5	
+fau-fs/p-081/s00/t16/b04	fau-fs	p-081	0	16	4	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	accepted	same	1.5:58/0.5 2:61/0.5 2.5:70/0.5	
+fau-fs/p-081/s00/t16/b05	fau-fs	p-081	0	16	5	C3	-1	C3	-1	3	0	picked-train	tools_right	reader	c	accepted	same	1.5:57/0.5 2:61/0.5 2.5:69/0.5	
+fau-fs/p-082/s00/t18/b01	fau-fs	p-082	0	18	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-082/s00/t18/b02	fau-fs	p-082	0	18	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-082/s00/t18/b03	fau-fs	p-082	0	18	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:55/1 1:56/1 2:58/1	
+fau-fs/p-082/s00/t18/b04	fau-fs	p-082	0	18	4	F4	-1	F4	-1	3	0	picked-train	corrected	reader+judge	c	accepted		0.5:51/0.5 1:56/0.5 1.5:60/0.5 2:63/0.5 2.5:68/0.5	
 fau-fs/p-083/s00/t02/b01	fau-fs	p-083	0	2	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	a	open	same	0:44/2 0:63/3~ 2:48/1	
 fau-fs/p-083/s00/t02/b02	fau-fs	p-083	0	2	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	a	open	same	0:51/1~ 0:63/1~ 1:51/0.5 1:63/0.5	
 fau-fs/p-083/s00/t02/b03	fau-fs	p-083	0	2	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	a	open	same	0:42/2 0:61/3~ 2:46/1	
@@ -392,26 +392,26 @@ fau-fs/p-083/s00/t21/b02	fau-fs	p-083	0	21	2	G2	-1	G2	-1	3	0	picked-train	tools_
 fau-fs/p-083/s00/t21/b03	fau-fs	p-083	0	21	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:61/2~ 0:66/2 0:70/2~ 2:61/1 2:65/1 2:70/1	
 fau-fs/p-083/s00/t21/b04	fau-fs	p-083	0	21	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:61/3 0:64/3 0:69/1 1:73/1 2:69/1	
 fau-fs/p-083/s00/t21/b05	fau-fs	p-083	0	21	5	G2	-1	G2	-1	3	0	picked-train	corrected	reader+judge	a	open		0:59/3 0:64/2 0:68/3 2:63/1	
-fau-fs/p-084/s00/t14/b01	fau-fs	p-084	0	14	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:48/2 0:51/2 2:51/1 2:58/1	
-fau-fs/p-084/s00/t14/b02	fau-fs	p-084	0	14	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:53/2 0:56/2 2:53/1 2:56/1	
-fau-fs/p-084/s00/t14/b03	fau-fs	p-084	0	14	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:53/2 0:56/2 2:52/1 2:55/1	
-fau-fs/p-084/s00/t14/b04	fau-fs	p-084	0	14	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:53/2 0:56/2 2:53/1 2:56/1	
-fau-fs/p-084/s00/t18/b01	fau-fs	p-084	0	18	1	C4	-1	C4	-1	4	1	picked-train	corrected	reader+judge	a	open		0:68/1 1:65/1 2:67/1	
-fau-fs/p-084/s00/t18/b02	fau-fs	p-084	0	18	2	C4	-1	C4	-1	4	1	picked-train	tools_right	reader	a	open	same	0:70/1 1:41/2	
-fau-fs/p-084/s00/t18/b03	fau-fs	p-084	0	18	3	F4	-1	F4	-1	4	1	picked-train	tools_right	reader	a	open	same	0:53/1 1:41/1 2:52/1	
-fau-fs/p-084/s00/t18/b04	fau-fs	p-084	0	18	4	F4	-1	F4	-1	4	1	picked-train	tools_right	reader	a	open	same	0:53/1 1:41/2	
-fau-fs/p-084/s00/t22/b01	fau-fs	p-084	0	22	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:48/2 0:51/2 2:51/1 2:58/1	
-fau-fs/p-084/s00/t22/b02	fau-fs	p-084	0	22	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	open	differ	0:53/3~ 0:56/3~	
-fau-fs/p-084/s00/t22/b03	fau-fs	p-084	0	22	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:53/2 0:56/2 2:52/1 2:55/1	
-fau-fs/p-084/s00/t22/b04	fau-fs	p-084	0	22	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	accepted	differ	0:53/3~ 0:56/3~	
-fau-fs/p-087/s00/t18/b01	fau-fs	p-087	0	18	1	C4	-1	C4	-1	4	1	picked-train	tools_right	reader	a	open	same	0.5:57/0.5 1:62/0.5 1.5:69/0.5 2:69/0.5 2.5:57/0.5	
-fau-fs/p-087/s00/t18/b02	fau-fs	p-087	0	18	2	C4	-1	C4	-1	4	1	picked-train	tools_right	reader	a	accepted	same	0.5:57/0.5 1:61/0.5 1.5:69/0.5 2:69/0.5 2.5:57/0.5	
-fau-fs/p-087/s00/t18/b03	fau-fs	p-087	0	18	3	C4	-1	C4	-1	4	1	picked-train	tools_right	reader	a	accepted	same	R	
+fau-fs/p-084/s00/t14/b01	fau-fs	p-084	0	14	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:48/2 0:51/2 2:51/1 2:58/1	
+fau-fs/p-084/s00/t14/b02	fau-fs	p-084	0	14	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:53/2 0:56/2 2:53/1 2:56/1	
+fau-fs/p-084/s00/t14/b03	fau-fs	p-084	0	14	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:53/2 0:56/2 2:52/1 2:55/1	
+fau-fs/p-084/s00/t14/b04	fau-fs	p-084	0	14	4	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:53/2 0:56/2 2:53/1 2:56/1	
+fau-fs/p-084/s00/t18/b01	fau-fs	p-084	0	18	1	C4	-1	C4	-1	3	1	picked-train	corrected	reader+judge	a	open		0:68/1 1:65/1 2:67/1	
+fau-fs/p-084/s00/t18/b02	fau-fs	p-084	0	18	2	C4	-1	C4	-1	3	1	picked-train	tools_right	reader	a	open	same	0:70/1 1:41/2	
+fau-fs/p-084/s00/t18/b03	fau-fs	p-084	0	18	3	F4	-1	F4	-1	3	1	picked-train	tools_right	reader	a	open	same	0:53/1 1:41/1 2:52/1	
+fau-fs/p-084/s00/t18/b04	fau-fs	p-084	0	18	4	F4	-1	F4	-1	3	1	picked-train	tools_right	reader	a	open	same	0:53/1 1:41/2	
+fau-fs/p-084/s00/t22/b01	fau-fs	p-084	0	22	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:48/2 0:51/2 2:51/1 2:58/1	
+fau-fs/p-084/s00/t22/b02	fau-fs	p-084	0	22	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	b	open	differ	0:53/3~ 0:56/3~	
+fau-fs/p-084/s00/t22/b03	fau-fs	p-084	0	22	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	b	accepted	same	0:53/2 0:56/2 2:52/1 2:55/1	
+fau-fs/p-084/s00/t22/b04	fau-fs	p-084	0	22	4	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	b	accepted	differ	0:53/3~ 0:56/3~	
+fau-fs/p-087/s00/t18/b01	fau-fs	p-087	0	18	1	C4	-1	C4	-1	3	1	picked-train	tools_right	reader	a	open	same	0.5:57/0.5 1:62/0.5 1.5:69/0.5 2:69/0.5 2.5:57/0.5	
+fau-fs/p-087/s00/t18/b02	fau-fs	p-087	0	18	2	C4	-1	C4	-1	3	1	picked-train	tools_right	reader	a	accepted	same	0.5:57/0.5 1:61/0.5 1.5:69/0.5 2:69/0.5 2.5:57/0.5	
+fau-fs/p-087/s00/t18/b03	fau-fs	p-087	0	18	3	C4	-1	C4	-1	3	1	picked-train	tools_right	reader	a	accepted	same	R	
 fau-fs/p-087/s00/t18/b04	fau-fs	p-087	0	18	4	F4	-1	C4	-1	4	1	picked-train	tools_right	reader	a	open	same	0:50/4~	
 fau-fs/p-087/s00/t18/b05	fau-fs	p-087	0	18	5	F4	-1	C4	-1	4	1	picked-train	tools_right	reader	a	open	differ	0:50/4~	
-fau-fs/p-087/s00/t19/b01	fau-fs	p-087	0	19	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:46/3	
-fau-fs/p-087/s00/t19/b02	fau-fs	p-087	0	19	2	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	accepted	same	0:45/3	
-fau-fs/p-087/s00/t19/b03	fau-fs	p-087	0	19	3	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	open	same	R	
+fau-fs/p-087/s00/t19/b01	fau-fs	p-087	0	19	1	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:46/3	
+fau-fs/p-087/s00/t19/b02	fau-fs	p-087	0	19	2	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	accepted	same	0:45/3	
+fau-fs/p-087/s00/t19/b03	fau-fs	p-087	0	19	3	F4	-1	F4	-1	3	0	picked-train	tools_right	reader	c	open	same	R	
 fau-fs/p-087/s00/t19/b04	fau-fs	p-087	0	19	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	open	same	R	
 fau-fs/p-087/s00/t19/b05	fau-fs	p-087	0	19	5	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	c	open	same	R	
 fau-fs/p-088/s00/t14/b01	fau-fs	p-088	0	14	1	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	b	accepted	same	0:50/2 0:53/2 2:50/2 2:53/2	
@@ -435,17 +435,17 @@ fau-fs/p-089/s00/t22/b03	fau-fs	p-089	0	22	3	F4	-1	F4	-1	4	0	picked-train	tools_
 fau-fs/p-089/s00/t22/b04	fau-fs	p-089	0	22	4	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	a	open	differ	0:53/1 0:55/2~ 1:52/1 2:50/1 2:55/1 3:53/1	
 fau-fs/p-089/s00/t22/b05	fau-fs	p-089	0	22	5	F4	-1	F4	-1	4	0	picked-train	tools_right	reader	a	accepted	same	0:52/1 1:50/1 1:53/1 2:48/1 2:53/1 3:46/1 3:50/1 3:55/1	
 fau-fs/p-090/s00/t16/b01	fau-fs	p-090	0	16	1	C3	-1	C3	-1	4	1	picked-train	tools_right	reader	c	accepted	same	0:57/4	
-fau-fs/p-090/s00/t16/b02	fau-fs	p-090	0	16	2	C3	2	C3	-1	4	1	picked-train	tools_right	reader	c	open	same	0:50/0.5 0.5:62/0.5 1:66/0.5 1.5:69/0.5~ 2:69/0.5 2.5:61/0.25 2.75:59/0.25	
-fau-fs/p-090/s00/t16/b03	fau-fs	p-090	0	16	3	C3	2	C3	2	4	1	picked-train	tools_right	reader	c	open	same	0:59/0.5 0.5:61/0.5 1:62/0.5 1.5:67/0.5~ 2:67/0.5 2.5:71/0.25 2.75:69/0.25	
-fau-fs/p-090/s00/t16/b04	fau-fs	p-090	0	16	4	C3	2	C3	2	4	1	picked-train	tools_right	reader	c	open	same	0:69/0.5 0.5:66/0.5 1:69/0.5 1.5:74/0.5~ 2:74/0.5 2.5:76/0.25 2.75:74/0.25	
+fau-fs/p-090/s00/t16/b02	fau-fs	p-090	0	16	2	C3	2	C3	-1	3	1	picked-train	tools_right	reader	c	open	same	0:50/0.5 0.5:62/0.5 1:66/0.5 1.5:69/0.5~ 2:69/0.5 2.5:61/0.25 2.75:59/0.25	
+fau-fs/p-090/s00/t16/b03	fau-fs	p-090	0	16	3	C3	2	C3	2	3	1	picked-train	tools_right	reader	c	open	same	0:59/0.5 0.5:61/0.5 1:62/0.5 1.5:67/0.5~ 2:67/0.5 2.5:71/0.25 2.75:69/0.25	
+fau-fs/p-090/s00/t16/b04	fau-fs	p-090	0	16	4	C3	2	C3	2	3	1	picked-train	tools_right	reader	c	open	same	0:69/0.5 0.5:66/0.5 1:69/0.5 1.5:74/0.5~ 2:74/0.5 2.5:76/0.25 2.75:74/0.25	
 fau-fs/p-090/s00/t18/b01	fau-fs	p-090	0	18	1	F4	-1	F4	-1	4	1	picked-train	tools_right	reader	a	accepted	same	0:45/4	
-fau-fs/p-090/s00/t18/b02	fau-fs	p-090	0	18	2	F4	2	F4	-1	4	1	picked-train	tools_right	reader+judge	a	open	same	0:38/0.5 0.5:62/0.5 1:66/0.5 1.5:69/0.5~ 2:69/0.5 2.5:61/0.25 2.75:59/0.25	
-fau-fs/p-090/s00/t18/b03	fau-fs	p-090	0	18	3	C4	2	C4	2	4	1	picked-train	tools_right	reader+judge	a	open	same	0:59/0.5 0.5:61/0.5 1:62/0.5 1.5:67/0.5~ 2:67/0.5 2.5:71/0.25 2.75:69/0.25	
-fau-fs/p-090/s00/t18/b04	fau-fs	p-090	0	18	4	C4	2	C4	2	4	1	picked-train	tools_right	reader	a	open	same	0:69/0.5 0.5:66/0.5 1:69/0.5 1.5:74/0.5~ 2:74/0.5 2.5:76/0.25 2.75:74/0.25	
+fau-fs/p-090/s00/t18/b02	fau-fs	p-090	0	18	2	F4	2	F4	-1	3	1	picked-train	tools_right	reader+judge	a	open	same	0:38/0.5 0.5:62/0.5 1:66/0.5 1.5:69/0.5~ 2:69/0.5 2.5:61/0.25 2.75:59/0.25	
+fau-fs/p-090/s00/t18/b03	fau-fs	p-090	0	18	3	C4	2	C4	2	3	1	picked-train	tools_right	reader+judge	a	open	same	0:59/0.5 0.5:61/0.5 1:62/0.5 1.5:67/0.5~ 2:67/0.5 2.5:71/0.25 2.75:69/0.25	
+fau-fs/p-090/s00/t18/b04	fau-fs	p-090	0	18	4	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	open	same	0:69/0.5 0.5:66/0.5 1:69/0.5 1.5:74/0.5~ 2:74/0.5 2.5:76/0.25 2.75:74/0.25	
 fau-fs/p-090/s00/t21/b01	fau-fs	p-090	0	21	1	G2	-1	G2	-1	4	1	picked-train	tools_right	reader	a	open	same	0:62/2 0:65/2 0:69/4 2:61/2 2:64/2	
-fau-fs/p-090/s00/t21/b02	fau-fs	p-090	0	21	2	G2	2	G2	-1	4	1	picked-train	tools_right	reader	a	open	same	0:62/0.5 0:66/0.5 0:69/0.5 0.5:62/0.5 1:57/2~ 1:66/0.5 1.5:69/0.5~ 2:69/0.5 2.5:61/0.25 2.75:59/0.25	
-fau-fs/p-090/s00/t21/b03	fau-fs	p-090	0	21	3	G2	2	G2	2	4	1	picked-train	tools_right	reader	a	open	same	0:57/1 0:59/0.5 0.5:61/0.5 1:59/1 1:62/0.5 1.5:67/0.5~ 2:61/1~ 2:67/0.5 2.5:71/0.25 2.75:69/0.25	
-fau-fs/p-090/s00/t21/b04	fau-fs	p-090	0	21	4	G2	2	G2	2	4	1	picked-train	corrected	reader+judge	a	open		0:61/1 0:69/0.5 0.5:66/0.5 1:62/1 1:69/0.5 1.5:74/0.5~ 2:64/1 2:74/0.5 2.5:76/0.25 2.75:74/0.25	
+fau-fs/p-090/s00/t21/b02	fau-fs	p-090	0	21	2	G2	2	G2	-1	3	1	picked-train	tools_right	reader	a	open	same	0:62/0.5 0:66/0.5 0:69/0.5 0.5:62/0.5 1:57/2~ 1:66/0.5 1.5:69/0.5~ 2:69/0.5 2.5:61/0.25 2.75:59/0.25	
+fau-fs/p-090/s00/t21/b03	fau-fs	p-090	0	21	3	G2	2	G2	2	3	1	picked-train	tools_right	reader	a	open	same	0:57/1 0:59/0.5 0.5:61/0.5 1:59/1 1:62/0.5 1.5:67/0.5~ 2:61/1~ 2:67/0.5 2.5:71/0.25 2.75:69/0.25	
+fau-fs/p-090/s00/t21/b04	fau-fs	p-090	0	21	4	G2	2	G2	2	3	1	picked-train	corrected	reader+judge	a	open		0:61/1 0:69/0.5 0.5:66/0.5 1:62/1 1:69/0.5 1.5:74/0.5~ 2:64/1 2:74/0.5 2.5:76/0.25 2.75:74/0.25	
 fau-fs/p-093/s00/t16/b01	fau-fs	p-093	0	16	1	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	R	
 fau-fs/p-093/s00/t16/b02	fau-fs	p-093	0	16	2	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	R	
 fau-fs/p-093/s00/t16/b03	fau-fs	p-093	0	16	3	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	c	accepted	same	R	
@@ -725,96 +725,96 @@ fau-fs/p-113/s00/t18/b05	fau-fs	p-113	0	18	5	C3	-1	C3	-1	4	0	picked-train	tools_
 fau-fs/p-113/s00/t18/b06	fau-fs	p-113	0	18	6	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	a	open	differ	0:50/4~	
 fau-fs/p-113/s00/t18/b07	fau-fs	p-113	0	18	7	C3	-1	C3	-1	4	0	picked-train	tools_right	reader	a	accepted	same	0:50/4 0:57/4	
 fau-fs/p-114/s00/t16/b01	fau-fs	p-114	0	16	1	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-114/s00/t16/b02	fau-fs	p-114	0	16	2	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-114/s00/t16/b03	fau-fs	p-114	0	16	3	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-115/s00/t16/b01	fau-fs	p-115	0	16	1	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-115/s00/t16/b02	fau-fs	p-115	0	16	2	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-115/s00/t16/b03	fau-fs	p-115	0	16	3	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-115/s00/t16/b04	fau-fs	p-115	0	16	4	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-114/s00/t16/b02	fau-fs	p-114	0	16	2	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-114/s00/t16/b03	fau-fs	p-114	0	16	3	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-115/s00/t16/b01	fau-fs	p-115	0	16	1	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-115/s00/t16/b02	fau-fs	p-115	0	16	2	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-115/s00/t16/b03	fau-fs	p-115	0	16	3	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-115/s00/t16/b04	fau-fs	p-115	0	16	4	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
 fau-fs/p-115/s04/t01/b01	fau-fs	p-115	4	1	1	G2	2	G2	2	3	0	picked-train	corrected	reader+judge	a	open		0:62/3~ 0:66/3 1:59/1 2:57/1	
 fau-fs/p-115/s04/t01/b02	fau-fs	p-115	4	1	2	G2	2	G2	2	3	0	picked-train	corrected	reader+judge	a	open		0:62/3~ 0:64/3 0:67/3 1:59/1 2:57/1	
 fau-fs/p-115/s04/t01/b03	fau-fs	p-115	4	1	3	G2	2	G2	2	3	0	picked-train	corrected	reader+judge	a	open		0:62/3~ 0:66/3 1:59/1 2:57/1	
 fau-fs/p-115/s04/t01/b04	fau-fs	p-115	4	1	4	G2	2	G2	2	3	0	picked-train	corrected	reader+judge	a	open		0:62/3~ 0:64/3 0:67/3 1:59/1 2:57/1	
-fau-fs/p-116/s00/t16/b01	fau-fs	p-116	0	16	1	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-116/s00/t16/b02	fau-fs	p-116	0	16	2	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-116/s00/t16/b01	fau-fs	p-116	0	16	1	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-116/s00/t16/b02	fau-fs	p-116	0	16	2	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
 fau-fs/p-116/s00/t16/b03	fau-fs	p-116	0	16	3	C3	2	C3	2	5	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
 fau-fs/p-116/s00/t16/b04	fau-fs	p-116	0	16	4	C3	2	C3	2	5	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-117/s00/t11/b01	fau-fs	p-117	0	11	1	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:78/1 1:74/1.5 2.5:74/0.5	
-fau-fs/p-117/s00/t11/b02	fau-fs	p-117	0	11	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:71/0.75 0.75:71/0.25 1:76/1 2:76/1	
-fau-fs/p-117/s00/t11/b03	fau-fs	p-117	0	11	3	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:78/2~ 2:78/0.5 2.5:74/0.5	
-fau-fs/p-117/s00/t11/b04	fau-fs	p-117	0	11	4	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	open	differ	0:74/3~	
+fau-fs/p-117/s00/t11/b01	fau-fs	p-117	0	11	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:78/1 1:74/1.5 2.5:74/0.5	
+fau-fs/p-117/s00/t11/b02	fau-fs	p-117	0	11	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:71/0.75 0.75:71/0.25 1:76/1 2:76/1	
+fau-fs/p-117/s00/t11/b03	fau-fs	p-117	0	11	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:78/2~ 2:78/0.5 2.5:74/0.5	
+fau-fs/p-117/s00/t11/b04	fau-fs	p-117	0	11	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	open	differ	0:74/3~	
 fau-fs/p-117/s03/t01/b01	fau-fs	p-117	3	1	1	C4	3	C4	2	5	0	picked-train	tools_right	reader	a	open	same	0:62/3 0:69/3~	
 fau-fs/p-117/s03/t01/b02	fau-fs	p-117	3	1	2	C4	3	C4	2	5	0	picked-train	tools_right	reader	a	open	same	0:64/3 0:69/3~	
-fau-fs/p-117/s03/t01/b03	fau-fs	p-117	3	1	3	C4	3	C4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-117/s03/t01/b04	fau-fs	p-117	3	1	4	C4	3	C4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-117/s03/t01/b03	fau-fs	p-117	3	1	3	C4	3	C4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-117/s03/t01/b04	fau-fs	p-117	3	1	4	C4	3	C4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
 fau-fs/p-117/s03/t05/b01	fau-fs	p-117	3	5	1	G2	2	G2	2	5	1	picked-train	corrected	reader+judge	a	accepted		0:62/3~ 0:66/3 1:59/1 2:57/1	
 fau-fs/p-117/s03/t05/b02	fau-fs	p-117	3	5	2	G2	2	G2	2	5	1	picked-train	corrected	reader+judge	a	accepted		0:62/3 0:64/3 0:67/3 1:59/1 2:57/1	
-fau-fs/p-117/s03/t05/b03	fau-fs	p-117	3	5	3	G2	2	G2	2	4	1	picked-train	corrected	reader+judge	a	open		0:62/3 0:66/3 1:59/1 2:57/1	
-fau-fs/p-117/s03/t05/b04	fau-fs	p-117	3	5	4	F4	2	G2	2	4	1	picked-train	tools_right	reader	a	open	same	0:55/1 0:57/2 1:54/1 2:52/1 2:59/1	
-fau-fs/p-118/s00/t18/b01	fau-fs	p-118	0	18	1	C4	3	C4	2	4	0	picked-train	open		a	open			disputed: the judge picked another reading than the reader's
-fau-fs/p-118/s00/t18/b02	fau-fs	p-118	0	18	2	C4	3	C4	2	4	0	picked-train	open		a	open			disputed: the judge picked another reading than the reader's
-fau-fs/p-118/s00/t18/b03	fau-fs	p-118	0	18	3	C4	3	C4	2	4	0	picked-train	tools_right	reader	a	open	same	0:62/3 0:69/3~	
-fau-fs/p-118/s00/t18/b04	fau-fs	p-118	0	18	4	C4	3	C4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:63/3 0:69/3~	
-fau-fs/p-119/s00/t11/b01	fau-fs	p-119	0	11	1	G2	2	G2	2	4	0	picked-train	tools_right	reader	b	accepted	same	0:74/1 1:69/1.5 2.5:69/0.5	
-fau-fs/p-119/s00/t11/b02	fau-fs	p-119	0	11	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	b	accepted	same	0:71/2~ 2:71/0.5 2.5:71/0.5	
-fau-fs/p-119/s00/t11/b03	fau-fs	p-119	0	11	3	G2	2	G2	2	4	0	picked-train	tools_right	reader	b	accepted	same	0:74/2 2.5:71/0.5	
-fau-fs/p-119/s00/t11/b04	fau-fs	p-119	0	11	4	G2	2	G2	2	4	0	picked-train	tools_right	reader	b	open	same	0:71/2~ 2:71/0.5 2.5:71/0.5	
+fau-fs/p-117/s03/t05/b03	fau-fs	p-117	3	5	3	G2	2	G2	2	3	1	picked-train	corrected	reader+judge	a	open		0:62/3 0:66/3 1:59/1 2:57/1	
+fau-fs/p-117/s03/t05/b04	fau-fs	p-117	3	5	4	F4	2	G2	2	3	1	picked-train	tools_right	reader	a	open	same	0:55/1 0:57/2 1:54/1 2:52/1 2:59/1	
+fau-fs/p-118/s00/t18/b01	fau-fs	p-118	0	18	1	C4	3	C4	2	3	0	picked-train	open		a	open			disputed: the judge picked another reading than the reader's
+fau-fs/p-118/s00/t18/b02	fau-fs	p-118	0	18	2	C4	3	C4	2	3	0	picked-train	open		a	open			disputed: the judge picked another reading than the reader's
+fau-fs/p-118/s00/t18/b03	fau-fs	p-118	0	18	3	C4	3	C4	2	3	0	picked-train	tools_right	reader	a	open	same	0:62/3 0:69/3~	
+fau-fs/p-118/s00/t18/b04	fau-fs	p-118	0	18	4	C4	3	C4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:63/3 0:69/3~	
+fau-fs/p-119/s00/t11/b01	fau-fs	p-119	0	11	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	b	accepted	same	0:74/1 1:69/1.5 2.5:69/0.5	
+fau-fs/p-119/s00/t11/b02	fau-fs	p-119	0	11	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	b	accepted	same	0:71/2~ 2:71/0.5 2.5:71/0.5	
+fau-fs/p-119/s00/t11/b03	fau-fs	p-119	0	11	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	b	accepted	same	0:74/2 2.5:71/0.5	
+fau-fs/p-119/s00/t11/b04	fau-fs	p-119	0	11	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	b	open	same	0:71/2~ 2:71/0.5 2.5:71/0.5	
 fau-fs/p-119/s02/t04/b01	fau-fs	p-119	2	4	1	C4	3	C4	2	3	1	picked-train	tools_right	reader	a	open	same	0:62/3 0:69/3	
 fau-fs/p-119/s02/t04/b02	fau-fs	p-119	2	4	2	F4	3	C4	2	3	1	picked-train	corrected	reader+judge	a	open		0:43/1 1:55/1 2:50/1	
 fau-fs/p-119/s02/t04/b03	fau-fs	p-119	2	4	3	F4	3	F4	2	3	1	picked-train	corrected	reader+judge	a	open		0:47/1 1:43/1 2:42/1	
 fau-fs/p-119/s02/t04/b04	fau-fs	p-119	2	4	4	F4	3	F4	2	3	1	picked-train	tools_right	reader	a	open	same	0:40/1 1:47/1 2:52/1	
-fau-fs/p-121/s00/t13/b01	fau-fs	p-121	0	13	1	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	open	same	0:69/1 0:73/2~ 1:67/2 2:73/0.5 2.5:69/0.5	
-fau-fs/p-121/s00/t13/b02	fau-fs	p-121	0	13	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:66/3 0:69/3	
-fau-fs/p-121/s00/t13/b03	fau-fs	p-121	0	13	3	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-121/s00/t13/b04	fau-fs	p-121	0	13	4	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	accepted	same	R	
-fau-fs/p-121/s00/t15/b01	fau-fs	p-121	0	15	1	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:69/3	
-fau-fs/p-121/s00/t15/b02	fau-fs	p-121	0	15	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	open	same	0:81/3~	
-fau-fs/p-121/s00/t15/b03	fau-fs	p-121	0	15	3	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	open	same	0:81/3~	
-fau-fs/p-121/s00/t15/b04	fau-fs	p-121	0	15	4	G2	2	G2	2	4	0	picked-train	tools_right	reader	c	open	differ	0:81/3~	
-fau-fs/p-121/s00/t16/b01	fau-fs	p-121	0	16	1	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	same	0:61/2	
-fau-fs/p-121/s00/t16/b02	fau-fs	p-121	0	16	2	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-121/s00/t16/b03	fau-fs	p-121	0	16	3	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-121/s00/t16/b04	fau-fs	p-121	0	16	4	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-121/s00/t18/b01	fau-fs	p-121	0	18	1	C4	3	C4	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:66/1 1:64/1.5 2.5:62/0.5	
-fau-fs/p-121/s00/t18/b02	fau-fs	p-121	0	18	2	C4	3	C4	2	4	0	picked-train	tools_right	reader	c	open	same	0:62/3 0:69/3~	
-fau-fs/p-121/s00/t18/b03	fau-fs	p-121	0	18	3	C4	3	C4	2	4	0	picked-train	tools_right	reader	c	open	same	0:64/3 0:69/3~	
-fau-fs/p-121/s00/t18/b04	fau-fs	p-121	0	18	4	C4	3	C4	2	4	0	picked-train	tools_right	reader	c	open	differ	0:62/3 0:69/3~	
-fau-fs/p-122/s01/t03/b01	fau-fs	p-122	1	3	1	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:81/3~	
-fau-fs/p-122/s01/t03/b02	fau-fs	p-122	1	3	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:81/3~	
-fau-fs/p-122/s01/t03/b03	fau-fs	p-122	1	3	3	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:81/3~	
-fau-fs/p-122/s01/t03/b04	fau-fs	p-122	1	3	4	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	differ	0:81/3~	
-fau-fs/p-122/s01/t04/b01	fau-fs	p-122	1	4	1	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-122/s01/t04/b02	fau-fs	p-122	1	4	2	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-122/s01/t04/b03	fau-fs	p-122	1	4	3	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-122/s01/t04/b04	fau-fs	p-122	1	4	4	C3	2	C3	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-122/s01/t06/b01	fau-fs	p-122	1	6	1	C4	3	C4	2	4	0	picked-train	corrected	reader+judge	a	open		0:64/3 0:69/3~	
-fau-fs/p-122/s01/t06/b02	fau-fs	p-122	1	6	2	C4	3	C4	2	4	0	picked-train	corrected	reader+judge	a	open		0:62/3 0:69/3~	
-fau-fs/p-122/s01/t06/b03	fau-fs	p-122	1	6	3	C4	3	C4	2	4	0	picked-train	corrected	reader+judge	a	open		0:64/3 0:69/3~	
-fau-fs/p-122/s01/t06/b04	fau-fs	p-122	1	6	4	C4	3	C4	2	4	0	picked-train	corrected	reader+judge	a	open		0:62/3 0:69/3	
-fau-fs/p-122/s01/t07/b01	fau-fs	p-122	1	7	1	F4	2	F4	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:62/1 1:59/1 2:57/1	
-fau-fs/p-122/s01/t07/b02	fau-fs	p-122	1	7	2	F4	2	F4	2	4	0	picked-train	tools_right	reader	c	accepted	same	1:59/1 2:57/1	
-fau-fs/p-122/s01/t07/b03	fau-fs	p-122	1	7	3	F4	2	F4	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:62/1 1:59/1 2:57/1	
-fau-fs/p-122/s01/t07/b04	fau-fs	p-122	1	7	4	F4	2	F4	2	4	0	picked-train	tools_right	reader	c	accepted	same	0:62/1 1:59/1 2:57/1	
-fau-fs/p-123/s00/t18/b01	fau-fs	p-123	0	18	1	C4	2	C4	2	4	0	picked-train	tools_right	reader+judge	a	open	same	0:65/3	
-fau-fs/p-123/s00/t18/b02	fau-fs	p-123	0	18	2	C4	2	C4	2	4	0	picked-train	tools_right	reader	a	open	same	0:62/3 0:69/3	
-fau-fs/p-123/s00/t18/b03	fau-fs	p-123	0	18	3	C4	2	C4	2	4	0	picked-train	tools_right	reader	a	open	same	0:65/3	
-fau-fs/p-123/s00/t18/b04	fau-fs	p-123	0	18	4	C4	2	C4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
-fau-fs/p-123/s00/t21/b01	fau-fs	p-123	0	21	1	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:65/3 0.25:71/0.25 0.5:73/0.25 0.75:77/0.25 1.25:77/0.25 1.5:73/0.25 1.75:71/0.25 2.25:71/0.25 2.5:73/0.25 2.75:77/0.25	
-fau-fs/p-123/s00/t21/b02	fau-fs	p-123	0	21	2	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:66/3 0.25:69/0.25 0.5:74/0.25 0.75:78/0.25 1.25:78/0.25 1.5:74/0.25 1.75:69/0.25 2.25:69/0.25 2.5:74/0.25 2.75:78/0.25	
-fau-fs/p-123/s00/t21/b03	fau-fs	p-123	0	21	3	G2	2	G2	2	4	0	picked-train	tools_right	reader	a	open	same	0:65/3 0.25:71/0.25 0.5:73/0.25 0.75:77/0.25 1.25:77/0.25 1.5:73/0.25 1.75:71/0.25 2.25:71/0.25 2.5:73/0.25 2.75:77/0.25	
-fau-fs/p-123/s00/t21/b04	fau-fs	p-123	0	21	4	G2	2	G2	2	4	0	picked-train	tools_right	reader+judge	a	open	same	0:66/3 0.25:69/0.25 0.5:74/0.25 0.75:78/0.25 1.25:78/0.25 1.5:74/0.25 1.75:69/0.25 2.25:69/0.25 2.5:74/0.25 2.75:78/0.25	
-fau-fs/p-124/s00/t22/b01	fau-fs	p-124	0	22	1	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	same	0:60/1 0:62/3 0:66/3 1:59/1 2:57/1	
-fau-fs/p-124/s00/t22/b02	fau-fs	p-124	0	22	2	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:55/1 0:57/3~ 0:59/3~ 1:54/1 2:52/1	
-fau-fs/p-124/s00/t22/b03	fau-fs	p-124	0	22	3	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	open	differ	0:51/1 0:57/3 0:59/3~ 1:49/1 2:47/1	
-fau-fs/p-124/s00/t22/b04	fau-fs	p-124	0	22	4	F4	2	F4	2	4	0	picked-train	tools_right	reader	a	accepted	same	0:57/1 0:59/2 1:56/1 2:54/1 2:57/1	
-fau-fs/p-125/s00/t17/b01	fau-fs	p-125	0	17	1	C4	2	C4	2	4	0	picked-train	tools_right	reader	a	open	same	0:61/2 2:62/1	
-fau-fs/p-125/s00/t17/b02	fau-fs	p-125	0	17	2	C4	2	C4	2	4	0	picked-train	tools_right	reader	a	open	same	0:60/2 2:62/1	
-fau-fs/p-125/s00/t17/b03	fau-fs	p-125	0	17	3	C4	2	C4	2	4	0	picked-train	tools_right	reader	a	open	same	0:65/3	
-fau-fs/p-125/s00/t17/b04	fau-fs	p-125	0	17	4	C4	2	C4	2	4	0	picked-train	tools_right	reader	a	open	same	0:57/3 0:66/3	
-fau-fs/p-127/s00/t18/b01	fau-fs	p-127	0	18	1	C4	3	C4	2	4	0	picked-train	corrected	reader+judge	a	open		0:54/3~ 0:62/3~	
-fau-fs/p-127/s00/t18/b02	fau-fs	p-127	0	18	2	C4	3	C4	2	4	0	picked-train	corrected	reader+judge	a	open		0:54/3~ 0:62/3~	
-fau-fs/p-127/s00/t18/b03	fau-fs	p-127	0	18	3	C4	3	C4	2	4	0	picked-train	corrected	reader+judge	a	open		0:54/3~ 0:62/3~	
-fau-fs/p-127/s00/t18/b04	fau-fs	p-127	0	18	4	C4	3	C4	2	4	0	picked-train	corrected	reader+judge	a	open		0:54/3~ 0:62/3~	
+fau-fs/p-121/s00/t13/b01	fau-fs	p-121	0	13	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	open	same	0:69/1 0:73/2~ 1:67/2 2:73/0.5 2.5:69/0.5	
+fau-fs/p-121/s00/t13/b02	fau-fs	p-121	0	13	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:66/3 0:69/3	
+fau-fs/p-121/s00/t13/b03	fau-fs	p-121	0	13	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-121/s00/t13/b04	fau-fs	p-121	0	13	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	accepted	same	R	
+fau-fs/p-121/s00/t15/b01	fau-fs	p-121	0	15	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:69/3	
+fau-fs/p-121/s00/t15/b02	fau-fs	p-121	0	15	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	open	same	0:81/3~	
+fau-fs/p-121/s00/t15/b03	fau-fs	p-121	0	15	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	open	same	0:81/3~	
+fau-fs/p-121/s00/t15/b04	fau-fs	p-121	0	15	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	c	open	differ	0:81/3~	
+fau-fs/p-121/s00/t16/b01	fau-fs	p-121	0	16	1	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	same	0:61/2	
+fau-fs/p-121/s00/t16/b02	fau-fs	p-121	0	16	2	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-121/s00/t16/b03	fau-fs	p-121	0	16	3	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-121/s00/t16/b04	fau-fs	p-121	0	16	4	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-121/s00/t18/b01	fau-fs	p-121	0	18	1	C4	3	C4	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:66/1 1:64/1.5 2.5:62/0.5	
+fau-fs/p-121/s00/t18/b02	fau-fs	p-121	0	18	2	C4	3	C4	2	3	0	picked-train	tools_right	reader	c	open	same	0:62/3 0:69/3~	
+fau-fs/p-121/s00/t18/b03	fau-fs	p-121	0	18	3	C4	3	C4	2	3	0	picked-train	tools_right	reader	c	open	same	0:64/3 0:69/3~	
+fau-fs/p-121/s00/t18/b04	fau-fs	p-121	0	18	4	C4	3	C4	2	3	0	picked-train	tools_right	reader	c	open	differ	0:62/3 0:69/3~	
+fau-fs/p-122/s01/t03/b01	fau-fs	p-122	1	3	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:81/3~	
+fau-fs/p-122/s01/t03/b02	fau-fs	p-122	1	3	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:81/3~	
+fau-fs/p-122/s01/t03/b03	fau-fs	p-122	1	3	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:81/3~	
+fau-fs/p-122/s01/t03/b04	fau-fs	p-122	1	3	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	differ	0:81/3~	
+fau-fs/p-122/s01/t04/b01	fau-fs	p-122	1	4	1	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-122/s01/t04/b02	fau-fs	p-122	1	4	2	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-122/s01/t04/b03	fau-fs	p-122	1	4	3	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-122/s01/t04/b04	fau-fs	p-122	1	4	4	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-122/s01/t06/b01	fau-fs	p-122	1	6	1	C4	3	C4	2	3	0	picked-train	corrected	reader+judge	a	open		0:64/3 0:69/3~	
+fau-fs/p-122/s01/t06/b02	fau-fs	p-122	1	6	2	C4	3	C4	2	3	0	picked-train	corrected	reader+judge	a	open		0:62/3 0:69/3~	
+fau-fs/p-122/s01/t06/b03	fau-fs	p-122	1	6	3	C4	3	C4	2	3	0	picked-train	corrected	reader+judge	a	open		0:64/3 0:69/3~	
+fau-fs/p-122/s01/t06/b04	fau-fs	p-122	1	6	4	C4	3	C4	2	3	0	picked-train	corrected	reader+judge	a	open		0:62/3 0:69/3	
+fau-fs/p-122/s01/t07/b01	fau-fs	p-122	1	7	1	F4	2	F4	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:62/1 1:59/1 2:57/1	
+fau-fs/p-122/s01/t07/b02	fau-fs	p-122	1	7	2	F4	2	F4	2	3	0	picked-train	tools_right	reader	c	accepted	same	1:59/1 2:57/1	
+fau-fs/p-122/s01/t07/b03	fau-fs	p-122	1	7	3	F4	2	F4	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:62/1 1:59/1 2:57/1	
+fau-fs/p-122/s01/t07/b04	fau-fs	p-122	1	7	4	F4	2	F4	2	3	0	picked-train	tools_right	reader	c	accepted	same	0:62/1 1:59/1 2:57/1	
+fau-fs/p-123/s00/t18/b01	fau-fs	p-123	0	18	1	C4	2	C4	2	3	0	picked-train	tools_right	reader+judge	a	open	same	0:65/3	
+fau-fs/p-123/s00/t18/b02	fau-fs	p-123	0	18	2	C4	2	C4	2	3	0	picked-train	tools_right	reader	a	open	same	0:62/3 0:69/3	
+fau-fs/p-123/s00/t18/b03	fau-fs	p-123	0	18	3	C4	2	C4	2	3	0	picked-train	tools_right	reader	a	open	same	0:65/3	
+fau-fs/p-123/s00/t18/b04	fau-fs	p-123	0	18	4	C4	2	C4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:62/3~ 0:69/3~	
+fau-fs/p-123/s00/t21/b01	fau-fs	p-123	0	21	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:65/3 0.25:71/0.25 0.5:73/0.25 0.75:77/0.25 1.25:77/0.25 1.5:73/0.25 1.75:71/0.25 2.25:71/0.25 2.5:73/0.25 2.75:77/0.25	
+fau-fs/p-123/s00/t21/b02	fau-fs	p-123	0	21	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:66/3 0.25:69/0.25 0.5:74/0.25 0.75:78/0.25 1.25:78/0.25 1.5:74/0.25 1.75:69/0.25 2.25:69/0.25 2.5:74/0.25 2.75:78/0.25	
+fau-fs/p-123/s00/t21/b03	fau-fs	p-123	0	21	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:65/3 0.25:71/0.25 0.5:73/0.25 0.75:77/0.25 1.25:77/0.25 1.5:73/0.25 1.75:71/0.25 2.25:71/0.25 2.5:73/0.25 2.75:77/0.25	
+fau-fs/p-123/s00/t21/b04	fau-fs	p-123	0	21	4	G2	2	G2	2	3	0	picked-train	tools_right	reader+judge	a	open	same	0:66/3 0.25:69/0.25 0.5:74/0.25 0.75:78/0.25 1.25:78/0.25 1.5:74/0.25 1.75:69/0.25 2.25:69/0.25 2.5:74/0.25 2.75:78/0.25	
+fau-fs/p-124/s00/t22/b01	fau-fs	p-124	0	22	1	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	same	0:60/1 0:62/3 0:66/3 1:59/1 2:57/1	
+fau-fs/p-124/s00/t22/b02	fau-fs	p-124	0	22	2	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:55/1 0:57/3~ 0:59/3~ 1:54/1 2:52/1	
+fau-fs/p-124/s00/t22/b03	fau-fs	p-124	0	22	3	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	open	differ	0:51/1 0:57/3 0:59/3~ 1:49/1 2:47/1	
+fau-fs/p-124/s00/t22/b04	fau-fs	p-124	0	22	4	F4	2	F4	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:57/1 0:59/2 1:56/1 2:54/1 2:57/1	
+fau-fs/p-125/s00/t17/b01	fau-fs	p-125	0	17	1	C4	2	C4	2	3	0	picked-train	tools_right	reader	a	open	same	0:61/2 2:62/1	
+fau-fs/p-125/s00/t17/b02	fau-fs	p-125	0	17	2	C4	2	C4	2	3	0	picked-train	tools_right	reader	a	open	same	0:60/2 2:62/1	
+fau-fs/p-125/s00/t17/b03	fau-fs	p-125	0	17	3	C4	2	C4	2	3	0	picked-train	tools_right	reader	a	open	same	0:65/3	
+fau-fs/p-125/s00/t17/b04	fau-fs	p-125	0	17	4	C4	2	C4	2	3	0	picked-train	tools_right	reader	a	open	same	0:57/3 0:66/3	
+fau-fs/p-127/s00/t18/b01	fau-fs	p-127	0	18	1	C4	3	C4	2	3	0	picked-train	corrected	reader+judge	a	open		0:54/3~ 0:62/3~	
+fau-fs/p-127/s00/t18/b02	fau-fs	p-127	0	18	2	C4	3	C4	2	3	0	picked-train	corrected	reader+judge	a	open		0:54/3~ 0:62/3~	
+fau-fs/p-127/s00/t18/b03	fau-fs	p-127	0	18	3	C4	3	C4	2	3	0	picked-train	corrected	reader+judge	a	open		0:54/3~ 0:62/3~	
+fau-fs/p-127/s00/t18/b04	fau-fs	p-127	0	18	4	C4	3	C4	2	3	0	picked-train	corrected	reader+judge	a	open		0:54/3~ 0:62/3~	
 fau-fs/p-128/s00/t16/b01	fau-fs	p-128	0	16	1	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	same	0:66/3~	
 fau-fs/p-128/s00/t16/b02	fau-fs	p-128	0	16	2	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	same	0:66/3~	
 fau-fs/p-128/s00/t16/b03	fau-fs	p-128	0	16	3	C3	2	C3	2	3	0	picked-train	tools_right	reader	a	open	same	0:66/3~	

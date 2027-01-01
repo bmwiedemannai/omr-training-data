@@ -670,43 +670,43 @@ dvo-fs/p-054/s00/t16/b02	dvo-fs	p-054	0	16	2	C3	1	C3	1	3	0	picked-train	tools_ri
 dvo-fs/p-054/s00/t16/b03	dvo-fs	p-054	0	16	3	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:55/0.5 0.5:59/0.5 1:55/0.5 1:59/0.5 1.5:55/0.5 1.5:59/0.5 2:55/0.5 2:59/0.5 2.5:55/0.5 2.5:59/0.5	
 dvo-fs/p-054/s00/t16/b04	dvo-fs	p-054	0	16	4	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:57/0.5 0.5:60/0.5 1:57/0.5 1:60/0.5 1.5:57/0.5 1.5:60/0.5 2.5:59/0.5 2.5:62/0.5	
 dvo-fs/p-054/s00/t16/b05	dvo-fs	p-054	0	16	5	C3	1	C3	1	3	0	picked-train	corrected	reader+judge	a	open		0.5:58/0.5 0.5:64/0.5 1:61/0.5 1:64/0.5 1:67/0.5 1.5:58/0.5 1.5:61/0.5 1.5:64/0.5 2:61/0.5 2:64/0.5 2:67/0.5 2.5:58/0.5 2.5:61/0.5 2.5:64/0.5	
-dvo-fs/p-056/s00/t00/b01	dvo-fs	p-056	0	0	1	G2	1	G2	1	4	0	picked-held-out	corrected	reader+judge	c	open		2:90/0.75 2.75:88/0.25	
-dvo-fs/p-056/s00/t00/b02	dvo-fs	p-056	0	0	2	G2	1	G2	1	4	0	picked-held-out	corrected	reader+judge	c	open		0:82/1 1:83/1	
-dvo-fs/p-056/s00/t00/b03	dvo-fs	p-056	0	0	3	G2	1	G2	1	4	0	picked-held-out	corrected	reader+judge	c	open		2:88/0.75 2.75:86/0.25	
-dvo-fs/p-056/s00/t00/b04	dvo-fs	p-056	0	0	4	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:80/1 1:81/1	
-dvo-fs/p-056/s00/t00/b05	dvo-fs	p-056	0	0	5	G2	1	G2	1	4	0	picked-held-out	corrected	reader+judge	c	open		2:79/1 2:91/0.75 2.75:89/0.25	
-dvo-fs/p-056/s00/t14/b01	dvo-fs	p-056	0	14	1	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	a	open	same	0.5:71/0.5~ 1:71/0.25 1.25:70/0.25 1.5:72/0.25 1.75:71/0.25 2:71/0.5	
-dvo-fs/p-056/s00/t14/b02	dvo-fs	p-056	0	14	2	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-056/s00/t14/b03	dvo-fs	p-056	0	14	3	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	a	open	same	0.5:76/0.5~ 1:76/0.25 1.25:75/0.25 1.5:78/0.25 1.75:76/0.25 2:73/0.25 2.25:71/0.25 2.5:74/0.25 2.75:73/0.25	
-dvo-fs/p-056/s00/t14/b04	dvo-fs	p-056	0	14	4	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	a	open	same	0:74/2~ 2:74/0.5	
-dvo-fs/p-056/s00/t14/b05	dvo-fs	p-056	0	14	5	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	a	open	same	0.5:74/0.5~ 1:74/0.25 1.25:73/0.25 1.5:76/0.25 1.75:74/0.25 2:71/0.25 2.25:70/0.25 2.5:72/0.25 2.75:71/0.25	
-dvo-fs/p-056/s00/t16/b01	dvo-fs	p-056	0	16	1	C3	1	C3	1	4	0	picked-held-out	tools_right	reader	a	open	differ	0.5:51/0.5~ 0.5:54/0.5~ 1:51/0.5 1:54/0.5 1.5:51/0.5 1.5:54/0.5 2:51/0.5 2:54/0.5 2.5:51/0.5 2.5:54/0.5	
-dvo-fs/p-056/s00/t16/b02	dvo-fs	p-056	0	16	2	C3	1	C3	1	4	0	picked-held-out	tools_right	reader	a	open	differ	0.5:52/0.5~ 0.5:59/0.5~ 1:52/0.5 1:59/0.5 1.5:52/0.5 1.5:59/0.5 2:52/0.5 2:59/0.5 2.5:52/0.5 2.5:59/0.5	
-dvo-fs/p-056/s00/t16/b03	dvo-fs	p-056	0	16	3	C3	1	C3	1	4	0	picked-held-out	tools_right	reader	a	open	differ	0.5:55/0.5~ 0.5:57/0.5~ 0.5:64/0.5~ 1:55/0.5 1:57/0.5 1:64/0.5 1.5:55/0.5 1.5:57/0.5 1.5:64/0.5 2:55/0.5 2:57/0.5 2:64/0.5 2.5:55/0.5 2.5:57/0.5 2.5:64/0.5	
-dvo-fs/p-056/s00/t16/b04	dvo-fs	p-056	0	16	4	C3	1	C3	1	4	0	picked-held-out	tools_right	reader	a	open	differ	0.5:50/0.5~ 0.5:57/0.5~ 0.5:60/0.5~ 1:50/0.5 1:57/0.5 1:60/0.5 1.5:50/0.5 1.5:57/0.5 1.5:60/0.5 2:50/0.5 2:57/0.5 2:60/0.5 2.5:50/0.5 2.5:57/0.5 2.5:60/0.5	
-dvo-fs/p-056/s00/t16/b05	dvo-fs	p-056	0	16	5	C3	1	C3	1	4	0	picked-held-out	tools_right	reader	a	open	differ	0.5:53/0.5~ 0.5:55/0.5~ 0.5:62/0.5~ 1:53/0.5 1:55/0.5 1:62/0.5 1.5:53/0.5 1.5:55/0.5 1.5:62/0.5 2:50/0.5 2:53/0.5 2:59/0.25 2.25:58/0.25 2.5:50/0.5 2.5:53/0.5 2.5:60/0.25 2.75:59/0.25	
+dvo-fs/p-056/s00/t00/b01	dvo-fs	p-056	0	0	1	G2	1	G2	1	3	0	picked-held-out	corrected	reader+judge	c	open		2:90/0.75 2.75:88/0.25	
+dvo-fs/p-056/s00/t00/b02	dvo-fs	p-056	0	0	2	G2	1	G2	1	3	0	picked-held-out	corrected	reader+judge	c	open		0:82/1 1:83/1	
+dvo-fs/p-056/s00/t00/b03	dvo-fs	p-056	0	0	3	G2	1	G2	1	3	0	picked-held-out	corrected	reader+judge	c	open		2:88/0.75 2.75:86/0.25	
+dvo-fs/p-056/s00/t00/b04	dvo-fs	p-056	0	0	4	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:80/1 1:81/1	
+dvo-fs/p-056/s00/t00/b05	dvo-fs	p-056	0	0	5	G2	1	G2	1	3	0	picked-held-out	corrected	reader+judge	c	open		2:79/1 2:91/0.75 2.75:89/0.25	
+dvo-fs/p-056/s00/t14/b01	dvo-fs	p-056	0	14	1	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	a	open	same	0.5:71/0.5~ 1:71/0.25 1.25:70/0.25 1.5:72/0.25 1.75:71/0.25 2:71/0.5	
+dvo-fs/p-056/s00/t14/b02	dvo-fs	p-056	0	14	2	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-056/s00/t14/b03	dvo-fs	p-056	0	14	3	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	a	open	same	0.5:76/0.5~ 1:76/0.25 1.25:75/0.25 1.5:78/0.25 1.75:76/0.25 2:73/0.25 2.25:71/0.25 2.5:74/0.25 2.75:73/0.25	
+dvo-fs/p-056/s00/t14/b04	dvo-fs	p-056	0	14	4	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	a	open	same	0:74/2~ 2:74/0.5	
+dvo-fs/p-056/s00/t14/b05	dvo-fs	p-056	0	14	5	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	a	open	same	0.5:74/0.5~ 1:74/0.25 1.25:73/0.25 1.5:76/0.25 1.75:74/0.25 2:71/0.25 2.25:70/0.25 2.5:72/0.25 2.75:71/0.25	
+dvo-fs/p-056/s00/t16/b01	dvo-fs	p-056	0	16	1	C3	1	C3	1	3	0	picked-held-out	tools_right	reader	a	open	differ	0.5:51/0.5~ 0.5:54/0.5~ 1:51/0.5 1:54/0.5 1.5:51/0.5 1.5:54/0.5 2:51/0.5 2:54/0.5 2.5:51/0.5 2.5:54/0.5	
+dvo-fs/p-056/s00/t16/b02	dvo-fs	p-056	0	16	2	C3	1	C3	1	3	0	picked-held-out	tools_right	reader	a	open	differ	0.5:52/0.5~ 0.5:59/0.5~ 1:52/0.5 1:59/0.5 1.5:52/0.5 1.5:59/0.5 2:52/0.5 2:59/0.5 2.5:52/0.5 2.5:59/0.5	
+dvo-fs/p-056/s00/t16/b03	dvo-fs	p-056	0	16	3	C3	1	C3	1	3	0	picked-held-out	tools_right	reader	a	open	differ	0.5:55/0.5~ 0.5:57/0.5~ 0.5:64/0.5~ 1:55/0.5 1:57/0.5 1:64/0.5 1.5:55/0.5 1.5:57/0.5 1.5:64/0.5 2:55/0.5 2:57/0.5 2:64/0.5 2.5:55/0.5 2.5:57/0.5 2.5:64/0.5	
+dvo-fs/p-056/s00/t16/b04	dvo-fs	p-056	0	16	4	C3	1	C3	1	3	0	picked-held-out	tools_right	reader	a	open	differ	0.5:50/0.5~ 0.5:57/0.5~ 0.5:60/0.5~ 1:50/0.5 1:57/0.5 1:60/0.5 1.5:50/0.5 1.5:57/0.5 1.5:60/0.5 2:50/0.5 2:57/0.5 2:60/0.5 2.5:50/0.5 2.5:57/0.5 2.5:60/0.5	
+dvo-fs/p-056/s00/t16/b05	dvo-fs	p-056	0	16	5	C3	1	C3	1	3	0	picked-held-out	tools_right	reader	a	open	differ	0.5:53/0.5~ 0.5:55/0.5~ 0.5:62/0.5~ 1:53/0.5 1:55/0.5 1:62/0.5 1.5:53/0.5 1.5:55/0.5 1.5:62/0.5 2:50/0.5 2:53/0.5 2:59/0.25 2.25:58/0.25 2.5:50/0.5 2.5:53/0.5 2.5:60/0.25 2.75:59/0.25	
 dvo-fs/p-057/s00/t18/b01	dvo-fs	p-057	0	18	1	F4	1	F4	1	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/1	
-dvo-fs/p-057/s00/t18/b02	dvo-fs	p-057	0	18	2	F4	1	F4	1	4	0	picked-held-out	tools_right	reader	b	accepted	same	R	
-dvo-fs/p-057/s00/t18/b03	dvo-fs	p-057	0	18	3	F4	1	F4	1	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/2 2:48/1	
-dvo-fs/p-057/s00/t18/b04	dvo-fs	p-057	0	18	4	F4	1	F4	1	4	0	picked-held-out	tools_right	reader	b	accepted	same	1:48/1	
-dvo-fs/p-057/s00/t18/b05	dvo-fs	p-057	0	18	5	F4	1	F4	1	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/1 2:47/1	
-dvo-fs/p-057/s00/t18/b06	dvo-fs	p-057	0	18	6	F4	1	F4	1	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/1 1:47/1 2:48/1	
-dvo-fs/p-058/s00/t09/b01	dvo-fs	p-058	0	9	1	F4	0	F4	0	4	0	picked-held-out	tools_right	reader	a	open	same	0:52/1 1:52/1 2.75:52/0.25	
-dvo-fs/p-058/s00/t09/b02	dvo-fs	p-058	0	9	2	F4	0	F4	0	4	0	picked-held-out	tools_right	reader	a	open	same	0:52/0.333333 0.333333:52/0.333333 0.666667:52/0.333333 1:52/1 2.75:52/0.25	
+dvo-fs/p-057/s00/t18/b02	dvo-fs	p-057	0	18	2	F4	1	F4	1	3	0	picked-held-out	tools_right	reader	b	accepted	same	R	
+dvo-fs/p-057/s00/t18/b03	dvo-fs	p-057	0	18	3	F4	1	F4	1	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/2 2:48/1	
+dvo-fs/p-057/s00/t18/b04	dvo-fs	p-057	0	18	4	F4	1	F4	1	3	0	picked-held-out	tools_right	reader	b	accepted	same	1:48/1	
+dvo-fs/p-057/s00/t18/b05	dvo-fs	p-057	0	18	5	F4	1	F4	1	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/1 2:47/1	
+dvo-fs/p-057/s00/t18/b06	dvo-fs	p-057	0	18	6	F4	1	F4	1	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/1 1:47/1 2:48/1	
+dvo-fs/p-058/s00/t09/b01	dvo-fs	p-058	0	9	1	F4	0	F4	0	3	0	picked-held-out	tools_right	reader	a	open	same	0:52/1 1:52/1 2.75:52/0.25	
+dvo-fs/p-058/s00/t09/b02	dvo-fs	p-058	0	9	2	F4	0	F4	0	3	0	picked-held-out	tools_right	reader	a	open	same	0:52/0.333333 0.333333:52/0.333333 0.666667:52/0.333333 1:52/1 2.75:52/0.25	
 dvo-fs/p-058/s00/t09/b03	dvo-fs	p-058	0	9	3	F4	0	F4	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:52/1 1:52/0.5	
 dvo-fs/p-058/s00/t09/b04	dvo-fs	p-058	0	9	4	F4	0	F4	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-058/s00/t09/b05	dvo-fs	p-058	0	9	5	F4	0	F4	0	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-058/s00/t09/b05	dvo-fs	p-058	0	9	5	F4	0	F4	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
 dvo-fs/p-058/s00/t09/b06	dvo-fs	p-058	0	9	6	F4	0	F4	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
 dvo-fs/p-058/s00/t09/b07	dvo-fs	p-058	0	9	7	F4	0	F4	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-058/s00/t09/b08	dvo-fs	p-058	0	9	8	F4	0	F4	0	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-058/s00/t10/b01	dvo-fs	p-058	0	10	1	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:76/1.5 1.5:76/0.5 2:78/0.5 2.5:76/0.25 2.75:74/0.25	
-dvo-fs/p-058/s00/t10/b02	dvo-fs	p-058	0	10	2	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:73/1.5 1.5:73/0.5 2:74/0.5 2.5:73/0.25 2.75:70/0.25	
+dvo-fs/p-058/s00/t09/b08	dvo-fs	p-058	0	9	8	F4	0	F4	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-058/s00/t10/b01	dvo-fs	p-058	0	10	1	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:76/1.5 1.5:76/0.5 2:78/0.5 2.5:76/0.25 2.75:74/0.25	
+dvo-fs/p-058/s00/t10/b02	dvo-fs	p-058	0	10	2	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:73/1.5 1.5:73/0.5 2:74/0.5 2.5:73/0.25 2.75:70/0.25	
 dvo-fs/p-058/s00/t10/b03	dvo-fs	p-058	0	10	3	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/1.5 1.5:67/0.5 2:67/0.5 2.5:67/0.5	
 dvo-fs/p-058/s00/t10/b04	dvo-fs	p-058	0	10	4	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/0.75 0.75:67/0.25 1:67/1 2:67/0.5 2.5:67/0.25 2.75:67/0.25	
-dvo-fs/p-058/s00/t10/b05	dvo-fs	p-058	0	10	5	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/2 2:67/1	
+dvo-fs/p-058/s00/t10/b05	dvo-fs	p-058	0	10	5	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/2 2:67/1	
 dvo-fs/p-058/s00/t10/b06	dvo-fs	p-058	0	10	6	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/3~	
 dvo-fs/p-058/s00/t10/b07	dvo-fs	p-058	0	10	7	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	open	same	0:67/3~	
-dvo-fs/p-058/s00/t10/b08	dvo-fs	p-058	0	10	8	G2	1	G2	1	4	0	picked-held-out	tools_right	reader	c	open	differ	0:67/3~	
+dvo-fs/p-058/s00/t10/b08	dvo-fs	p-058	0	10	8	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	c	open	differ	0:67/3~	
 dvo-fs/p-060/s00/t06/b01	dvo-fs	p-060	0	6	1	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:65/2 2:61/0.5 2.5:63/0.5	
 dvo-fs/p-060/s00/t06/b02	dvo-fs	p-060	0	6	2	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:65/1.5 1.5:61/0.5 2:63/0.5 2.5:65/0.5	
 dvo-fs/p-060/s00/t06/b03	dvo-fs	p-060	0	6	3	G2	0	G2	0	3	0	picked-held-out	corrected	reader+judge	b	open		0:69/2 0:72/2 2:65/0.5 2:69/0.5 2.5:67/0.5 2.5:70/0.5	
@@ -773,40 +773,40 @@ dvo-fs/p-063/s00/t16/b06	dvo-fs	p-063	0	16	6	C3	1	C3	1	3	0	picked-train	tools_ri
 dvo-fs/p-063/s00/t16/b07	dvo-fs	p-063	0	16	7	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	accepted	same	0:52/0.5 0:55/0.5 0.5:54/0.5 0.5:57/0.5 1:55/0.5 1:59/0.5 1.5:54/0.5 1.5:57/0.5 2:52/0.5 2:55/0.5 2.5:54/0.5 2.5:57/0.5	
 dvo-fs/p-063/s00/t16/b08	dvo-fs	p-063	0	16	8	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	same	0:55/0.5 0:59/0.5 0.5:54/0.5 0.5:57/0.5 1:52/0.5 1:55/0.5 1.5:54/0.5 1.5:57/0.5 2:52/0.5 2:55/0.5 2.5:54/0.5 2.5:57/0.5	
 dvo-fs/p-063/s00/t16/b09	dvo-fs	p-063	0	16	9	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	same	0:55/0.5 0:59/0.5 0.5:54/0.5 0.5:57/0.5 1:52/0.5 1:55/0.5 1.5:54/0.5 1.5:57/0.5 2:52/0.5 2:55/0.5 2.5:54/0.5 2.5:57/0.5	
-dvo-fs/p-064/s00/t17/b01	dvo-fs	p-064	0	17	1	C4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	same	R	
-dvo-fs/p-064/s00/t17/b02	dvo-fs	p-064	0	17	2	C4	1	F4	1	4	0	picked-train	corrected	reader+judge	a	open		2:52/0.5	
-dvo-fs/p-064/s00/t17/b03	dvo-fs	p-064	0	17	3	C4	1	F4	1	4	0	picked-train	corrected	reader+judge	a	open		0:48/2 2:47/1	
-dvo-fs/p-064/s00/t17/b04	dvo-fs	p-064	0	17	4	C4	1	F4	1	4	0	picked-train	corrected	reader+judge	a	open		0:45/2 2:45/0.5	
-dvo-fs/p-064/s00/t17/b05	dvo-fs	p-064	0	17	5	C4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	same	0:50/1.5 2:43/0.5	
-dvo-fs/p-064/s00/t17/b06	dvo-fs	p-064	0	17	6	C4	1	F4	1	4	0	picked-train	corrected	reader+judge	a	open		0:48/1.5 2:42/0.5	
-dvo-fs/p-064/s00/t17/b07	dvo-fs	p-064	0	17	7	C4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	differ	0:47/1.5 2:47/1~	
-dvo-fs/p-065/s00/t04/b01	dvo-fs	p-065	0	4	1	G2	0	G2	0	4	0	picked-train	tools_right	reader	l	accepted	same	2:74/0.75 2.75:73/0.25	
-dvo-fs/p-065/s00/t04/b02	dvo-fs	p-065	0	4	2	G2	0	G2	0	4	0	picked-train	corrected	reader+judge	l	open		0:70/1 1:71/0.5 2:74/0.75 2.75:73/0.25	
-dvo-fs/p-065/s00/t16/b01	dvo-fs	p-065	0	16	1	C3	1	C3	1	4	0	picked-train	tools_right	reader	a	accepted	same	0:59/0.5 0.5:51/0.5 1:54/0.5 1.5:59/0.5 2:64/0.25 2.25:63/0.25 2.5:67/0.25 2.75:66/0.25	
-dvo-fs/p-065/s00/t16/b02	dvo-fs	p-065	0	16	2	C3	1	C3	1	4	0	picked-train	corrected	reader+judge	a	open		0.5:55/0.5~ 0.5:59/0.5~ 1:55/0.5 1:59/0.5 1.5:55/0.5 1.5:59/0.5 2:55/0.5 2:59/0.5 2.5:55/0.25 2.5:59/0.25 2.75:54/0.25 2.75:57/0.25	
-dvo-fs/p-065/s00/t16/b03	dvo-fs	p-065	0	16	3	C3	1	C3	1	4	0	picked-train	corrected	reader+judge	a	open		0.5:55/0.5~ 0.5:59/0.5~ 1:55/0.5 1:59/0.5 1.5:55/0.5 1.5:59/0.5 2:55/0.5 2:59/0.5 2.5:55/0.5 2.5:59/0.5	
+dvo-fs/p-064/s00/t17/b01	dvo-fs	p-064	0	17	1	C4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	same	R	
+dvo-fs/p-064/s00/t17/b02	dvo-fs	p-064	0	17	2	C4	1	F4	1	3	0	picked-train	corrected	reader+judge	a	open		2:52/0.5	
+dvo-fs/p-064/s00/t17/b03	dvo-fs	p-064	0	17	3	C4	1	F4	1	3	0	picked-train	corrected	reader+judge	a	open		0:48/2 2:47/1	
+dvo-fs/p-064/s00/t17/b04	dvo-fs	p-064	0	17	4	C4	1	F4	1	3	0	picked-train	corrected	reader+judge	a	open		0:45/2 2:45/0.5	
+dvo-fs/p-064/s00/t17/b05	dvo-fs	p-064	0	17	5	C4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	same	0:50/1.5 2:43/0.5	
+dvo-fs/p-064/s00/t17/b06	dvo-fs	p-064	0	17	6	C4	1	F4	1	3	0	picked-train	corrected	reader+judge	a	open		0:48/1.5 2:42/0.5	
+dvo-fs/p-064/s00/t17/b07	dvo-fs	p-064	0	17	7	C4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	differ	0:47/1.5 2:47/1~	
+dvo-fs/p-065/s00/t04/b01	dvo-fs	p-065	0	4	1	G2	0	G2	0	3	0	picked-train	tools_right	reader	l	accepted	same	2:74/0.75 2.75:73/0.25	
+dvo-fs/p-065/s00/t04/b02	dvo-fs	p-065	0	4	2	G2	0	G2	0	3	0	picked-train	corrected	reader+judge	l	open		0:70/1 1:71/0.5 2:74/0.75 2.75:73/0.25	
+dvo-fs/p-065/s00/t16/b01	dvo-fs	p-065	0	16	1	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	accepted	same	0:59/0.5 0.5:51/0.5 1:54/0.5 1.5:59/0.5 2:64/0.25 2.25:63/0.25 2.5:67/0.25 2.75:66/0.25	
+dvo-fs/p-065/s00/t16/b02	dvo-fs	p-065	0	16	2	C3	1	C3	1	3	0	picked-train	corrected	reader+judge	a	open		0.5:55/0.5~ 0.5:59/0.5~ 1:55/0.5 1:59/0.5 1.5:55/0.5 1.5:59/0.5 2:55/0.5 2:59/0.5 2.5:55/0.25 2.5:59/0.25 2.75:54/0.25 2.75:57/0.25	
+dvo-fs/p-065/s00/t16/b03	dvo-fs	p-065	0	16	3	C3	1	C3	1	3	0	picked-train	corrected	reader+judge	a	open		0.5:55/0.5~ 0.5:59/0.5~ 1:55/0.5 1:59/0.5 1.5:55/0.5 1.5:59/0.5 2:55/0.5 2:59/0.5 2.5:55/0.5 2.5:59/0.5	
 dvo-fs/p-065/s00/t16/b04	dvo-fs	p-065	0	16	4	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:57/0.5~ 0.5:60/0.5~ 1:57/0.5 1:60/0.5 1.5:57/0.5 1.5:60/0.5 2.5:59/0.5 2.5:62/0.5	
 dvo-fs/p-065/s00/t16/b05	dvo-fs	p-065	0	16	5	C3	1	C3	1	3	0	picked-train	corrected	reader+judge	a	open		0.5:58/0.5 0.5:64/0.5 1:64/0.5 1:67/0.5 1.5:61/0.5 1.5:64/0.5 2:64/0.5 2:67/0.5 2.5:61/0.5 2.5:64/0.5	
-dvo-fs/p-065/s00/t17/b01	dvo-fs	p-065	0	17	1	F4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	same	0:47/0.5 0.5:51/0.5 1:54/0.5 1.5:59/0.5 2:64/0.25 2.25:63/0.25 2.5:67/0.25 2.75:66/0.25	
-dvo-fs/p-065/s00/t17/b02	dvo-fs	p-065	0	17	2	F4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	differ	0.5:52/0.5 1:52/0.5 1.5:52/0.5 2:52/0.5 2.5:52/0.5	
-dvo-fs/p-065/s00/t17/b03	dvo-fs	p-065	0	17	3	F4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	differ	0:43/0.5 0.5:55/0.5 1:55/0.5 1.5:55/0.5 2:55/0.5 2.5:55/0.5	
+dvo-fs/p-065/s00/t17/b01	dvo-fs	p-065	0	17	1	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	same	0:47/0.5 0.5:51/0.5 1:54/0.5 1.5:59/0.5 2:64/0.25 2.25:63/0.25 2.5:67/0.25 2.75:66/0.25	
+dvo-fs/p-065/s00/t17/b02	dvo-fs	p-065	0	17	2	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:52/0.5 1:52/0.5 1.5:52/0.5 2:52/0.5 2.5:52/0.5	
+dvo-fs/p-065/s00/t17/b03	dvo-fs	p-065	0	17	3	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	differ	0:43/0.5 0.5:55/0.5 1:55/0.5 1.5:55/0.5 2:55/0.5 2.5:55/0.5	
 dvo-fs/p-065/s00/t17/b04	dvo-fs	p-065	0	17	4	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	differ	0:42/0.5 0.5:54/0.5 1:54/0.5 1.5:54/0.5 2:56/0.5 2.5:56/0.5	
 dvo-fs/p-065/s00/t17/b05	dvo-fs	p-065	0	17	5	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	same	0:46/0.5 0.5:58/1 1.5:58/0.5 2:58/0.5 2.5:58/0.5	
-dvo-fs/p-066/s00/t03/b01	dvo-fs	p-066	0	3	1	C4	1	C4	1	4	1	picked-train	corrected	reader+judge	a	open		0:59/2 0:62/2 2:61/1 2:64/1	
-dvo-fs/p-066/s00/t03/b02	dvo-fs	p-066	0	3	2	C4	1	C4	1	4	1	picked-train	tools_right	reader	a	accepted	same	0:63/3	
-dvo-fs/p-066/s00/t03/b03	dvo-fs	p-066	0	3	3	C4	1	C4	1	4	1	picked-train	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-066/s00/t03/b04	dvo-fs	p-066	0	3	4	F4	1	C4	1	4	1	picked-train	tools_right	reader	a	open	same	0:57/3 0:59/3	
-dvo-fs/p-066/s00/t03/b05	dvo-fs	p-066	0	3	5	F4	1	C4	1	4	1	picked-train	tools_right	reader	a	open	same	0:42/0.5 0.5:54/1 0.5:59/0.5~ 1:59/0.25 1.25:58/0.25 1.5:54/0.5 1.5:60/0.25 1.75:59/0.25 2:51/0.5 2:59/0.5 2.5:51/0.5 2.5:59/0.5	
-dvo-fs/p-066/s00/t16/b01	dvo-fs	p-066	0	16	1	C3	1	C3	1	4	0	picked-train	tools_right	reader	a	open	differ	0.5:62/0.5~ 0.5:66/0.5~ 1:62/0.5 1:66/0.5 1.5:62/0.5 1.5:66/0.5 2.5:64/0.5 2.5:67/0.5	
-dvo-fs/p-066/s00/t16/b02	dvo-fs	p-066	0	16	2	C3	1	C3	1	4	0	picked-train	tools_right	reader	a	open	differ	0.5:69/0.5~ 0.5:72/0.5~ 1:69/0.5 1:72/0.5 1.5:69/0.5 1.5:72/0.5 2:69/0.5 2:72/0.5 2.5:69/0.5 2.5:72/0.5	
-dvo-fs/p-066/s00/t16/b03	dvo-fs	p-066	0	16	3	C3	1	C3	1	4	0	picked-train	tools_right	reader	a	open	differ	0.5:66/0.5~ 0.5:69/0.5~ 1:66/0.5 1:69/0.5 1.5:66/0.5 1.5:69/0.5 2:63/0.5 2:66/0.5 2.5:63/0.5 2.5:66/0.5	
-dvo-fs/p-066/s00/t16/b04	dvo-fs	p-066	0	16	4	C3	1	C3	1	4	0	picked-train	tools_right	reader	a	open	differ	0.5:59/0.5~ 0.5:63/0.5~ 1:59/0.5 1:63/0.5 1.5:59/0.5 1.5:63/0.5 2:59/0.5 2:63/0.5 2.5:59/0.5 2.5:63/0.5	
-dvo-fs/p-066/s00/t16/b05	dvo-fs	p-066	0	16	5	C3	1	C3	1	4	0	picked-train	tools_right	reader	a	open	differ	0.5:66/0.5~ 0.5:69/0.5~ 1:66/0.5 1:69/0.5 1.5:66/0.5 1.5:69/0.5 2:59/0.5 2:66/0.5 2.5:59/0.5 2.5:66/0.5	
-dvo-fs/p-066/s00/t17/b01	dvo-fs	p-066	0	17	1	F4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	same	0:47/0.5 0.5:59/0.5~ 1:59/0.5 1.5:59/0.5 2:49/0.5 2.5:61/0.5	
-dvo-fs/p-066/s00/t17/b02	dvo-fs	p-066	0	17	2	F4	1	F4	1	4	0	picked-train	tools_right	reader	a	accepted	same	0:51/0.5 0.5:63/0.5~ 1:63/0.5 1.5:63/0.5 2:63/0.5 2.5:63/0.5	
-dvo-fs/p-066/s00/t17/b03	dvo-fs	p-066	0	17	3	F4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	same	0:54/0.5 0.5:66/0.5~ 1:66/0.5 1.5:66/0.5 2:63/0.5 2.5:63/0.5	
-dvo-fs/p-066/s00/t17/b04	dvo-fs	p-066	0	17	4	F4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	same	0:45/0.5 0.5:57/0.5~ 1:57/0.5 1.5:57/0.5 2:57/0.5 2.5:57/0.5	
-dvo-fs/p-066/s00/t17/b05	dvo-fs	p-066	0	17	5	F4	1	F4	1	4	0	picked-train	tools_right	reader	a	open	same	0:42/0.5 0.5:54/0.5~ 1:54/0.5 1.5:54/0.5 2:51/0.5 2.5:51/0.5	
+dvo-fs/p-066/s00/t03/b01	dvo-fs	p-066	0	3	1	C4	1	C4	1	3	1	picked-train	corrected	reader+judge	a	open		0:59/2 0:62/2 2:61/1 2:64/1	
+dvo-fs/p-066/s00/t03/b02	dvo-fs	p-066	0	3	2	C4	1	C4	1	3	1	picked-train	tools_right	reader	a	accepted	same	0:63/3	
+dvo-fs/p-066/s00/t03/b03	dvo-fs	p-066	0	3	3	C4	1	C4	1	3	1	picked-train	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-066/s00/t03/b04	dvo-fs	p-066	0	3	4	F4	1	C4	1	3	1	picked-train	tools_right	reader	a	open	same	0:57/3 0:59/3	
+dvo-fs/p-066/s00/t03/b05	dvo-fs	p-066	0	3	5	F4	1	C4	1	3	1	picked-train	tools_right	reader	a	open	same	0:42/0.5 0.5:54/1 0.5:59/0.5~ 1:59/0.25 1.25:58/0.25 1.5:54/0.5 1.5:60/0.25 1.75:59/0.25 2:51/0.5 2:59/0.5 2.5:51/0.5 2.5:59/0.5	
+dvo-fs/p-066/s00/t16/b01	dvo-fs	p-066	0	16	1	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:62/0.5~ 0.5:66/0.5~ 1:62/0.5 1:66/0.5 1.5:62/0.5 1.5:66/0.5 2.5:64/0.5 2.5:67/0.5	
+dvo-fs/p-066/s00/t16/b02	dvo-fs	p-066	0	16	2	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:69/0.5~ 0.5:72/0.5~ 1:69/0.5 1:72/0.5 1.5:69/0.5 1.5:72/0.5 2:69/0.5 2:72/0.5 2.5:69/0.5 2.5:72/0.5	
+dvo-fs/p-066/s00/t16/b03	dvo-fs	p-066	0	16	3	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:66/0.5~ 0.5:69/0.5~ 1:66/0.5 1:69/0.5 1.5:66/0.5 1.5:69/0.5 2:63/0.5 2:66/0.5 2.5:63/0.5 2.5:66/0.5	
+dvo-fs/p-066/s00/t16/b04	dvo-fs	p-066	0	16	4	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:59/0.5~ 0.5:63/0.5~ 1:59/0.5 1:63/0.5 1.5:59/0.5 1.5:63/0.5 2:59/0.5 2:63/0.5 2.5:59/0.5 2.5:63/0.5	
+dvo-fs/p-066/s00/t16/b05	dvo-fs	p-066	0	16	5	C3	1	C3	1	3	0	picked-train	tools_right	reader	a	open	differ	0.5:66/0.5~ 0.5:69/0.5~ 1:66/0.5 1:69/0.5 1.5:66/0.5 1.5:69/0.5 2:59/0.5 2:66/0.5 2.5:59/0.5 2.5:66/0.5	
+dvo-fs/p-066/s00/t17/b01	dvo-fs	p-066	0	17	1	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	same	0:47/0.5 0.5:59/0.5~ 1:59/0.5 1.5:59/0.5 2:49/0.5 2.5:61/0.5	
+dvo-fs/p-066/s00/t17/b02	dvo-fs	p-066	0	17	2	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	accepted	same	0:51/0.5 0.5:63/0.5~ 1:63/0.5 1.5:63/0.5 2:63/0.5 2.5:63/0.5	
+dvo-fs/p-066/s00/t17/b03	dvo-fs	p-066	0	17	3	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	same	0:54/0.5 0.5:66/0.5~ 1:66/0.5 1.5:66/0.5 2:63/0.5 2.5:63/0.5	
+dvo-fs/p-066/s00/t17/b04	dvo-fs	p-066	0	17	4	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	same	0:45/0.5 0.5:57/0.5~ 1:57/0.5 1.5:57/0.5 2:57/0.5 2.5:57/0.5	
+dvo-fs/p-066/s00/t17/b05	dvo-fs	p-066	0	17	5	F4	1	F4	1	3	0	picked-train	tools_right	reader	a	open	same	0:42/0.5 0.5:54/0.5~ 1:54/0.5 1.5:54/0.5 2:51/0.5 2.5:51/0.5	
 dvo-fs/p-067/s00/t04/b01	dvo-fs	p-067	0	4	1	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	c	open	differ	2:66/1~ 2:78/1~	
 dvo-fs/p-067/s00/t04/b02	dvo-fs	p-067	0	4	2	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	c	open	differ	0:66/2 0:78/2 2:66/1~ 2:78/1~	
 dvo-fs/p-067/s00/t04/b03	dvo-fs	p-067	0	4	3	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	c	open	differ	0:66/2 0:78/2 2:66/1~ 2:78/1~	
@@ -831,31 +831,31 @@ dvo-fs/p-067/s00/t15/b03	dvo-fs	p-067	0	15	3	G2	1	G2	1	3	0	picked-held-out	tools
 dvo-fs/p-067/s00/t15/b04	dvo-fs	p-067	0	15	4	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:71/0.5 0.5:71/0.5~ 1:71/0.25 1.25:70/0.25 1.5:73/0.25 1.75:71/0.25 2:71/0.5 2.5:71/0.5	
 dvo-fs/p-067/s00/t15/b05	dvo-fs	p-067	0	15	5	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	a	open	same	0:71/0.25 0.25:70/0.25 0.5:73/0.25 0.75:71/0.25 1:71/0.25 1.25:70/0.25 1.5:73/0.25 1.75:71/0.25 2:71/0.25 2.25:70/0.25 2.5:73/0.25 2.75:71/0.25	
 dvo-fs/p-067/s00/t15/b06	dvo-fs	p-067	0	15	6	G2	1	G2	1	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:71/1 0:81/1	
-dvo-fs/p-071/s00/t02/b01	dvo-fs	p-071	0	2	1	G2	-2	G2	-2	4	0	picked-train	tools_right	reader	b	accepted	same	0:64/3	
-dvo-fs/p-071/s00/t02/b02	dvo-fs	p-071	0	2	2	G2	-2	G2	-2	4	0	picked-train	tools_right	reader+judge	b	open	same	0:60/3 0:64/2 2:63/1	
-dvo-fs/p-071/s00/t02/b03	dvo-fs	p-071	0	2	3	G2	-2	G2	-2	4	0	picked-train	tools_right	reader	b	accepted	same	0:58/3 0:62/3	
-dvo-fs/p-071/s00/t02/b04	dvo-fs	p-071	0	2	4	G2	-2	G2	-2	4	0	picked-train	tools_right	reader	b	open	differ	0:57/3~ 0:62/3~	
-dvo-fs/p-071/s00/t02/b05	dvo-fs	p-071	0	2	5	G2	-2	G2	-2	4	0	picked-train	tools_right	reader	b	accepted	same	0:57/3 0:62/3	
+dvo-fs/p-071/s00/t02/b01	dvo-fs	p-071	0	2	1	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	accepted	same	0:64/3	
+dvo-fs/p-071/s00/t02/b02	dvo-fs	p-071	0	2	2	G2	-2	G2	-2	3	0	picked-train	tools_right	reader+judge	b	open	same	0:60/3 0:64/2 2:63/1	
+dvo-fs/p-071/s00/t02/b03	dvo-fs	p-071	0	2	3	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	accepted	same	0:58/3 0:62/3	
+dvo-fs/p-071/s00/t02/b04	dvo-fs	p-071	0	2	4	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	open	differ	0:57/3~ 0:62/3~	
+dvo-fs/p-071/s00/t02/b05	dvo-fs	p-071	0	2	5	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	accepted	same	0:57/3 0:62/3	
 dvo-fs/p-071/s00/t02/b06	dvo-fs	p-071	0	2	6	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	accepted	same	0:58/0.5 0:62/0.5	
 dvo-fs/p-071/s00/t02/b07	dvo-fs	p-071	0	2	7	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	accepted	same	0.5:70/1 0.5:74/1 1.5:70/1 1.5:74/1 2.5:70/0.5 2.5:74/0.5	
 dvo-fs/p-071/s00/t02/b08	dvo-fs	p-071	0	2	8	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	accepted	same	0.5:70/1 0.5:74/1 1.5:70/1 1.5:74/1 2.5:70/0.5 2.5:74/0.5	
 dvo-fs/p-071/s00/t02/b09	dvo-fs	p-071	0	2	9	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	accepted	same	0.5:70/1 0.5:74/1 1.5:70/1 1.5:74/1 2.5:70/0.5 2.5:74/0.5	
 dvo-fs/p-071/s00/t02/b10	dvo-fs	p-071	0	2	10	G2	-2	G2	-2	3	0	picked-train	tools_right	reader	b	accepted	same	0.5:70/0.5 0.5:74/0.5 1.5:70/0.5 1.5:74/0.5 2.5:74/0.5 2.5:78/0.5	
-dvo-fs/p-071/s00/t03/b01	dvo-fs	p-071	0	3	1	F4	1	F4	1	4	0	picked-train	tools_right	reader	b	accepted	same	0:49/3 0:56/3	
-dvo-fs/p-071/s00/t03/b02	dvo-fs	p-071	0	3	2	F4	1	F4	1	4	0	picked-train	tools_right	reader	b	accepted	same	0:42/3 0:54/3	
-dvo-fs/p-071/s00/t03/b03	dvo-fs	p-071	0	3	3	F4	1	F4	1	4	0	picked-train	tools_right	reader	b	accepted	same	0:47/3 0:52/3	
-dvo-fs/p-071/s00/t03/b04	dvo-fs	p-071	0	3	4	F4	1	F4	1	4	0	picked-train	tools_right	reader	b	accepted	differ	0:35/3~ 0:52/3	
-dvo-fs/p-071/s00/t03/b05	dvo-fs	p-071	0	3	5	F4	1	F4	1	4	0	picked-train	tools_right	reader	b	accepted	same	0:35/3 0:51/3	
+dvo-fs/p-071/s00/t03/b01	dvo-fs	p-071	0	3	1	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	same	0:49/3 0:56/3	
+dvo-fs/p-071/s00/t03/b02	dvo-fs	p-071	0	3	2	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	same	0:42/3 0:54/3	
+dvo-fs/p-071/s00/t03/b03	dvo-fs	p-071	0	3	3	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	same	0:47/3 0:52/3	
+dvo-fs/p-071/s00/t03/b04	dvo-fs	p-071	0	3	4	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	differ	0:35/3~ 0:52/3	
+dvo-fs/p-071/s00/t03/b05	dvo-fs	p-071	0	3	5	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	same	0:35/3 0:51/3	
 dvo-fs/p-071/s00/t03/b06	dvo-fs	p-071	0	3	6	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	same	0:40/0.5 0:52/0.5 2:43/0.75 2:55/0.75 2.75:42/0.25 2.75:54/0.25	
 dvo-fs/p-071/s00/t03/b07	dvo-fs	p-071	0	3	7	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	same	0:39/1 0:51/1 1:40/1 1:52/1 2:43/0.75 2:55/0.75 2.75:42/0.25 2.75:54/0.25	
 dvo-fs/p-071/s00/t03/b08	dvo-fs	p-071	0	3	8	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	same	0:39/1 0:51/1 1:40/1 1:52/1 2:43/0.75 2:55/0.75 2.75:42/0.25 2.75:54/0.25	
 dvo-fs/p-071/s00/t03/b09	dvo-fs	p-071	0	3	9	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	accepted	same	0:39/1 0:51/1 1:40/1 1:52/1 2:43/1 2:55/1	
 dvo-fs/p-071/s00/t03/b10	dvo-fs	p-071	0	3	10	F4	1	F4	1	3	0	picked-train	tools_right	reader	b	open	same	0:47/1 0:59/1 1:52/1 1:64/1 2:55/1 2:67/1	
-dvo-fs/p-071/s00/t05/b01	dvo-fs	p-071	0	5	1	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	accepted	same	0:74/3	
-dvo-fs/p-071/s00/t05/b02	dvo-fs	p-071	0	5	2	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	accepted	same	0:74/3	
-dvo-fs/p-071/s00/t05/b03	dvo-fs	p-071	0	5	3	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	accepted	same	0:69/1	
-dvo-fs/p-071/s00/t05/b04	dvo-fs	p-071	0	5	4	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	open	differ	0:57/3~ 0:69/3~	
-dvo-fs/p-071/s00/t05/b05	dvo-fs	p-071	0	5	5	G2	0	G2	0	4	0	picked-train	tools_right	reader	a	open	same	0:57/3 0:69/3~	
+dvo-fs/p-071/s00/t05/b01	dvo-fs	p-071	0	5	1	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	accepted	same	0:74/3	
+dvo-fs/p-071/s00/t05/b02	dvo-fs	p-071	0	5	2	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	accepted	same	0:74/3	
+dvo-fs/p-071/s00/t05/b03	dvo-fs	p-071	0	5	3	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	accepted	same	0:69/1	
+dvo-fs/p-071/s00/t05/b04	dvo-fs	p-071	0	5	4	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	open	differ	0:57/3~ 0:69/3~	
+dvo-fs/p-071/s00/t05/b05	dvo-fs	p-071	0	5	5	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	open	same	0:57/3 0:69/3~	
 dvo-fs/p-071/s00/t05/b06	dvo-fs	p-071	0	5	6	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	accepted	same	0:62/0.5 0:69/0.5	
 dvo-fs/p-071/s00/t05/b07	dvo-fs	p-071	0	5	7	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	open	differ	2:57/1~ 2:69/1~	
 dvo-fs/p-071/s00/t05/b08	dvo-fs	p-071	0	5	8	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	open	differ	0:57/2 0:69/2 2:57/1~ 2:69/1~	
@@ -1023,117 +1023,117 @@ dvo-fs/p-087/s00/t08/b01	dvo-fs	p-087	0	8	1	F4	-3	F4	-3	4	0	picked-train	tools_r
 dvo-fs/p-087/s00/t08/b02	dvo-fs	p-087	0	8	2	F4	-3	F4	-3	4	0	picked-train	tools_right	reader	l	accepted	same	0:36/1 0:48/1	
 dvo-fs/p-087/s00/t08/b03	dvo-fs	p-087	0	8	3	F4	-3	F4	-3	4	0	picked-train	corrected	reader+judge	l	accepted		2:43/2~	
 dvo-fs/p-088/s00/t04/b01	dvo-fs	p-088	0	4	1	G2	0	G2	0	2	0	picked-train	tools_right	reader	l	accepted	same	0:60/1 0:72/1	
-dvo-fs/p-088/s00/t04/b02	dvo-fs	p-088	0	4	2	G2	0	G2	0	3	0	picked-train	tools_right	reader	l	accepted	same	1.75:58/0.25 1.75:67/0.25	
-dvo-fs/p-088/s00/t04/b03	dvo-fs	p-088	0	4	3	G2	0	G2	0	3	0	picked-train	corrected	reader+judge	l	open		0:60/2~ 0:68/1 1:70/0.75	
+dvo-fs/p-088/s00/t04/b02	dvo-fs	p-088	0	4	2	G2	0	G2	0	2	0	picked-train	tools_right	reader	l	accepted	same	1.75:58/0.25 1.75:67/0.25	
+dvo-fs/p-088/s00/t04/b03	dvo-fs	p-088	0	4	3	G2	0	G2	0	2	0	picked-train	corrected	reader+judge	l	open		0:60/2~ 0:68/1 1:70/0.75	
 dvo-fs/p-088/s00/t04/b04	dvo-fs	p-088	0	4	4	G2	0	G2	0	3	0	picked-train	tools_right	reader	l	accepted	same	0:60/0.5	
-dvo-fs/p-090/s00/t19/b01	dvo-fs	p-090	0	19	1	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:61/0.5 1.5:54/0.5 1.5:58/0.5	
-dvo-fs/p-090/s00/t19/b02	dvo-fs	p-090	0	19	2	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:61/0.5 1.5:60/0.5 1.5:63/0.5	
-dvo-fs/p-090/s00/t19/b03	dvo-fs	p-090	0	19	3	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:62/0.5 1.5:60/0.5 1.5:63/0.5	
-dvo-fs/p-090/s00/t19/b04	dvo-fs	p-090	0	19	4	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:62/0.5 1.5:58/0.5 1.5:62/0.5	
-dvo-fs/p-090/s00/t19/b05	dvo-fs	p-090	0	19	5	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:61/0.5 1.5:58/0.5 1.5:61/0.5	
-dvo-fs/p-090/s00/t19/b06	dvo-fs	p-090	0	19	6	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:56/0.5 0.5:60/0.5 1.5:56/0.5 1.5:59/0.5	
-dvo-fs/p-090/s00/t19/b07	dvo-fs	p-090	0	19	7	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:55/0.5 0:58/0.5	
-dvo-fs/p-090/s00/t19/b08	dvo-fs	p-090	0	19	8	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	R	
-dvo-fs/p-090/s00/t19/b09	dvo-fs	p-090	0	19	9	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	open	differ	0:56/2~	
-dvo-fs/p-094/s00/t19/b01	dvo-fs	p-094	0	19	1	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	open	same	0:53/1.5 1.5:49/0.25 1.75:48/0.25	
-dvo-fs/p-094/s00/t19/b02	dvo-fs	p-094	0	19	2	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/2	
-dvo-fs/p-094/s00/t19/b03	dvo-fs	p-094	0	19	3	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:62/0.5 1.5:58/0.5 1.5:62/0.5	
-dvo-fs/p-094/s00/t19/b04	dvo-fs	p-094	0	19	4	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:54/0.5 0.5:58/0.5 1.5:54/0.5 1.5:58/0.5	
-dvo-fs/p-094/s00/t19/b05	dvo-fs	p-094	0	19	5	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	b	open		0.5:55/0.5 0.5:61/0.5 1.5:55/0.5 1.5:61/0.5	
-dvo-fs/p-094/s00/t19/b06	dvo-fs	p-094	0	19	6	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:54/0.5 0.5:61/0.5 1.5:60/0.5 1.5:63/0.5	
-dvo-fs/p-094/s00/t19/b07	dvo-fs	p-094	0	19	7	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:60/0.5 0.5:63/0.5 1.5:60/0.5 1.5:63/0.5	
-dvo-fs/p-094/s00/t19/b08	dvo-fs	p-094	0	19	8	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	open	same	0.5:58/0.5 0.5:61/0.5 1.5:58/0.5 1.5:60/0.5	
-dvo-fs/p-094/s00/t19/b09	dvo-fs	p-094	0	19	9	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:53/0.5 0.5:58/0.5 1.5:53/0.5 1.5:57/0.5	
-dvo-fs/p-094/s00/t19/b10	dvo-fs	p-094	0	19	10	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:58/0.5 0.5:58/0.5 0.5:62/0.5 1.5:60/0.5 1.5:63/0.5	
-dvo-fs/p-094/s00/t21/b01	dvo-fs	p-094	0	21	1	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	open	same	R	
-dvo-fs/p-094/s00/t21/b02	dvo-fs	p-094	0	21	2	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	R	
-dvo-fs/p-094/s00/t21/b03	dvo-fs	p-094	0	21	3	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/0.5 1:46/0.5	
-dvo-fs/p-094/s00/t21/b04	dvo-fs	p-094	0	21	4	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:51/0.5 1:51/0.5	
-dvo-fs/p-094/s00/t21/b05	dvo-fs	p-094	0	21	5	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	open	same	0:45/0.5 1:45/0.5	
-dvo-fs/p-094/s00/t21/b06	dvo-fs	p-094	0	21	6	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	open	same	0:45/0.5 1:44/0.5 1.5:54/0.5	
-dvo-fs/p-094/s00/t21/b07	dvo-fs	p-094	0	21	7	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:53/0.5 1:53/0.5	
-dvo-fs/p-094/s00/t21/b08	dvo-fs	p-094	0	21	8	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:54/0.5 1:51/0.5	
-dvo-fs/p-094/s00/t21/b09	dvo-fs	p-094	0	21	9	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:53/0.5 1:41/0.5	
-dvo-fs/p-094/s00/t21/b10	dvo-fs	p-094	0	21	10	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/0.5	
-dvo-fs/p-096/s00/t10/b01	dvo-fs	p-096	0	10	1	G2	-5	G2	-5	4	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-096/s00/t10/b02	dvo-fs	p-096	0	10	2	G2	7	G2	-5	4	1	picked-held-out	corrected	reader+judge	a	open		0:64/2~ 0:68/2~ 0:71/2~ 0:76/1 1:75/1~	
-dvo-fs/p-096/s00/t10/b03	dvo-fs	p-096	0	10	3	G2	7	G2	-5	4	1	picked-held-out	corrected	reader+judge	a	open		0:64/1 0:68/1 0:71/1 0:75/1 1:64/1 1:69/1 1:73/1	
-dvo-fs/p-096/s00/t10/b04	dvo-fs	p-096	0	10	4	G2	7	G2	4	4	1	picked-held-out	corrected	reader+judge	a	open		0:63/2 0:66/2 0:69/2 0:72/1 1:71/0.5 1.5:69/0.5	
-dvo-fs/p-096/s00/t10/b05	dvo-fs	p-096	0	10	5	G2	7	G2	4	4	1	picked-held-out	corrected	reader+judge	a	open		0:64/0.5 0:68/1 0.5:59/0.5 1:61/0.5~ 1:64/0.5 1.5:61/0.5 1.5:64/0.5~ 1.5:69/0.5	
-dvo-fs/p-096/s00/t10/b06	dvo-fs	p-096	0	10	6	G2	7	G2	4	4	1	picked-held-out	corrected	reader+judge	a	open		0:64/0.5 0:66/1.5 0.5:63/0.25 0.75:61/0.25 1:63/0.5 1.5:61/0.5 1.5:68/0.5	
-dvo-fs/p-096/s00/t10/b07	dvo-fs	p-096	0	10	7	G2	7	G2	4	4	1	picked-held-out	corrected	reader+judge	a	open		0:59/1.5 0:68/1 1:71/0.75 1.5:69/0.5 1.75:73/0.125 1.875:75/0.125	
-dvo-fs/p-096/s00/t10/b08	dvo-fs	p-096	0	10	8	G2	7	G2	4	4	1	picked-held-out	corrected	reader+judge	a	open		0:64/0.75 0:68/0.75 0:71/0.75 0:76/0.75	
-dvo-fs/p-096/s00/t10/b09	dvo-fs	p-096	0	10	9	G2	7	G2	4	4	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t11/b01	dvo-fs	p-099	0	11	1	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	open	differ	0:36/2~ 0:48/2~	
-dvo-fs/p-099/s00/t11/b02	dvo-fs	p-099	0	11	2	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	open	differ	0:36/2~ 0:48/2~	
-dvo-fs/p-099/s00/t11/b03	dvo-fs	p-099	0	11	3	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	open	differ	0:36/2~ 0:48/2~	
-dvo-fs/p-099/s00/t11/b04	dvo-fs	p-099	0	11	4	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	open	differ	0:36/2~ 0:48/2~	
-dvo-fs/p-099/s00/t11/b05	dvo-fs	p-099	0	11	5	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	open	same	0:36/3 0:48/3	
-dvo-fs/p-099/s00/t11/b06	dvo-fs	p-099	0	11	6	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t11/b07	dvo-fs	p-099	0	11	7	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t11/b08	dvo-fs	p-099	0	11	8	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t11/b09	dvo-fs	p-099	0	11	9	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t11/b10	dvo-fs	p-099	0	11	10	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t19/b01	dvo-fs	p-099	0	19	1	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t19/b02	dvo-fs	p-099	0	19	2	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t19/b03	dvo-fs	p-099	0	19	3	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t19/b04	dvo-fs	p-099	0	19	4	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t19/b05	dvo-fs	p-099	0	19	5	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-099/s00/t19/b06	dvo-fs	p-099	0	19	6	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:63/0.5 0.75:60/0.25 0.75:63/0.25 1.25:60/0.5 1.25:63/0.5 1.75:60/0.25 1.75:63/0.25	
-dvo-fs/p-099/s00/t19/b07	dvo-fs	p-099	0	19	7	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	a	open	same	0.25:55/0.5 0.75:55/0.25 1:55/0.5 1.5:56/0.5	
-dvo-fs/p-099/s00/t19/b08	dvo-fs	p-099	0	19	8	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:65/0.5 0.75:65/0.25 1.25:65/0.5 1.75:65/0.25	
-dvo-fs/p-099/s00/t19/b09	dvo-fs	p-099	0	19	9	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:56/0.5 0.75:56/0.25 1:57/0.5 1.5:58/0.5	
-dvo-fs/p-099/s00/t19/b10	dvo-fs	p-099	0	19	10	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:58/0.5 0.75:58/0.25 1.25:58/0.5 1.75:58/0.25	
-dvo-fs/p-100/s00/t03/b01	dvo-fs	p-100	0	3	1	F4	-5	F4	-5	4	1	picked-held-out	tools_right	reader	a	accepted	same	0:44/0.5 0:56/0.5 0.5:42/0.25 0.5:54/0.25 0.75:41/0.25 0.75:53/0.25 1:41/0.5 1:53/0.5 1.5:40/0.5 1.5:52/0.5	
-dvo-fs/p-100/s00/t03/b02	dvo-fs	p-100	0	3	2	F4	-5	F4	-5	4	1	picked-held-out	tools_right	reader	a	accepted	same	0:41/1 0:53/1 1:36/0.5 1:48/0.5 1.5:48/0.5 1.5:60/0.5	
-dvo-fs/p-100/s00/t03/b03	dvo-fs	p-100	0	3	3	F4	-5	F4	-5	4	1	picked-held-out	tools_right	reader	a	open	same	0:47/0.5 0:59/0.5 0.5:50/0.5 0.5:62/0.5 1:53/0.5 1:65/0.5 1.5:60/0.5 1.5:72/0.5	
-dvo-fs/p-100/s00/t03/b04	dvo-fs	p-100	0	3	4	C4	-5	C4	-5	4	1	picked-held-out	corrected	reader+judge	a	open		0:59/0.5 0:71/0.5 0.5:56/0.5 0.5:68/0.5 1:53/0.5 1:65/0.5 1.5:47/0.5 1.5:59/0.5	
-dvo-fs/p-100/s00/t03/b05	dvo-fs	p-100	0	3	5	C4	-5	C4	-5	4	1	picked-held-out	corrected	reader+judge	a	open		0:51/0.5 0:63/0.5 0.5:50/0.5 0.5:62/0.5 1:48/0.5 1:60/0.5 1.5:47/0.5 1.5:59/0.5	
-dvo-fs/p-100/s00/t03/b06	dvo-fs	p-100	0	3	6	F4	-5	C4	-5	4	1	picked-held-out	tools_right	reader	a	open	same	0:44/0.5 0:56/0.5 0.5:43/0.5 0.5:55/0.5 1:48/0.5 1:60/0.5 1.5:47/0.5 1.5:59/0.5	
-dvo-fs/p-100/s00/t17/b01	dvo-fs	p-100	0	17	1	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:70/0.5 0.5:82/0.5 1:80/0.75 1.75:79/0.25	
-dvo-fs/p-100/s00/t17/b02	dvo-fs	p-100	0	17	2	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:80/1.5 1.5:80/0.5	
-dvo-fs/p-100/s00/t17/b03	dvo-fs	p-100	0	17	3	G2	-5	G2	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:74/0.125 0.375:77/0.125 0.75:77/0.125 0.875:80/0.125 1.25:77/0.125 1.375:80/0.125 1.75:74/0.125 1.875:77/0.125	
-dvo-fs/p-100/s00/t17/b04	dvo-fs	p-100	0	17	4	G2	-5	G2	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:74/0.125 0.375:77/0.125 0.75:71/0.125 0.875:74/0.125 1.25:68/0.125 1.375:71/0.125 1.75:68/0.125 1.875:71/0.125	
-dvo-fs/p-100/s00/t17/b05	dvo-fs	p-100	0	17	5	G2	-5	G2	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:65/0.125 0.375:68/0.125 0.75:65/0.125 0.875:68/0.125 1.25:65/0.125 1.375:68/0.125 1.75:65/0.125 1.875:68/0.125	
-dvo-fs/p-100/s00/t17/b06	dvo-fs	p-100	0	17	6	G2	-5	G2	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:62/0.125 0.375:65/0.125 0.75:62/0.125 0.875:65/0.125 1.25:62/0.125 1.375:65/0.125 1.75:62/0.125 1.875:65/0.125	
-dvo-fs/p-101/s02/t06/b01	dvo-fs	p-101	2	6	1	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:63/0.125 0.375:60/0.125 0.75:63/0.125 0.875:60/0.125 1.25:66/0.125 1.375:63/0.125 1.75:66/0.125 1.875:63/0.125	
-dvo-fs/p-101/s02/t06/b02	dvo-fs	p-101	2	6	2	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:69/0.125 0.375:66/0.125 0.75:69/0.125 0.875:66/0.125 1.25:75/0.125 1.375:72/0.125 1.75:75/0.125 1.875:72/0.125	
-dvo-fs/p-101/s02/t06/b03	dvo-fs	p-101	2	6	3	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:75/0.125 0.375:72/0.125 0.75:75/0.125 0.875:72/0.125 1.25:75/0.125 1.375:72/0.125 1.75:75/0.125 1.875:72/0.125	
-dvo-fs/p-101/s02/t06/b04	dvo-fs	p-101	2	6	4	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:72/0.125 0.375:69/0.125 0.75:66/0.125 0.875:63/0.125 1.25:66/0.125 1.375:63/0.125 1.75:66/0.125 1.875:63/0.125	
-dvo-fs/p-101/s02/t06/b05	dvo-fs	p-101	2	6	5	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:63/0.125 0.375:60/0.125 0.75:63/0.125 0.875:60/0.125 1.25:60/0.125 1.375:57/0.125 1.75:60/0.125 1.875:57/0.125	
-dvo-fs/p-101/s02/t06/b06	dvo-fs	p-101	2	6	6	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:58/0.5 1:59/0.5	
+dvo-fs/p-090/s00/t19/b01	dvo-fs	p-090	0	19	1	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:61/0.5 1.5:54/0.5 1.5:58/0.5	
+dvo-fs/p-090/s00/t19/b02	dvo-fs	p-090	0	19	2	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:61/0.5 1.5:60/0.5 1.5:63/0.5	
+dvo-fs/p-090/s00/t19/b03	dvo-fs	p-090	0	19	3	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:62/0.5 1.5:60/0.5 1.5:63/0.5	
+dvo-fs/p-090/s00/t19/b04	dvo-fs	p-090	0	19	4	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:62/0.5 1.5:58/0.5 1.5:62/0.5	
+dvo-fs/p-090/s00/t19/b05	dvo-fs	p-090	0	19	5	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:61/0.5 1.5:58/0.5 1.5:61/0.5	
+dvo-fs/p-090/s00/t19/b06	dvo-fs	p-090	0	19	6	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:56/0.5 0.5:60/0.5 1.5:56/0.5 1.5:59/0.5	
+dvo-fs/p-090/s00/t19/b07	dvo-fs	p-090	0	19	7	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:55/0.5 0:58/0.5	
+dvo-fs/p-090/s00/t19/b08	dvo-fs	p-090	0	19	8	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	R	
+dvo-fs/p-090/s00/t19/b09	dvo-fs	p-090	0	19	9	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	open	differ	0:56/2~	
+dvo-fs/p-094/s00/t19/b01	dvo-fs	p-094	0	19	1	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	open	same	0:53/1.5 1.5:49/0.25 1.75:48/0.25	
+dvo-fs/p-094/s00/t19/b02	dvo-fs	p-094	0	19	2	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:48/2	
+dvo-fs/p-094/s00/t19/b03	dvo-fs	p-094	0	19	3	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:58/0.5 0.5:62/0.5 1.5:58/0.5 1.5:62/0.5	
+dvo-fs/p-094/s00/t19/b04	dvo-fs	p-094	0	19	4	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:54/0.5 0.5:58/0.5 1.5:54/0.5 1.5:58/0.5	
+dvo-fs/p-094/s00/t19/b05	dvo-fs	p-094	0	19	5	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	b	open		0.5:55/0.5 0.5:61/0.5 1.5:55/0.5 1.5:61/0.5	
+dvo-fs/p-094/s00/t19/b06	dvo-fs	p-094	0	19	6	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:54/0.5 0.5:61/0.5 1.5:60/0.5 1.5:63/0.5	
+dvo-fs/p-094/s00/t19/b07	dvo-fs	p-094	0	19	7	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:60/0.5 0.5:63/0.5 1.5:60/0.5 1.5:63/0.5	
+dvo-fs/p-094/s00/t19/b08	dvo-fs	p-094	0	19	8	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	open	same	0.5:58/0.5 0.5:61/0.5 1.5:58/0.5 1.5:60/0.5	
+dvo-fs/p-094/s00/t19/b09	dvo-fs	p-094	0	19	9	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.5:53/0.5 0.5:58/0.5 1.5:53/0.5 1.5:57/0.5	
+dvo-fs/p-094/s00/t19/b10	dvo-fs	p-094	0	19	10	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:58/0.5 0.5:58/0.5 0.5:62/0.5 1.5:60/0.5 1.5:63/0.5	
+dvo-fs/p-094/s00/t21/b01	dvo-fs	p-094	0	21	1	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	open	same	R	
+dvo-fs/p-094/s00/t21/b02	dvo-fs	p-094	0	21	2	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	R	
+dvo-fs/p-094/s00/t21/b03	dvo-fs	p-094	0	21	3	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/0.5 1:46/0.5	
+dvo-fs/p-094/s00/t21/b04	dvo-fs	p-094	0	21	4	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:51/0.5 1:51/0.5	
+dvo-fs/p-094/s00/t21/b05	dvo-fs	p-094	0	21	5	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	open	same	0:45/0.5 1:45/0.5	
+dvo-fs/p-094/s00/t21/b06	dvo-fs	p-094	0	21	6	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	open	same	0:45/0.5 1:44/0.5 1.5:54/0.5	
+dvo-fs/p-094/s00/t21/b07	dvo-fs	p-094	0	21	7	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:53/0.5 1:53/0.5	
+dvo-fs/p-094/s00/t21/b08	dvo-fs	p-094	0	21	8	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:54/0.5 1:51/0.5	
+dvo-fs/p-094/s00/t21/b09	dvo-fs	p-094	0	21	9	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:53/0.5 1:41/0.5	
+dvo-fs/p-094/s00/t21/b10	dvo-fs	p-094	0	21	10	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/0.5	
+dvo-fs/p-096/s00/t10/b01	dvo-fs	p-096	0	10	1	G2	-5	G2	-5	2	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-096/s00/t10/b02	dvo-fs	p-096	0	10	2	G2	7	G2	-5	2	1	picked-held-out	corrected	reader+judge	a	open		0:64/2~ 0:68/2~ 0:71/2~ 0:76/1 1:75/1~	
+dvo-fs/p-096/s00/t10/b03	dvo-fs	p-096	0	10	3	G2	7	G2	-5	2	1	picked-held-out	corrected	reader+judge	a	open		0:64/1 0:68/1 0:71/1 0:75/1 1:64/1 1:69/1 1:73/1	
+dvo-fs/p-096/s00/t10/b04	dvo-fs	p-096	0	10	4	G2	7	G2	4	2	1	picked-held-out	corrected	reader+judge	a	open		0:63/2 0:66/2 0:69/2 0:72/1 1:71/0.5 1.5:69/0.5	
+dvo-fs/p-096/s00/t10/b05	dvo-fs	p-096	0	10	5	G2	7	G2	4	2	1	picked-held-out	corrected	reader+judge	a	open		0:64/0.5 0:68/1 0.5:59/0.5 1:61/0.5~ 1:64/0.5 1.5:61/0.5 1.5:64/0.5~ 1.5:69/0.5	
+dvo-fs/p-096/s00/t10/b06	dvo-fs	p-096	0	10	6	G2	7	G2	4	2	1	picked-held-out	corrected	reader+judge	a	open		0:64/0.5 0:66/1.5 0.5:63/0.25 0.75:61/0.25 1:63/0.5 1.5:61/0.5 1.5:68/0.5	
+dvo-fs/p-096/s00/t10/b07	dvo-fs	p-096	0	10	7	G2	7	G2	4	2	1	picked-held-out	corrected	reader+judge	a	open		0:59/1.5 0:68/1 1:71/0.75 1.5:69/0.5 1.75:73/0.125 1.875:75/0.125	
+dvo-fs/p-096/s00/t10/b08	dvo-fs	p-096	0	10	8	G2	7	G2	4	2	1	picked-held-out	corrected	reader+judge	a	open		0:64/0.75 0:68/0.75 0:71/0.75 0:76/0.75	
+dvo-fs/p-096/s00/t10/b09	dvo-fs	p-096	0	10	9	G2	7	G2	4	2	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t11/b01	dvo-fs	p-099	0	11	1	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	open	differ	0:36/2~ 0:48/2~	
+dvo-fs/p-099/s00/t11/b02	dvo-fs	p-099	0	11	2	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	open	differ	0:36/2~ 0:48/2~	
+dvo-fs/p-099/s00/t11/b03	dvo-fs	p-099	0	11	3	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	open	differ	0:36/2~ 0:48/2~	
+dvo-fs/p-099/s00/t11/b04	dvo-fs	p-099	0	11	4	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	open	differ	0:36/2~ 0:48/2~	
+dvo-fs/p-099/s00/t11/b05	dvo-fs	p-099	0	11	5	F4	-5	F4	-5	3	0	picked-held-out	tools_right	reader	a	open	same	0:36/3 0:48/3	
+dvo-fs/p-099/s00/t11/b06	dvo-fs	p-099	0	11	6	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t11/b07	dvo-fs	p-099	0	11	7	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t11/b08	dvo-fs	p-099	0	11	8	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t11/b09	dvo-fs	p-099	0	11	9	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t11/b10	dvo-fs	p-099	0	11	10	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t19/b01	dvo-fs	p-099	0	19	1	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t19/b02	dvo-fs	p-099	0	19	2	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t19/b03	dvo-fs	p-099	0	19	3	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t19/b04	dvo-fs	p-099	0	19	4	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t19/b05	dvo-fs	p-099	0	19	5	C3	-5	C3	-5	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-099/s00/t19/b06	dvo-fs	p-099	0	19	6	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:63/0.5 0.75:60/0.25 0.75:63/0.25 1.25:60/0.5 1.25:63/0.5 1.75:60/0.25 1.75:63/0.25	
+dvo-fs/p-099/s00/t19/b07	dvo-fs	p-099	0	19	7	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	a	open	same	0.25:55/0.5 0.75:55/0.25 1:55/0.5 1.5:56/0.5	
+dvo-fs/p-099/s00/t19/b08	dvo-fs	p-099	0	19	8	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:65/0.5 0.75:65/0.25 1.25:65/0.5 1.75:65/0.25	
+dvo-fs/p-099/s00/t19/b09	dvo-fs	p-099	0	19	9	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:56/0.5 0.75:56/0.25 1:57/0.5 1.5:58/0.5	
+dvo-fs/p-099/s00/t19/b10	dvo-fs	p-099	0	19	10	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:58/0.5 0.75:58/0.25 1.25:58/0.5 1.75:58/0.25	
+dvo-fs/p-100/s00/t03/b01	dvo-fs	p-100	0	3	1	F4	-5	F4	-5	2	1	picked-held-out	tools_right	reader	a	accepted	same	0:44/0.5 0:56/0.5 0.5:42/0.25 0.5:54/0.25 0.75:41/0.25 0.75:53/0.25 1:41/0.5 1:53/0.5 1.5:40/0.5 1.5:52/0.5	
+dvo-fs/p-100/s00/t03/b02	dvo-fs	p-100	0	3	2	F4	-5	F4	-5	2	1	picked-held-out	tools_right	reader	a	accepted	same	0:41/1 0:53/1 1:36/0.5 1:48/0.5 1.5:48/0.5 1.5:60/0.5	
+dvo-fs/p-100/s00/t03/b03	dvo-fs	p-100	0	3	3	F4	-5	F4	-5	2	1	picked-held-out	tools_right	reader	a	open	same	0:47/0.5 0:59/0.5 0.5:50/0.5 0.5:62/0.5 1:53/0.5 1:65/0.5 1.5:60/0.5 1.5:72/0.5	
+dvo-fs/p-100/s00/t03/b04	dvo-fs	p-100	0	3	4	C4	-5	C4	-5	2	1	picked-held-out	corrected	reader+judge	a	open		0:59/0.5 0:71/0.5 0.5:56/0.5 0.5:68/0.5 1:53/0.5 1:65/0.5 1.5:47/0.5 1.5:59/0.5	
+dvo-fs/p-100/s00/t03/b05	dvo-fs	p-100	0	3	5	C4	-5	C4	-5	2	1	picked-held-out	corrected	reader+judge	a	open		0:51/0.5 0:63/0.5 0.5:50/0.5 0.5:62/0.5 1:48/0.5 1:60/0.5 1.5:47/0.5 1.5:59/0.5	
+dvo-fs/p-100/s00/t03/b06	dvo-fs	p-100	0	3	6	F4	-5	C4	-5	2	1	picked-held-out	tools_right	reader	a	open	same	0:44/0.5 0:56/0.5 0.5:43/0.5 0.5:55/0.5 1:48/0.5 1:60/0.5 1.5:47/0.5 1.5:59/0.5	
+dvo-fs/p-100/s00/t17/b01	dvo-fs	p-100	0	17	1	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:70/0.5 0.5:82/0.5 1:80/0.75 1.75:79/0.25	
+dvo-fs/p-100/s00/t17/b02	dvo-fs	p-100	0	17	2	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:80/1.5 1.5:80/0.5	
+dvo-fs/p-100/s00/t17/b03	dvo-fs	p-100	0	17	3	G2	-5	G2	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:74/0.125 0.375:77/0.125 0.75:77/0.125 0.875:80/0.125 1.25:77/0.125 1.375:80/0.125 1.75:74/0.125 1.875:77/0.125	
+dvo-fs/p-100/s00/t17/b04	dvo-fs	p-100	0	17	4	G2	-5	G2	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:74/0.125 0.375:77/0.125 0.75:71/0.125 0.875:74/0.125 1.25:68/0.125 1.375:71/0.125 1.75:68/0.125 1.875:71/0.125	
+dvo-fs/p-100/s00/t17/b05	dvo-fs	p-100	0	17	5	G2	-5	G2	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:65/0.125 0.375:68/0.125 0.75:65/0.125 0.875:68/0.125 1.25:65/0.125 1.375:68/0.125 1.75:65/0.125 1.875:68/0.125	
+dvo-fs/p-100/s00/t17/b06	dvo-fs	p-100	0	17	6	G2	-5	G2	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:62/0.125 0.375:65/0.125 0.75:62/0.125 0.875:65/0.125 1.25:62/0.125 1.375:65/0.125 1.75:62/0.125 1.875:65/0.125	
+dvo-fs/p-101/s02/t06/b01	dvo-fs	p-101	2	6	1	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:63/0.125 0.375:60/0.125 0.75:63/0.125 0.875:60/0.125 1.25:66/0.125 1.375:63/0.125 1.75:66/0.125 1.875:63/0.125	
+dvo-fs/p-101/s02/t06/b02	dvo-fs	p-101	2	6	2	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:69/0.125 0.375:66/0.125 0.75:69/0.125 0.875:66/0.125 1.25:75/0.125 1.375:72/0.125 1.75:75/0.125 1.875:72/0.125	
+dvo-fs/p-101/s02/t06/b03	dvo-fs	p-101	2	6	3	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:75/0.125 0.375:72/0.125 0.75:75/0.125 0.875:72/0.125 1.25:75/0.125 1.375:72/0.125 1.75:75/0.125 1.875:72/0.125	
+dvo-fs/p-101/s02/t06/b04	dvo-fs	p-101	2	6	4	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:72/0.125 0.375:69/0.125 0.75:66/0.125 0.875:63/0.125 1.25:66/0.125 1.375:63/0.125 1.75:66/0.125 1.875:63/0.125	
+dvo-fs/p-101/s02/t06/b05	dvo-fs	p-101	2	6	5	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0.25:63/0.125 0.375:60/0.125 0.75:63/0.125 0.875:60/0.125 1.25:60/0.125 1.375:57/0.125 1.75:60/0.125 1.875:57/0.125	
+dvo-fs/p-101/s02/t06/b06	dvo-fs	p-101	2	6	6	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:58/0.5 1:59/0.5	
 dvo-fs/p-102/s00/t01/b05	dvo-fs	p-102	0	1	5	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	l	accepted	same	0:70/0.5 0.5:68/0.25 0.75:66/0.25 1:66/0.5	
-dvo-fs/p-102/s00/t01/b06	dvo-fs	p-102	0	1	6	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	l	accepted	same	R	
+dvo-fs/p-102/s00/t01/b06	dvo-fs	p-102	0	1	6	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	l	accepted	same	R	
 dvo-fs/p-102/s00/t01/b07	dvo-fs	p-102	0	1	7	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	l	open	same	1:75/1	
-dvo-fs/p-102/s00/t01/b08	dvo-fs	p-102	0	1	8	G2	-5	G2	-5	4	0	picked-held-out	tools_right	reader	l	accepted	same	0:72/0.5 0.5:78/0.5 1:77/0.5 1.5:75/0.25 1.75:73/0.25	
-dvo-fs/p-102/s00/t01/b09	dvo-fs	p-102	0	1	9	G2	-5	G2	-5	4	0	picked-held-out	corrected	reader+judge	l	open		0:73/1.5	
-dvo-fs/p-102/s00/t04/b01	dvo-fs	p-102	0	4	1	G2	0	G2	0	4	0	picked-held-out	tools_right	reader	a	open	same	0:60/2 0:72/2	
-dvo-fs/p-102/s00/t04/b02	dvo-fs	p-102	0	4	2	G2	0	G2	0	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:68/0.5 0.75:60/0.5 0.75:68/0.5 1.25:60/0.5 1.25:68/0.5 1.75:60/0.25 1.75:68/0.25	
-dvo-fs/p-102/s00/t04/b03	dvo-fs	p-102	0	4	3	G2	0	G2	0	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:68/0.5 0.75:60/0.5 0.75:68/0.5 1.25:60/0.5 1.25:68/0.5 1.75:60/0.25 1.75:68/0.25	
-dvo-fs/p-102/s00/t04/b04	dvo-fs	p-102	0	4	4	G2	0	G2	0	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:69/0.5 0.75:60/0.5 0.75:69/0.5 1.25:60/0.5 1.25:69/0.5 1.75:60/0.25 1.75:69/0.25	
+dvo-fs/p-102/s00/t01/b08	dvo-fs	p-102	0	1	8	G2	-5	G2	-5	2	0	picked-held-out	tools_right	reader	l	accepted	same	0:72/0.5 0.5:78/0.5 1:77/0.5 1.5:75/0.25 1.75:73/0.25	
+dvo-fs/p-102/s00/t01/b09	dvo-fs	p-102	0	1	9	G2	-5	G2	-5	2	0	picked-held-out	corrected	reader+judge	l	open		0:73/1.5	
+dvo-fs/p-102/s00/t04/b01	dvo-fs	p-102	0	4	1	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	same	0:60/2 0:72/2	
+dvo-fs/p-102/s00/t04/b02	dvo-fs	p-102	0	4	2	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:68/0.5 0.75:60/0.5 0.75:68/0.5 1.25:60/0.5 1.25:68/0.5 1.75:60/0.25 1.75:68/0.25	
+dvo-fs/p-102/s00/t04/b03	dvo-fs	p-102	0	4	3	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:68/0.5 0.75:60/0.5 0.75:68/0.5 1.25:60/0.5 1.25:68/0.5 1.75:60/0.25 1.75:68/0.25	
+dvo-fs/p-102/s00/t04/b04	dvo-fs	p-102	0	4	4	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:69/0.5 0.75:60/0.5 0.75:69/0.5 1.25:60/0.5 1.25:69/0.5 1.75:60/0.25 1.75:69/0.25	
 dvo-fs/p-102/s00/t04/b05	dvo-fs	p-102	0	4	5	G2	0	G2	0	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:69/0.5 0.75:60/0.25 0.75:69/0.25 1.25:61/0.5 1.25:68/0.5 1.75:61/0.25 1.75:68/0.25	
-dvo-fs/p-102/s00/t04/b06	dvo-fs	p-102	0	4	6	G2	0	G2	0	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:61/0.5 0.25:68/0.5 0.75:61/0.25 0.75:68/0.25 1.25:61/0.5 1.25:68/0.5 1.75:61/0.25 1.75:68/0.25	
+dvo-fs/p-102/s00/t04/b06	dvo-fs	p-102	0	4	6	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:61/0.5 0.25:68/0.5 0.75:61/0.25 0.75:68/0.25 1.25:61/0.5 1.25:68/0.5 1.75:61/0.25 1.75:68/0.25	
 dvo-fs/p-102/s00/t04/b07	dvo-fs	p-102	0	4	7	G2	0	G2	0	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:61/0.5 0.25:70/0.5 0.75:61/0.5 0.75:70/0.5 1.25:61/0.5 1.25:70/0.5 1.75:61/0.25 1.75:70/0.25	
-dvo-fs/p-102/s00/t04/b08	dvo-fs	p-102	0	4	8	G2	0	G2	0	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:61/0.5 0.25:70/0.5 0.75:61/0.5 0.75:70/0.5 1.25:60/0.5 1.25:70/0.5 1.75:60/0.25 1.75:70/0.25	
-dvo-fs/p-102/s00/t04/b09	dvo-fs	p-102	0	4	9	G2	0	G2	0	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:68/0.5 0.75:60/0.5 0.75:68/0.5 1.25:60/0.5 1.25:68/0.5 1.75:60/0.25 1.75:68/0.25	
-dvo-fs/p-102/s00/t19/b01	dvo-fs	p-102	0	19	1	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	a	open	same	0:53/0.5 1:53/0.5	
-dvo-fs/p-102/s00/t19/b02	dvo-fs	p-102	0	19	2	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:58/0.5 0.25:61/0.5 0.75:58/0.5 0.75:61/0.5 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25 1.75:61/0.25	
-dvo-fs/p-102/s00/t19/b03	dvo-fs	p-102	0	19	3	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:58/0.5 0.25:61/0.5 0.75:58/0.5 0.75:61/0.5 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25 1.75:61/0.25	
-dvo-fs/p-102/s00/t19/b04	dvo-fs	p-102	0	19	4	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:56/0.5 0.25:62/0.5 0.75:56/0.5 0.75:62/0.5 1.25:56/0.5 1.25:62/0.5 1.75:56/0.25 1.75:62/0.25	
+dvo-fs/p-102/s00/t04/b08	dvo-fs	p-102	0	4	8	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:61/0.5 0.25:70/0.5 0.75:61/0.5 0.75:70/0.5 1.25:60/0.5 1.25:70/0.5 1.75:60/0.25 1.75:70/0.25	
+dvo-fs/p-102/s00/t04/b09	dvo-fs	p-102	0	4	9	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:68/0.5 0.75:60/0.5 0.75:68/0.5 1.25:60/0.5 1.25:68/0.5 1.75:60/0.25 1.75:68/0.25	
+dvo-fs/p-102/s00/t19/b01	dvo-fs	p-102	0	19	1	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	a	open	same	0:53/0.5 1:53/0.5	
+dvo-fs/p-102/s00/t19/b02	dvo-fs	p-102	0	19	2	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:58/0.5 0.25:61/0.5 0.75:58/0.5 0.75:61/0.5 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25 1.75:61/0.25	
+dvo-fs/p-102/s00/t19/b03	dvo-fs	p-102	0	19	3	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:58/0.5 0.25:61/0.5 0.75:58/0.5 0.75:61/0.5 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25 1.75:61/0.25	
+dvo-fs/p-102/s00/t19/b04	dvo-fs	p-102	0	19	4	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:56/0.5 0.25:62/0.5 0.75:56/0.5 0.75:62/0.5 1.25:56/0.5 1.25:62/0.5 1.75:56/0.25 1.75:62/0.25	
 dvo-fs/p-102/s00/t19/b05	dvo-fs	p-102	0	19	5	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:56/0.5 0.25:62/0.5 0.75:56/0.25 0.75:62/0.25 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25~ 1.75:61/0.25~	
-dvo-fs/p-102/s00/t19/b06	dvo-fs	p-102	0	19	6	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0:58/0.25 0:61/0.25 0.25:58/0.5 0.25:61/0.5 0.75:58/0.25 0.75:61/0.25 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25 1.75:61/0.25	
+dvo-fs/p-102/s00/t19/b06	dvo-fs	p-102	0	19	6	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0:58/0.25 0:61/0.25 0.25:58/0.5 0.25:61/0.5 0.75:58/0.25 0.75:61/0.25 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25 1.75:61/0.25	
 dvo-fs/p-102/s00/t19/b07	dvo-fs	p-102	0	19	7	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:57/0.5 0.25:60/0.5 0.75:57/0.5 0.75:60/0.5 1.25:57/0.5 1.25:60/0.5 1.75:57/0.25 1.75:60/0.25	
-dvo-fs/p-102/s00/t19/b08	dvo-fs	p-102	0	19	8	C3	-5	C3	-5	4	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:63/0.5 0.75:60/0.5 0.75:63/0.5 1.25:60/0.5 1.25:63/0.5 1.75:60/0.25 1.75:63/0.25	
-dvo-fs/p-102/s00/t19/b09	dvo-fs	p-102	0	19	9	C3	-5	C3	-5	4	0	picked-held-out	tools_right	reader	a	open	same	0.25:58/0.5 0.25:61/0.5 0.75:58/0.5 0.75:61/0.5 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25 1.75:61/0.25	
-dvo-fs/p-102/s00/t21/b01	dvo-fs	p-102	0	21	1	F4	-5	F4	-5	4	0	picked-held-out	corrected	reader+judge	b	open		0:53/0.5 1:41/0.5	
-dvo-fs/p-102/s00/t21/b02	dvo-fs	p-102	0	21	2	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	open	same	0:46/1	
-dvo-fs/p-102/s00/t21/b03	dvo-fs	p-102	0	21	3	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	open	same	0:46/1	
-dvo-fs/p-102/s00/t21/b04	dvo-fs	p-102	0	21	4	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	open	same	0:46/1	
+dvo-fs/p-102/s00/t19/b08	dvo-fs	p-102	0	19	8	C3	-5	C3	-5	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:60/0.5 0.25:63/0.5 0.75:60/0.5 0.75:63/0.5 1.25:60/0.5 1.25:63/0.5 1.75:60/0.25 1.75:63/0.25	
+dvo-fs/p-102/s00/t19/b09	dvo-fs	p-102	0	19	9	C3	-5	C3	-5	2	0	picked-held-out	tools_right	reader	a	open	same	0.25:58/0.5 0.25:61/0.5 0.75:58/0.5 0.75:61/0.5 1.25:58/0.5 1.25:61/0.5 1.75:58/0.25 1.75:61/0.25	
+dvo-fs/p-102/s00/t21/b01	dvo-fs	p-102	0	21	1	F4	-5	F4	-5	2	0	picked-held-out	corrected	reader+judge	b	open		0:53/0.5 1:41/0.5	
+dvo-fs/p-102/s00/t21/b02	dvo-fs	p-102	0	21	2	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	open	same	0:46/1	
+dvo-fs/p-102/s00/t21/b03	dvo-fs	p-102	0	21	3	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	open	same	0:46/1	
+dvo-fs/p-102/s00/t21/b04	dvo-fs	p-102	0	21	4	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	open	same	0:46/1	
 dvo-fs/p-102/s00/t21/b05	dvo-fs	p-102	0	21	5	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/0.5 1:46/0.5	
-dvo-fs/p-102/s00/t21/b06	dvo-fs	p-102	0	21	6	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	1:46/0.5	
+dvo-fs/p-102/s00/t21/b06	dvo-fs	p-102	0	21	6	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	1:46/0.5	
 dvo-fs/p-102/s00/t21/b07	dvo-fs	p-102	0	21	7	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/0.5	
-dvo-fs/p-102/s00/t21/b08	dvo-fs	p-102	0	21	8	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/1	
-dvo-fs/p-102/s00/t21/b09	dvo-fs	p-102	0	21	9	F4	-5	F4	-5	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/1	
+dvo-fs/p-102/s00/t21/b08	dvo-fs	p-102	0	21	8	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/1	
+dvo-fs/p-102/s00/t21/b09	dvo-fs	p-102	0	21	9	F4	-5	F4	-5	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:46/1	
 dvo-fs/p-104/s00/t03/b01	dvo-fs	p-104	0	3	1	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/0.5 0:51/1.5 0.5:53/0.5 1:55/0.5 1.5:46/1.5 1.5:56/0.5 2:55/0.5 2.5:53/0.5	
 dvo-fs/p-104/s00/t03/b02	dvo-fs	p-104	0	3	2	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/1.5 0:55/0.5 0.5:56/0.5 1:58/0.5 1.5:46/1.5 1.5:60/0.5 2:58/0.5 2.5:56/0.5	
 dvo-fs/p-104/s00/t03/b03	dvo-fs	p-104	0	3	3	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/1.5 0:55/0.5 0.5:53/0.5 1:51/0.5 1.5:46/1.5 1.5:53/1 2.5:53/0.5	
@@ -1142,50 +1142,50 @@ dvo-fs/p-104/s00/t03/b05	dvo-fs	p-104	0	3	5	F4	-3	F4	-3	3	0	picked-held-out	tool
 dvo-fs/p-104/s00/t03/b06	dvo-fs	p-104	0	3	6	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader+judge	a	open	same	0:58/1.5 0:63/0.5 0.5:62/0.5 1:60/0.5 1.5:46/1.5 1.5:58/1 2.5:56/0.5	
 dvo-fs/p-104/s00/t03/b07	dvo-fs	p-104	0	3	7	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:48/1.5 0:55/0.5 0.5:56/0.5 1:58/0.5 1.5:43/1.5 1.5:61/0.5 2:60/0.5 2.5:58/0.5~	
 dvo-fs/p-104/s00/t03/b08	dvo-fs	p-104	0	3	8	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:44/1.5~ 0:58/0.5 0.5:55/0.5 1:56/0.5 1.5:44/1 1.5:53/0.5 2:60/0.5 2.5:46/0.5 2.5:56/0.5	
-dvo-fs/p-105/s00/t02/b01	dvo-fs	p-105	0	2	1	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:65/0.5 1.5:60/0.5 2:62/0.5 2.5:64/0.5	
-dvo-fs/p-105/s00/t02/b02	dvo-fs	p-105	0	2	2	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:65/1.5 1:72/0.5~ 1.5:72/0.5 2:74/0.5 2.5:76/0.5	
-dvo-fs/p-105/s00/t02/b03	dvo-fs	p-105	0	2	3	G2	-1	G2	-1	4	0	picked-held-out	corrected	reader+judge	a	open		0:65/1 0:77/0.5 0.5:79/0.5 1:77/0.5~ 1:81/0.5 1.5:77/0.5 1.5:82/1.5 2:76/0.5 2.5:74/0.5	
-dvo-fs/p-105/s00/t02/b04	dvo-fs	p-105	0	2	4	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:72/0.5 0:81/0.5 0.5:70/0.5 0.5:79/0.5 1:69/0.5 1:77/0.5 1.5:67/0.5 1.5:76/0.5 2:69/0.5 2:77/0.5 2.5:67/0.5 2.5:76/0.5	
-dvo-fs/p-105/s00/t02/b05	dvo-fs	p-105	0	2	5	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader+judge	a	open	same	0:69/0.5 0:77/0.5 0.5:67/1~ 0.5:76/0.5 1:74/0.5 1.5:67/0.5 1.5:72/0.5 2:67/1 2:71/0.5 2.5:74/0.5	
+dvo-fs/p-105/s00/t02/b01	dvo-fs	p-105	0	2	1	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:65/0.5 1.5:60/0.5 2:62/0.5 2.5:64/0.5	
+dvo-fs/p-105/s00/t02/b02	dvo-fs	p-105	0	2	2	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:65/1.5 1:72/0.5~ 1.5:72/0.5 2:74/0.5 2.5:76/0.5	
+dvo-fs/p-105/s00/t02/b03	dvo-fs	p-105	0	2	3	G2	-1	G2	-1	3	0	picked-held-out	corrected	reader+judge	a	open		0:65/1 0:77/0.5 0.5:79/0.5 1:77/0.5~ 1:81/0.5 1.5:77/0.5 1.5:82/1.5 2:76/0.5 2.5:74/0.5	
+dvo-fs/p-105/s00/t02/b04	dvo-fs	p-105	0	2	4	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:72/0.5 0:81/0.5 0.5:70/0.5 0.5:79/0.5 1:69/0.5 1:77/0.5 1.5:67/0.5 1.5:76/0.5 2:69/0.5 2:77/0.5 2.5:67/0.5 2.5:76/0.5	
+dvo-fs/p-105/s00/t02/b05	dvo-fs	p-105	0	2	5	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader+judge	a	open	same	0:69/0.5 0:77/0.5 0.5:67/1~ 0.5:76/0.5 1:74/0.5 1.5:67/0.5 1.5:72/0.5 2:67/1 2:71/0.5 2.5:74/0.5	
 dvo-fs/p-105/s00/t02/b06	dvo-fs	p-105	0	2	6	G2	-1	G2	-1	4	0	picked-held-out	corrected	reader+judge	a	open		0:67/1.5 0:72/1.5 1.5:72/0.5 2:74/0.5 2.5:76/0.5	
-dvo-fs/p-105/s00/t02/b07	dvo-fs	p-105	0	2	7	G2	-1	G2	-1	4	0	picked-held-out	corrected	reader+judge	a	open		0:77/1.5 1.5:72/0.5 2:74/0.5 2.5:75/0.5	
-dvo-fs/p-105/s00/t02/b08	dvo-fs	p-105	0	2	8	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:75/1 1:74/0.5 1.5:72/0.5 2:70/0.5 2.5:67/0.5	
-dvo-fs/p-105/s00/t11/b01	dvo-fs	p-105	0	11	1	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	b	accepted	same	1.5:58/0.5 2:60/0.5 2.5:62/0.5	
-dvo-fs/p-105/s00/t11/b02	dvo-fs	p-105	0	11	2	G2	-3	G2	-3	4	0	picked-held-out	corrected	reader+judge	b	open		0:63/0.5 0.5:65/0.5 1:67/0.5 1.5:68/0.5 2:67/0.5 2.5:65/0.5	
-dvo-fs/p-105/s00/t11/b03	dvo-fs	p-105	0	11	3	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:63/1.5 1.5:68/0.5	
-dvo-fs/p-105/s00/t11/b04	dvo-fs	p-105	0	11	4	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	b	accepted	same	R	
-dvo-fs/p-105/s00/t11/b05	dvo-fs	p-105	0	11	5	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	b	accepted	same	1:72/0.5 1.5:70/0.5 2:69/0.5 2.5:72/0.5	
+dvo-fs/p-105/s00/t02/b07	dvo-fs	p-105	0	2	7	G2	-1	G2	-1	3	0	picked-held-out	corrected	reader+judge	a	open		0:77/1.5 1.5:72/0.5 2:74/0.5 2.5:75/0.5	
+dvo-fs/p-105/s00/t02/b08	dvo-fs	p-105	0	2	8	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:75/1 1:74/0.5 1.5:72/0.5 2:70/0.5 2.5:67/0.5	
+dvo-fs/p-105/s00/t11/b01	dvo-fs	p-105	0	11	1	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	b	accepted	same	1.5:58/0.5 2:60/0.5 2.5:62/0.5	
+dvo-fs/p-105/s00/t11/b02	dvo-fs	p-105	0	11	2	G2	-3	G2	-3	3	0	picked-held-out	corrected	reader+judge	b	open		0:63/0.5 0.5:65/0.5 1:67/0.5 1.5:68/0.5 2:67/0.5 2.5:65/0.5	
+dvo-fs/p-105/s00/t11/b03	dvo-fs	p-105	0	11	3	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:63/1.5 1.5:68/0.5	
+dvo-fs/p-105/s00/t11/b04	dvo-fs	p-105	0	11	4	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	b	accepted	same	R	
+dvo-fs/p-105/s00/t11/b05	dvo-fs	p-105	0	11	5	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	b	accepted	same	1:72/0.5 1.5:70/0.5 2:69/0.5 2.5:72/0.5	
 dvo-fs/p-105/s00/t11/b06	dvo-fs	p-105	0	11	6	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:65/1.5 1.5:68/0.5 2:67/0.5 2.5:65/0.5	
-dvo-fs/p-105/s00/t11/b07	dvo-fs	p-105	0	11	7	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:63/0.5 0.5:65/0.5 1:67/0.5 1.5:63/1 2.5:63/0.5	
-dvo-fs/p-105/s00/t11/b08	dvo-fs	p-105	0	11	8	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:63/0.5 0.5:64/0.5 1:65/0.5 1.5:67/0.5 2:65/0.5 2.5:62/0.5	
-dvo-fs/p-105/s00/t12/b05	dvo-fs	p-105	0	12	5	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	l	accepted	same	0:70/0.5 0.5:74/0.5 1:75/0.5 1.5:75/1.5~	
+dvo-fs/p-105/s00/t11/b07	dvo-fs	p-105	0	11	7	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:63/0.5 0.5:65/0.5 1:67/0.5 1.5:63/1 2.5:63/0.5	
+dvo-fs/p-105/s00/t11/b08	dvo-fs	p-105	0	11	8	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:63/0.5 0.5:64/0.5 1:65/0.5 1.5:67/0.5 2:65/0.5 2.5:62/0.5	
+dvo-fs/p-105/s00/t12/b05	dvo-fs	p-105	0	12	5	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:70/0.5 0.5:74/0.5 1:75/0.5 1.5:75/1.5~	
 dvo-fs/p-105/s00/t12/b06	dvo-fs	p-105	0	12	6	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	l	accepted	same	0:75/0.5 0.5:74/0.5 1:72/0.5 1.5:70/1.5 3:68/0.5	
-dvo-fs/p-105/s00/t12/b07	dvo-fs	p-105	0	12	7	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	l	accepted	same	0:67/0.5 0.5:68/0.5 1:70/0.5 1.5:73/0.5 2:72/0.5 2.5:70/0.5	
-dvo-fs/p-105/s00/t12/b08	dvo-fs	p-105	0	12	8	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	l	accepted	same	0:70/0.5 0.5:67/0.5 1:68/0.5 1.5:65/0.5 2:72/0.5 2.5:68/0.5	
-dvo-fs/p-106/s00/t02/b01	dvo-fs	p-106	0	2	1	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:65/1.5 1.5:60/0.5 2:62/0.5 2.5:64/0.5	
-dvo-fs/p-106/s00/t02/b02	dvo-fs	p-106	0	2	2	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:65/0.5 0.5:67/0.5 1:69/0.5 1:72/0.5~ 1.5:70/0.5 1.5:72/0.5 2:69/0.5 2:74/0.5 2.5:67/0.5 2.5:76/0.5	
-dvo-fs/p-106/s00/t02/b03	dvo-fs	p-106	0	2	3	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:69/0.5 0:77/3 0.5:70/0.5 1:72/0.5~ 1.5:72/0.5 2:69/0.5 2.5:70/0.5	
-dvo-fs/p-106/s00/t02/b04	dvo-fs	p-106	0	2	4	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:71/0.5 0:79/3 0.5:72/0.5 1:74/0.5~ 1.5:74/0.5 2:71/0.5 2.5:72/0.5	
-dvo-fs/p-106/s00/t02/b05	dvo-fs	p-106	0	2	5	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:73/0.5 0:81/3~ 0.5:74/0.5 1:76/0.5~ 1.5:76/0.5 2:73/0.5 2.5:74/0.5	
-dvo-fs/p-106/s00/t02/b06	dvo-fs	p-106	0	2	6	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:74/1 0:81/0.5 0.5:82/0.5 1:75/0.5 1:84/0.5 1.5:74/0.5 1.5:82/0.5 2:72/0.5 2:78/0.5 2.5:70/0.5 2.5:79/0.5~	
-dvo-fs/p-106/s00/t02/b07	dvo-fs	p-106	0	2	7	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:72/1 0:79/0.5 0.5:81/0.5 1:73/0.5 1:82/0.5 1.5:72/0.5 1.5:81/0.5 2:70/0.5 2:76/0.5 2.5:69/0.5 2.5:77/0.5~	
-dvo-fs/p-106/s00/t02/b08	dvo-fs	p-106	0	2	8	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	a	open	same	0:71/3 0:77/0.5 0.5:79/0.5 1:81/0.5 1.5:79/0.5 2:74/0.5 2.5:77/0.5	
-dvo-fs/p-106/s00/t15/b01	dvo-fs	p-106	0	15	1	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:58/1.5~ 1.5:58/0.5 2:60/0.5 2.5:62/0.5	
-dvo-fs/p-106/s00/t15/b02	dvo-fs	p-106	0	15	2	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:63/0.5 0.5:65/0.5 1:67/0.5 1.5:68/0.5 2:67/0.5 2.5:65/0.5	
-dvo-fs/p-106/s00/t15/b03	dvo-fs	p-106	0	15	3	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:67/0.5 0.5:68/0.5 1:70/0.5~ 1.5:70/0.5 2:67/0.5 2.5:68/0.5	
-dvo-fs/p-106/s00/t15/b04	dvo-fs	p-106	0	15	4	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:69/0.5 0.5:70/0.5 1:72/0.5~ 1.5:72/0.5 2:69/0.5 2.5:70/0.5	
-dvo-fs/p-106/s00/t15/b05	dvo-fs	p-106	0	15	5	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:71/0.5 0.5:72/0.5 1:74/0.5~ 1.5:74/0.5 2:71/0.5 2.5:72/0.5	
-dvo-fs/p-106/s00/t15/b06	dvo-fs	p-106	0	15	6	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:72/1 1:73/0.5 1.5:72/0.5 2:70/0.5 2.5:68/0.5	
-dvo-fs/p-106/s00/t15/b07	dvo-fs	p-106	0	15	7	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:70/1 1:71/0.5 1.5:70/0.5 2:68/0.5 2.5:67/0.5	
-dvo-fs/p-106/s00/t15/b08	dvo-fs	p-106	0	15	8	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:63/1 0:69/1 1:63/0.5~ 1:69/0.5~ 1.5:63/0.5 1.5:69/0.5 2:63/1 2:69/1	
-dvo-fs/p-106/s00/t16/b01	dvo-fs	p-106	0	16	1	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:55/0.5 0.5:53/0.5 1:51/0.5 1.5:56/0.5 2:58/0.5 2.5:56/0.5	
-dvo-fs/p-106/s00/t16/b02	dvo-fs	p-106	0	16	2	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:55/0.5 0.5:56/0.5 1:58/0.5 1.5:60/0.5 2:58/0.5 2.5:56/0.5	
-dvo-fs/p-106/s00/t16/b03	dvo-fs	p-106	0	16	3	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:58/0.5 0.5:60/0.5 1:61/0.5~ 1.5:61/0.5 2:58/0.5 2.5:60/0.5	
-dvo-fs/p-106/s00/t16/b04	dvo-fs	p-106	0	16	4	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:60/0.5 0.5:62/0.5 1:63/0.5~ 1.5:63/0.5 2:60/0.5 2.5:62/0.5	
-dvo-fs/p-106/s00/t16/b05	dvo-fs	p-106	0	16	5	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:62/0.5 0.5:63/0.5 1:65/0.5~ 1.5:65/0.5 2:62/0.5 2.5:63/0.5	
-dvo-fs/p-106/s00/t16/b06	dvo-fs	p-106	0	16	6	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0.5:60/0.5 1:55/0.5 1.5:56/0.5 2:61/0.5 2.5:60/0.5	
-dvo-fs/p-106/s00/t16/b07	dvo-fs	p-106	0	16	7	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0.5:58/0.5 1:53/0.5 1.5:55/0.5 2:59/0.5 2.5:58/0.5	
-dvo-fs/p-106/s00/t16/b08	dvo-fs	p-106	0	16	8	C3	-3	C3	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:57/0.5 0.5:60/0.5 1:63/0.5 1.5:60/0.5 2:63/0.5 2.5:60/0.5	
+dvo-fs/p-105/s00/t12/b07	dvo-fs	p-105	0	12	7	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:67/0.5 0.5:68/0.5 1:70/0.5 1.5:73/0.5 2:72/0.5 2.5:70/0.5	
+dvo-fs/p-105/s00/t12/b08	dvo-fs	p-105	0	12	8	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:70/0.5 0.5:67/0.5 1:68/0.5 1.5:65/0.5 2:72/0.5 2.5:68/0.5	
+dvo-fs/p-106/s00/t02/b01	dvo-fs	p-106	0	2	1	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:65/1.5 1.5:60/0.5 2:62/0.5 2.5:64/0.5	
+dvo-fs/p-106/s00/t02/b02	dvo-fs	p-106	0	2	2	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:65/0.5 0.5:67/0.5 1:69/0.5 1:72/0.5~ 1.5:70/0.5 1.5:72/0.5 2:69/0.5 2:74/0.5 2.5:67/0.5 2.5:76/0.5	
+dvo-fs/p-106/s00/t02/b03	dvo-fs	p-106	0	2	3	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:69/0.5 0:77/3 0.5:70/0.5 1:72/0.5~ 1.5:72/0.5 2:69/0.5 2.5:70/0.5	
+dvo-fs/p-106/s00/t02/b04	dvo-fs	p-106	0	2	4	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:71/0.5 0:79/3 0.5:72/0.5 1:74/0.5~ 1.5:74/0.5 2:71/0.5 2.5:72/0.5	
+dvo-fs/p-106/s00/t02/b05	dvo-fs	p-106	0	2	5	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:73/0.5 0:81/3~ 0.5:74/0.5 1:76/0.5~ 1.5:76/0.5 2:73/0.5 2.5:74/0.5	
+dvo-fs/p-106/s00/t02/b06	dvo-fs	p-106	0	2	6	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:74/1 0:81/0.5 0.5:82/0.5 1:75/0.5 1:84/0.5 1.5:74/0.5 1.5:82/0.5 2:72/0.5 2:78/0.5 2.5:70/0.5 2.5:79/0.5~	
+dvo-fs/p-106/s00/t02/b07	dvo-fs	p-106	0	2	7	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:72/1 0:79/0.5 0.5:81/0.5 1:73/0.5 1:82/0.5 1.5:72/0.5 1.5:81/0.5 2:70/0.5 2:76/0.5 2.5:69/0.5 2.5:77/0.5~	
+dvo-fs/p-106/s00/t02/b08	dvo-fs	p-106	0	2	8	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:71/3 0:77/0.5 0.5:79/0.5 1:81/0.5 1.5:79/0.5 2:74/0.5 2.5:77/0.5	
+dvo-fs/p-106/s00/t15/b01	dvo-fs	p-106	0	15	1	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:58/1.5~ 1.5:58/0.5 2:60/0.5 2.5:62/0.5	
+dvo-fs/p-106/s00/t15/b02	dvo-fs	p-106	0	15	2	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:63/0.5 0.5:65/0.5 1:67/0.5 1.5:68/0.5 2:67/0.5 2.5:65/0.5	
+dvo-fs/p-106/s00/t15/b03	dvo-fs	p-106	0	15	3	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:67/0.5 0.5:68/0.5 1:70/0.5~ 1.5:70/0.5 2:67/0.5 2.5:68/0.5	
+dvo-fs/p-106/s00/t15/b04	dvo-fs	p-106	0	15	4	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:69/0.5 0.5:70/0.5 1:72/0.5~ 1.5:72/0.5 2:69/0.5 2.5:70/0.5	
+dvo-fs/p-106/s00/t15/b05	dvo-fs	p-106	0	15	5	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:71/0.5 0.5:72/0.5 1:74/0.5~ 1.5:74/0.5 2:71/0.5 2.5:72/0.5	
+dvo-fs/p-106/s00/t15/b06	dvo-fs	p-106	0	15	6	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:72/1 1:73/0.5 1.5:72/0.5 2:70/0.5 2.5:68/0.5	
+dvo-fs/p-106/s00/t15/b07	dvo-fs	p-106	0	15	7	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:70/1 1:71/0.5 1.5:70/0.5 2:68/0.5 2.5:67/0.5	
+dvo-fs/p-106/s00/t15/b08	dvo-fs	p-106	0	15	8	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:63/1 0:69/1 1:63/0.5~ 1:69/0.5~ 1.5:63/0.5 1.5:69/0.5 2:63/1 2:69/1	
+dvo-fs/p-106/s00/t16/b01	dvo-fs	p-106	0	16	1	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:55/0.5 0.5:53/0.5 1:51/0.5 1.5:56/0.5 2:58/0.5 2.5:56/0.5	
+dvo-fs/p-106/s00/t16/b02	dvo-fs	p-106	0	16	2	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:55/0.5 0.5:56/0.5 1:58/0.5 1.5:60/0.5 2:58/0.5 2.5:56/0.5	
+dvo-fs/p-106/s00/t16/b03	dvo-fs	p-106	0	16	3	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:58/0.5 0.5:60/0.5 1:61/0.5~ 1.5:61/0.5 2:58/0.5 2.5:60/0.5	
+dvo-fs/p-106/s00/t16/b04	dvo-fs	p-106	0	16	4	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:60/0.5 0.5:62/0.5 1:63/0.5~ 1.5:63/0.5 2:60/0.5 2.5:62/0.5	
+dvo-fs/p-106/s00/t16/b05	dvo-fs	p-106	0	16	5	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:62/0.5 0.5:63/0.5 1:65/0.5~ 1.5:65/0.5 2:62/0.5 2.5:63/0.5	
+dvo-fs/p-106/s00/t16/b06	dvo-fs	p-106	0	16	6	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0.5:60/0.5 1:55/0.5 1.5:56/0.5 2:61/0.5 2.5:60/0.5	
+dvo-fs/p-106/s00/t16/b07	dvo-fs	p-106	0	16	7	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0.5:58/0.5 1:53/0.5 1.5:55/0.5 2:59/0.5 2.5:58/0.5	
+dvo-fs/p-106/s00/t16/b08	dvo-fs	p-106	0	16	8	C3	-3	C3	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:57/0.5 0.5:60/0.5 1:63/0.5 1.5:60/0.5 2:63/0.5 2.5:60/0.5	
 dvo-fs/p-107/s00/t01/b01	dvo-fs	p-107	0	1	1	G2	-3	G2	-3	3	1	picked-held-out	tools_right	reader	a	accepted	same	0:63/0.5 0:67/0.5 0.5:65/0.5 0.5:68/0.5 1:67/0.5 1:70/0.5 1.5:68/0.5 1.5:72/0.5 2:65/0.5 2:68/0.5 2.5:62/0.5 2.5:65/0.5	
 dvo-fs/p-107/s00/t01/b02	dvo-fs	p-107	0	1	2	G2	-3	G2	-3	3	1	picked-held-out	tools_right	reader+judge	a	open	same	0:63/0.5 0:63/1.5 0.5:65/0.5 1:67/0.5 1.5:62/1.5 1.5:68/0.5 2:67/0.5 2.5:65/0.5	
 dvo-fs/p-107/s00/t01/b03	dvo-fs	p-107	0	1	3	G2	-3	G2	-3	3	1	picked-held-out	tools_right	reader	a	accepted	same	0:63/1	
@@ -1207,21 +1207,21 @@ dvo-fs/p-107/s00/t04/b02	dvo-fs	p-107	0	4	2	G2	0	G2	0	3	0	picked-held-out	tools_
 dvo-fs/p-107/s00/t04/b03	dvo-fs	p-107	0	4	3	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:70/0.5	
 dvo-fs/p-107/s00/t04/b04	dvo-fs	p-107	0	4	4	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	l	accepted	same	R	
 dvo-fs/p-109/s00/t03/b01	dvo-fs	p-109	0	3	1	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:55/0.5 0:58/0.5 0.5:56/0.5 0.5:60/0.5 1:55/0.5 1:58/0.5 1.5:58/0.5 1.5:61/0.5 2:56/0.5 2:60/0.5 2.5:58/0.5 2.5:61/0.5	
-dvo-fs/p-109/s00/t03/b02	dvo-fs	p-109	0	3	2	F4	-3	F4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:56/0.5 0:60/0.5 0.5:58/0.5 0.5:61/0.5 1:56/0.5 1:60/0.5 1.5:59/1.5 1.5:63/0.5 2:65/0.5 2.5:66/0.5	
-dvo-fs/p-109/s00/t03/b03	dvo-fs	p-109	0	3	3	F4	-3	F4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:59/1.5 0:66/1.5 1.5:59/1.5 1.5:63/0.5 2:65/0.5 2.5:66/0.5	
-dvo-fs/p-109/s00/t03/b04	dvo-fs	p-109	0	3	4	F4	-3	F4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:60/1.5 0:66/1.5 1.5:60/1.5 1.5:63/0.5 2:65/0.5 2.5:66/0.5	
-dvo-fs/p-109/s00/t03/b05	dvo-fs	p-109	0	3	5	F4	-3	C4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:61/1.5~ 1.5:49/1.5 1.5:61/1 2.5:61/0.5	
-dvo-fs/p-109/s00/t03/b06	dvo-fs	p-109	0	3	6	F4	-3	C4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:54/1.5 0:58/3 1.5:53/1.5	
-dvo-fs/p-109/s00/t03/b07	dvo-fs	p-109	0	3	7	F4	-3	C4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:51/1.5 0:67/1 1:67/0.5~ 1.5:56/1.5 1.5:67/0.5 2:65/0.5 2.5:60/0.5	
-dvo-fs/p-109/s00/t03/b08	dvo-fs	p-109	0	3	8	F4	-3	C4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:55/1.5 0:63/1 1:63/0.5 1.5:53/1 1.5:63/0.25 1.75:62/0.25 2:60/0.5 2.5:56/0.5 2.5:62/0.5	
+dvo-fs/p-109/s00/t03/b02	dvo-fs	p-109	0	3	2	F4	-3	F4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:56/0.5 0:60/0.5 0.5:58/0.5 0.5:61/0.5 1:56/0.5 1:60/0.5 1.5:59/1.5 1.5:63/0.5 2:65/0.5 2.5:66/0.5	
+dvo-fs/p-109/s00/t03/b03	dvo-fs	p-109	0	3	3	F4	-3	F4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:59/1.5 0:66/1.5 1.5:59/1.5 1.5:63/0.5 2:65/0.5 2.5:66/0.5	
+dvo-fs/p-109/s00/t03/b04	dvo-fs	p-109	0	3	4	F4	-3	F4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:60/1.5 0:66/1.5 1.5:60/1.5 1.5:63/0.5 2:65/0.5 2.5:66/0.5	
+dvo-fs/p-109/s00/t03/b05	dvo-fs	p-109	0	3	5	F4	-3	C4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:61/1.5~ 1.5:49/1.5 1.5:61/1 2.5:61/0.5	
+dvo-fs/p-109/s00/t03/b06	dvo-fs	p-109	0	3	6	F4	-3	C4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:54/1.5 0:58/3 1.5:53/1.5	
+dvo-fs/p-109/s00/t03/b07	dvo-fs	p-109	0	3	7	F4	-3	C4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:51/1.5 0:67/1 1:67/0.5~ 1.5:56/1.5 1.5:67/0.5 2:65/0.5 2.5:60/0.5	
+dvo-fs/p-109/s00/t03/b08	dvo-fs	p-109	0	3	8	F4	-3	C4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:55/1.5 0:63/1 1:63/0.5 1.5:53/1 1.5:63/0.25 1.75:62/0.25 2:60/0.5 2.5:56/0.5 2.5:62/0.5	
 dvo-fs/p-109/s00/t10/b01	dvo-fs	p-109	0	10	1	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-109/s00/t10/b02	dvo-fs	p-109	0	10	2	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-109/s00/t10/b03	dvo-fs	p-109	0	10	3	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:75/1.5 1.5:75/1	
-dvo-fs/p-109/s00/t10/b04	dvo-fs	p-109	0	10	4	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:75/1.5 1.5:75/1	
-dvo-fs/p-109/s00/t10/b05	dvo-fs	p-109	0	10	5	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:73/1.5~ 1.5:73/1 2.5:71/0.5	
-dvo-fs/p-109/s00/t10/b06	dvo-fs	p-109	0	10	6	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:70/1 1:70/0.5 1.5:70/1 2.5:70/0.5	
-dvo-fs/p-109/s00/t10/b07	dvo-fs	p-109	0	10	7	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:70/1.5 1.5:72/1 2.5:75/0.5	
-dvo-fs/p-109/s00/t10/b08	dvo-fs	p-109	0	10	8	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:70/1 1:70/0.5 1.5:70/0.5 2:68/0.5 2.5:65/0.5	
+dvo-fs/p-109/s00/t10/b02	dvo-fs	p-109	0	10	2	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-109/s00/t10/b03	dvo-fs	p-109	0	10	3	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:75/1.5 1.5:75/1	
+dvo-fs/p-109/s00/t10/b04	dvo-fs	p-109	0	10	4	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:75/1.5 1.5:75/1	
+dvo-fs/p-109/s00/t10/b05	dvo-fs	p-109	0	10	5	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:73/1.5~ 1.5:73/1 2.5:71/0.5	
+dvo-fs/p-109/s00/t10/b06	dvo-fs	p-109	0	10	6	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:70/1 1:70/0.5 1.5:70/1 2.5:70/0.5	
+dvo-fs/p-109/s00/t10/b07	dvo-fs	p-109	0	10	7	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:70/1.5 1.5:72/1 2.5:75/0.5	
+dvo-fs/p-109/s00/t10/b08	dvo-fs	p-109	0	10	8	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:70/1 1:70/0.5 1.5:70/0.5 2:68/0.5 2.5:65/0.5	
 dvo-fs/p-110/s00/t02/b01	dvo-fs	p-110	0	2	1	G2	-1	G2	-1	3	0	picked-held-out	open		a	open			open: the judge found no candidate that fits the print
 dvo-fs/p-110/s00/t02/b02	dvo-fs	p-110	0	2	2	G2	-1	G2	-1	3	0	picked-held-out	corrected	reader+judge	a	open		0:65/1.5 0:69/1.5 1.5:64/1.5 1.5:70/0.5 2:69/0.5 2.5:67/0.5	
 dvo-fs/p-110/s00/t02/b03	dvo-fs	p-110	0	2	3	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:65/0.5 0:69/0.5 0.5:70/0.5 1:72/0.5 1.5:74/0.5 2:76/1	
@@ -1231,26 +1231,26 @@ dvo-fs/p-110/s00/t02/b06	dvo-fs	p-110	0	2	6	G2	-1	G2	-1	3	0	picked-held-out	tool
 dvo-fs/p-110/s00/t02/b07	dvo-fs	p-110	0	2	7	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:77/0.5 0.5:74/0.5 1:76/0.5 1.5:77/0.5 2:74/0.5 2.5:76/0.5	
 dvo-fs/p-110/s00/t02/b08	dvo-fs	p-110	0	2	8	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:77/0.5 0.5:74/0.5 1:76/0.5 1.5:77/0.5 2:74/0.5 2.5:76/0.5	
 dvo-fs/p-110/s00/t02/b09	dvo-fs	p-110	0	2	9	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	differ	0:77/3~	
-dvo-fs/p-111/s00/t02/b01	dvo-fs	p-111	0	2	1	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	l	open	same	0:77/1 1.5:72/1	
+dvo-fs/p-111/s00/t02/b01	dvo-fs	p-111	0	2	1	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	l	open	same	0:77/1 1.5:72/1	
 dvo-fs/p-111/s00/t02/b02	dvo-fs	p-111	0	2	2	G2	-1	G2	-1	6	0	picked-held-out	tools_right	reader	l	accepted	same	0:69/1	
-dvo-fs/p-111/s00/t02/b03	dvo-fs	p-111	0	2	3	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	l	accepted	same	R	
-dvo-fs/p-111/s00/t02/b04	dvo-fs	p-111	0	2	4	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	l	accepted	same	R	
-dvo-fs/p-113/s00/t01/b01	dvo-fs	p-113	0	1	1	G2	-3	G2	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:61/0.5 0:70/1.5 0.5:63/0.5 1:65/0.5 1.5:59/0.5 1.5:70/1.5 2:61/0.5 2.5:63/0.5	
-dvo-fs/p-113/s00/t01/b02	dvo-fs	p-113	0	1	2	G2	-3	G2	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:74/0.5 0:77/1.5 0.5:75/0.5 1:77/0.5 1.5:72/0.5 1.5:77/1.5 2:74/0.5 2.5:75/0.5	
-dvo-fs/p-113/s00/t01/b03	dvo-fs	p-113	0	1	3	G2	-3	G2	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:70/0.5 0:77/1.5 0.5:72/0.5 1:74/0.5 1.5:69/0.5 1.5:77/1.5 2:70/0.5 2.5:72/0.5	
-dvo-fs/p-113/s00/t01/b04	dvo-fs	p-113	0	1	4	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	accepted	same	0:67/0.5 0:74/1.5 0.5:69/0.5 1:70/0.5 1.5:65/0.5 1.5:74/1.5 2:67/0.5 2.5:69/0.5	
-dvo-fs/p-113/s00/t01/b05	dvo-fs	p-113	0	1	5	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:63/0.5 0:74/1.5 0.5:65/0.5 1:67/0.5 1.5:62/0.5 1.5:74/1.5 2:64/0.5 2.5:66/0.5	
-dvo-fs/p-113/s00/t01/b06	dvo-fs	p-113	0	1	6	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:67/1.5 0:79/0.5 0.5:81/0.5 1:82/0.5 1.5:69/1.5 1.5:74/0.5 2:76/0.5 2.5:78/0.5	
-dvo-fs/p-113/s00/t01/b07	dvo-fs	p-113	0	1	7	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:67/1.5 0:79/0.5 0.5:81/0.5 1:82/0.5 1.5:69/1.5 1.5:74/0.5 2:76/0.5 2.5:78/0.5	
-dvo-fs/p-113/s00/t01/b08	dvo-fs	p-113	0	1	8	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:67/1.5 0:79/0.5 0.5:81/0.5 1:82/0.5 1.5:67/1.5 1.5:72/0.5 2:74/0.5 2.5:76/0.5	
-dvo-fs/p-113/s00/t10/b01	dvo-fs	p-113	0	10	1	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:70/3	
-dvo-fs/p-113/s00/t10/b02	dvo-fs	p-113	0	10	2	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:77/3	
-dvo-fs/p-113/s00/t10/b03	dvo-fs	p-113	0	10	3	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:77/3	
-dvo-fs/p-113/s00/t10/b04	dvo-fs	p-113	0	10	4	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:74/3~	
-dvo-fs/p-113/s00/t10/b05	dvo-fs	p-113	0	10	5	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:74/1.5~ 1.5:74/1 2.5:74/0.5	
-dvo-fs/p-113/s00/t10/b06	dvo-fs	p-113	0	10	6	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:79/1 1.5:74/1 2.5:74/0.5	
-dvo-fs/p-113/s00/t10/b07	dvo-fs	p-113	0	10	7	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:79/1 1:79/0.5 1.5:74/1 2.5:74/0.5	
-dvo-fs/p-113/s00/t10/b08	dvo-fs	p-113	0	10	8	G2	-3	G2	-3	4	0	picked-held-out	tools_right	reader	c	accepted	same	0:79/1 1.5:72/1 2.5:72/0.5	
+dvo-fs/p-111/s00/t02/b03	dvo-fs	p-111	0	2	3	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	l	accepted	same	R	
+dvo-fs/p-111/s00/t02/b04	dvo-fs	p-111	0	2	4	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	l	accepted	same	R	
+dvo-fs/p-113/s00/t01/b01	dvo-fs	p-113	0	1	1	G2	-3	G2	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:61/0.5 0:70/1.5 0.5:63/0.5 1:65/0.5 1.5:59/0.5 1.5:70/1.5 2:61/0.5 2.5:63/0.5	
+dvo-fs/p-113/s00/t01/b02	dvo-fs	p-113	0	1	2	G2	-3	G2	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:74/0.5 0:77/1.5 0.5:75/0.5 1:77/0.5 1.5:72/0.5 1.5:77/1.5 2:74/0.5 2.5:75/0.5	
+dvo-fs/p-113/s00/t01/b03	dvo-fs	p-113	0	1	3	G2	-3	G2	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:70/0.5 0:77/1.5 0.5:72/0.5 1:74/0.5 1.5:69/0.5 1.5:77/1.5 2:70/0.5 2.5:72/0.5	
+dvo-fs/p-113/s00/t01/b04	dvo-fs	p-113	0	1	4	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:67/0.5 0:74/1.5 0.5:69/0.5 1:70/0.5 1.5:65/0.5 1.5:74/1.5 2:67/0.5 2.5:69/0.5	
+dvo-fs/p-113/s00/t01/b05	dvo-fs	p-113	0	1	5	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:63/0.5 0:74/1.5 0.5:65/0.5 1:67/0.5 1.5:62/0.5 1.5:74/1.5 2:64/0.5 2.5:66/0.5	
+dvo-fs/p-113/s00/t01/b06	dvo-fs	p-113	0	1	6	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:67/1.5 0:79/0.5 0.5:81/0.5 1:82/0.5 1.5:69/1.5 1.5:74/0.5 2:76/0.5 2.5:78/0.5	
+dvo-fs/p-113/s00/t01/b07	dvo-fs	p-113	0	1	7	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:67/1.5 0:79/0.5 0.5:81/0.5 1:82/0.5 1.5:69/1.5 1.5:74/0.5 2:76/0.5 2.5:78/0.5	
+dvo-fs/p-113/s00/t01/b08	dvo-fs	p-113	0	1	8	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:67/1.5 0:79/0.5 0.5:81/0.5 1:82/0.5 1.5:67/1.5 1.5:72/0.5 2:74/0.5 2.5:76/0.5	
+dvo-fs/p-113/s00/t10/b01	dvo-fs	p-113	0	10	1	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:70/3	
+dvo-fs/p-113/s00/t10/b02	dvo-fs	p-113	0	10	2	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:77/3	
+dvo-fs/p-113/s00/t10/b03	dvo-fs	p-113	0	10	3	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:77/3	
+dvo-fs/p-113/s00/t10/b04	dvo-fs	p-113	0	10	4	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:74/3~	
+dvo-fs/p-113/s00/t10/b05	dvo-fs	p-113	0	10	5	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:74/1.5~ 1.5:74/1 2.5:74/0.5	
+dvo-fs/p-113/s00/t10/b06	dvo-fs	p-113	0	10	6	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:79/1 1.5:74/1 2.5:74/0.5	
+dvo-fs/p-113/s00/t10/b07	dvo-fs	p-113	0	10	7	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:79/1 1:79/0.5 1.5:74/1 2.5:74/0.5	
+dvo-fs/p-113/s00/t10/b08	dvo-fs	p-113	0	10	8	G2	-3	G2	-3	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:79/1 1.5:72/1 2.5:72/0.5	
 dvo-fs/p-114/s00/t07/b01	dvo-fs	p-114	0	7	1	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	open	same	0:56/0.5 0:60/0.5 0.5:56/0.5 0.5:60/0.5 1:56/0.5 1:60/0.5 1.5:56/0.5 2:55/0.5 2.5:53/0.5	
 dvo-fs/p-114/s00/t07/b02	dvo-fs	p-114	0	7	2	C3	-3	C3	-3	3	0	picked-train	corrected	reader+judge	a	open		0:58/0.5 0.5:56/0.5 1:55/0.5 1.5:56/0.5 2:55/0.5 2.5:53/0.5	
 dvo-fs/p-114/s00/t07/b03	dvo-fs	p-114	0	7	3	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	accepted	same	0:58/0.5 0.5:56/0.5 1:55/0.5 1.5:56/0.5 2:55/0.5 2.5:53/0.5	
@@ -1260,38 +1260,38 @@ dvo-fs/p-114/s00/t07/b06	dvo-fs	p-114	0	7	6	C3	-3	C3	-3	3	0	picked-train	tools_r
 dvo-fs/p-114/s00/t07/b07	dvo-fs	p-114	0	7	7	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	open	same	0:51/3 0:59/1.5 1.5:58/1.5	
 dvo-fs/p-114/s00/t07/b08	dvo-fs	p-114	0	7	8	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	open	same	0:51/3~ 0:56/1.5 1.5:54/1.5	
 dvo-fs/p-114/s00/t07/b09	dvo-fs	p-114	0	7	9	C3	-3	C3	-3	3	0	picked-train	tools_right	reader	a	open	same	0:51/3 0:53/1.5 1.5:51/1.5	
-dvo-fs/p-115/s00/t02/b01	dvo-fs	p-115	0	2	1	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:72/3~	
-dvo-fs/p-115/s00/t02/b02	dvo-fs	p-115	0	2	2	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:72/3	
-dvo-fs/p-115/s00/t02/b03	dvo-fs	p-115	0	2	3	G2	-1	G2	-1	4	0	picked-held-out	corrected	reader+judge	b	open		0:60/3~	
-dvo-fs/p-115/s00/t02/b04	dvo-fs	p-115	0	2	4	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:60/3	
-dvo-fs/p-115/s00/t02/b05	dvo-fs	p-115	0	2	5	G2	-1	G2	-1	4	0	picked-held-out	corrected	reader+judge	b	open		0:57/1 0:60/1 1.5:60/0.5 2:62/0.5 2.5:64/0.5	
-dvo-fs/p-115/s00/t02/b06	dvo-fs	p-115	0	2	6	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	b	accepted	same	0:65/0.5 0.5:67/0.5 1:69/0.5 1:72/0.5~ 1.5:70/0.5 1.5:72/0.5 2:69/0.5 2:74/0.5 2.5:67/0.5 2.5:76/0.5	
-dvo-fs/p-115/s00/t02/b07	dvo-fs	p-115	0	2	7	G2	-1	G2	-1	4	0	picked-held-out	open		b	open			open: the judge found no candidate that fits the print
-dvo-fs/p-115/s00/t02/b08	dvo-fs	p-115	0	2	8	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	b	open	same	0:72/0.5 0:81/0.5 0.5:70/0.5 0.5:79/0.5 1:69/0.5 1:77/0.5 1.5:67/0.5 1.5:76/0.5 2:69/0.5 2:77/0.5 2.5:67/0.5 2.5:76/0.5	
-dvo-fs/p-115/s00/t07/b01	dvo-fs	p-115	0	7	1	C3	-3	C3	-3	4	1	picked-held-out	tools_right	reader	a	accepted	same	0:58/1.5 1.5:51/1.5 1.5:59/1.5	
-dvo-fs/p-115/s00/t07/b02	dvo-fs	p-115	0	7	2	C3	-3	C3	-3	4	1	picked-held-out	tools_right	reader	a	accepted	same	0:49/1.5 0:58/1.5 1.5:47/1.5 1.5:56/1.5	
-dvo-fs/p-115/s00/t07/b03	dvo-fs	p-115	0	7	3	F4	-3	C3	-3	4	1	picked-held-out	tools_right	reader	a	open	same	0:46/1.5 0:54/1.5 1.5:44/1.5 1.5:53/1.5	
-dvo-fs/p-115/s00/t07/b04	dvo-fs	p-115	0	7	4	F4	-3	C3	-3	4	1	picked-held-out	tools_right	reader	a	open	same	0:42/1.5 0:51/1.5 1.5:41/1.5 1.5:50/1.5	
-dvo-fs/p-115/s00/t07/b05	dvo-fs	p-115	0	7	5	F4	-3	F4	-3	4	1	picked-held-out	tools_right	reader	a	open	same	0:39/0.5 0:51/0.5	
-dvo-fs/p-115/s00/t07/b06	dvo-fs	p-115	0	7	6	F4	-3	F4	-3	4	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-115/s00/t07/b07	dvo-fs	p-115	0	7	7	F4	-3	F4	-3	4	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-115/s00/t07/b08	dvo-fs	p-115	0	7	8	F4	-3	F4	-3	4	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-116/s00/t03/b01	dvo-fs	p-116	0	3	1	F4	-3	F4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:55/0.5 0:58/0.5 0.5:57/1 0.5:62/0.5 1:63/0.5~ 1.5:58/0.5 1.5:63/1 2:60/0.5 2.5:57/0.5 2.5:63/0.5~	
-dvo-fs/p-116/s00/t03/b02	dvo-fs	p-116	0	3	2	F4	-3	F4	-3	4	0	picked-held-out	corrected	reader+judge	a	open		0:58/1.5 0:63/0.5 0.5:62/0.5 1:60/0.5 1.5:46/1.5 1.5:58/1 2.5:56/0.5	
-dvo-fs/p-116/s00/t03/b03	dvo-fs	p-116	0	3	3	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:48/1.5 0:55/0.5 0.5:56/0.5 1:58/0.5 1.5:43/1.5 1.5:61/0.5 2:60/0.5 2.5:58/0.5~	
-dvo-fs/p-116/s00/t03/b04	dvo-fs	p-116	0	3	4	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:44/1.5~ 0:58/0.5 0.5:55/0.5 1:56/0.5 1.5:44/1 1.5:53/0.5 2:60/0.5 2.5:46/0.5 2.5:56/0.5	
-dvo-fs/p-116/s00/t03/b05	dvo-fs	p-116	0	3	5	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:51/0.5 0:55/0.5 0.5:53/0.5 1:55/0.5 1.5:56/0.5 2:55/0.5 2.5:53/0.5	
-dvo-fs/p-116/s00/t03/b06	dvo-fs	p-116	0	3	6	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:51/1.5 0:55/0.5 0.5:56/0.5 1:58/0.5 1.5:46/1.5 1.5:60/0.5 2:58/0.5 2.5:56/0.5	
-dvo-fs/p-116/s00/t03/b07	dvo-fs	p-116	0	3	7	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader+judge	a	open	same	0:51/1 0:55/0.5 0.5:53/0.5 1:51/0.5 1.5:46/1 1.5:53/1 2.5:50/0.5 2.5:53/0.5	
-dvo-fs/p-116/s00/t03/b08	dvo-fs	p-116	0	3	8	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:51/0.5 0:55/0.5 0.5:53/0.5 0.5:56/0.5 1:55/0.5 1:58/0.5 1.5:54/1.5 1.5:59/1.5	
-dvo-fs/p-116/s00/t18/b01	dvo-fs	p-116	0	18	1	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	R	
-dvo-fs/p-116/s00/t18/b02	dvo-fs	p-116	0	18	2	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	1.5:46/1.5	
-dvo-fs/p-116/s00/t18/b03	dvo-fs	p-116	0	18	3	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:48/1.5 1.5:43/1.5	
-dvo-fs/p-116/s00/t18/b04	dvo-fs	p-116	0	18	4	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	differ	0:44/1.5~ 1.5:44/1 2.5:46/0.5	
-dvo-fs/p-116/s00/t18/b05	dvo-fs	p-116	0	18	5	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:51/1 1.5:46/1	
-dvo-fs/p-116/s00/t18/b06	dvo-fs	p-116	0	18	6	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:51/1 1.5:46/1	
-dvo-fs/p-116/s00/t18/b07	dvo-fs	p-116	0	18	7	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader	a	open	same	0:51/1 1:51/0.5 1.5:46/1 2.5:50/0.5	
-dvo-fs/p-116/s00/t18/b08	dvo-fs	p-116	0	18	8	F4	-3	F4	-3	4	0	picked-held-out	tools_right	reader+judge	a	open	same	0:51/1.5 1.5:47/1.5	
+dvo-fs/p-115/s00/t02/b01	dvo-fs	p-115	0	2	1	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:72/3~	
+dvo-fs/p-115/s00/t02/b02	dvo-fs	p-115	0	2	2	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:72/3	
+dvo-fs/p-115/s00/t02/b03	dvo-fs	p-115	0	2	3	G2	-1	G2	-1	3	0	picked-held-out	corrected	reader+judge	b	open		0:60/3~	
+dvo-fs/p-115/s00/t02/b04	dvo-fs	p-115	0	2	4	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:60/3	
+dvo-fs/p-115/s00/t02/b05	dvo-fs	p-115	0	2	5	G2	-1	G2	-1	3	0	picked-held-out	corrected	reader+judge	b	open		0:57/1 0:60/1 1.5:60/0.5 2:62/0.5 2.5:64/0.5	
+dvo-fs/p-115/s00/t02/b06	dvo-fs	p-115	0	2	6	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:65/0.5 0.5:67/0.5 1:69/0.5 1:72/0.5~ 1.5:70/0.5 1.5:72/0.5 2:69/0.5 2:74/0.5 2.5:67/0.5 2.5:76/0.5	
+dvo-fs/p-115/s00/t02/b07	dvo-fs	p-115	0	2	7	G2	-1	G2	-1	3	0	picked-held-out	open		b	open			open: the judge found no candidate that fits the print
+dvo-fs/p-115/s00/t02/b08	dvo-fs	p-115	0	2	8	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	b	open	same	0:72/0.5 0:81/0.5 0.5:70/0.5 0.5:79/0.5 1:69/0.5 1:77/0.5 1.5:67/0.5 1.5:76/0.5 2:69/0.5 2:77/0.5 2.5:67/0.5 2.5:76/0.5	
+dvo-fs/p-115/s00/t07/b01	dvo-fs	p-115	0	7	1	C3	-3	C3	-3	3	1	picked-held-out	tools_right	reader	a	accepted	same	0:58/1.5 1.5:51/1.5 1.5:59/1.5	
+dvo-fs/p-115/s00/t07/b02	dvo-fs	p-115	0	7	2	C3	-3	C3	-3	3	1	picked-held-out	tools_right	reader	a	accepted	same	0:49/1.5 0:58/1.5 1.5:47/1.5 1.5:56/1.5	
+dvo-fs/p-115/s00/t07/b03	dvo-fs	p-115	0	7	3	F4	-3	C3	-3	3	1	picked-held-out	tools_right	reader	a	open	same	0:46/1.5 0:54/1.5 1.5:44/1.5 1.5:53/1.5	
+dvo-fs/p-115/s00/t07/b04	dvo-fs	p-115	0	7	4	F4	-3	C3	-3	3	1	picked-held-out	tools_right	reader	a	open	same	0:42/1.5 0:51/1.5 1.5:41/1.5 1.5:50/1.5	
+dvo-fs/p-115/s00/t07/b05	dvo-fs	p-115	0	7	5	F4	-3	F4	-3	3	1	picked-held-out	tools_right	reader	a	open	same	0:39/0.5 0:51/0.5	
+dvo-fs/p-115/s00/t07/b06	dvo-fs	p-115	0	7	6	F4	-3	F4	-3	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-115/s00/t07/b07	dvo-fs	p-115	0	7	7	F4	-3	F4	-3	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-115/s00/t07/b08	dvo-fs	p-115	0	7	8	F4	-3	F4	-3	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-116/s00/t03/b01	dvo-fs	p-116	0	3	1	F4	-3	F4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:55/0.5 0:58/0.5 0.5:57/1 0.5:62/0.5 1:63/0.5~ 1.5:58/0.5 1.5:63/1 2:60/0.5 2.5:57/0.5 2.5:63/0.5~	
+dvo-fs/p-116/s00/t03/b02	dvo-fs	p-116	0	3	2	F4	-3	F4	-3	3	0	picked-held-out	corrected	reader+judge	a	open		0:58/1.5 0:63/0.5 0.5:62/0.5 1:60/0.5 1.5:46/1.5 1.5:58/1 2.5:56/0.5	
+dvo-fs/p-116/s00/t03/b03	dvo-fs	p-116	0	3	3	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:48/1.5 0:55/0.5 0.5:56/0.5 1:58/0.5 1.5:43/1.5 1.5:61/0.5 2:60/0.5 2.5:58/0.5~	
+dvo-fs/p-116/s00/t03/b04	dvo-fs	p-116	0	3	4	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:44/1.5~ 0:58/0.5 0.5:55/0.5 1:56/0.5 1.5:44/1 1.5:53/0.5 2:60/0.5 2.5:46/0.5 2.5:56/0.5	
+dvo-fs/p-116/s00/t03/b05	dvo-fs	p-116	0	3	5	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/0.5 0:55/0.5 0.5:53/0.5 1:55/0.5 1.5:56/0.5 2:55/0.5 2.5:53/0.5	
+dvo-fs/p-116/s00/t03/b06	dvo-fs	p-116	0	3	6	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/1.5 0:55/0.5 0.5:56/0.5 1:58/0.5 1.5:46/1.5 1.5:60/0.5 2:58/0.5 2.5:56/0.5	
+dvo-fs/p-116/s00/t03/b07	dvo-fs	p-116	0	3	7	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader+judge	a	open	same	0:51/1 0:55/0.5 0.5:53/0.5 1:51/0.5 1.5:46/1 1.5:53/1 2.5:50/0.5 2.5:53/0.5	
+dvo-fs/p-116/s00/t03/b08	dvo-fs	p-116	0	3	8	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/0.5 0:55/0.5 0.5:53/0.5 0.5:56/0.5 1:55/0.5 1:58/0.5 1.5:54/1.5 1.5:59/1.5	
+dvo-fs/p-116/s00/t18/b01	dvo-fs	p-116	0	18	1	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	R	
+dvo-fs/p-116/s00/t18/b02	dvo-fs	p-116	0	18	2	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	1.5:46/1.5	
+dvo-fs/p-116/s00/t18/b03	dvo-fs	p-116	0	18	3	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:48/1.5 1.5:43/1.5	
+dvo-fs/p-116/s00/t18/b04	dvo-fs	p-116	0	18	4	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	differ	0:44/1.5~ 1.5:44/1 2.5:46/0.5	
+dvo-fs/p-116/s00/t18/b05	dvo-fs	p-116	0	18	5	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/1 1.5:46/1	
+dvo-fs/p-116/s00/t18/b06	dvo-fs	p-116	0	18	6	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/1 1.5:46/1	
+dvo-fs/p-116/s00/t18/b07	dvo-fs	p-116	0	18	7	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader	a	open	same	0:51/1 1:51/0.5 1.5:46/1 2.5:50/0.5	
+dvo-fs/p-116/s00/t18/b08	dvo-fs	p-116	0	18	8	F4	-3	F4	-3	3	0	picked-held-out	tools_right	reader+judge	a	open	same	0:51/1.5 1.5:47/1.5	
 dvo-fs/p-117/s00/t02/b01	dvo-fs	p-117	0	2	1	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	open	same	0:69/1 0:72/0.5 0.5:70/0.5 1:65/0.5~ 1:69/0.5 1.5:65/1 1.5:70/0.5 2:69/0.5 2.5:64/0.5 2.5:67/0.5	
 dvo-fs/p-117/s00/t02/b02	dvo-fs	p-117	0	2	2	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:60/0.5 0:65/0.5 1.5:60/0.5 2:62/0.5 2.5:64/0.5	
 dvo-fs/p-117/s00/t02/b03	dvo-fs	p-117	0	2	3	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	a	accepted	differ	0:65/0.5 0.5:67/0.5 1:69/0.5 1:72/0.5 1.5:70/0.5 1.5:72/0.5 2:69/0.5 2:74/0.5 2.5:67/0.5 2.5:76/0.5	
@@ -1421,10 +1421,10 @@ dvo-fs/p-135/s00/t15/b05	dvo-fs	p-135	0	15	5	C3	5	C3	5	4	1	picked-held-out	tools
 dvo-fs/p-135/s00/t15/b06	dvo-fs	p-135	0	15	6	C3	5	C3	5	4	1	picked-held-out	tools_right	reader	a	accepted	same	R	
 dvo-fs/p-135/s00/t15/b07	dvo-fs	p-135	0	15	7	C3	5	C3	5	4	1	picked-held-out	tools_right	reader	a	accepted	same	R	
 dvo-fs/p-135/s00/t15/b08	dvo-fs	p-135	0	15	8	C3	5	C3	5	4	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-136/s00/t03/b09	dvo-fs	p-136	0	3	9	F4	3	F4	3	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:40/1.5 0:59/2 1.5:40/0.5	
-dvo-fs/p-136/s00/t03/b10	dvo-fs	p-136	0	3	10	F4	3	F4	3	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:40/1.5 0:64/2 1.5:40/0.5	
-dvo-fs/p-136/s00/t03/b11	dvo-fs	p-136	0	3	11	F4	3	F4	3	3	0	picked-held-out	tools_right	reader	l	open	same	0:40/1.5 0:62/2~ 1.5:40/0.5	
-dvo-fs/p-136/s00/t03/b12	dvo-fs	p-136	0	3	12	F4	3	F4	3	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:40/1 0:62/2	
+dvo-fs/p-136/s00/t03/b09	dvo-fs	p-136	0	3	9	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	l	accepted	same	0:40/1.5 0:59/2 1.5:40/0.5	
+dvo-fs/p-136/s00/t03/b10	dvo-fs	p-136	0	3	10	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	l	accepted	same	0:40/1.5 0:64/2 1.5:40/0.5	
+dvo-fs/p-136/s00/t03/b11	dvo-fs	p-136	0	3	11	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	l	open	same	0:40/1.5 0:62/2~ 1.5:40/0.5	
+dvo-fs/p-136/s00/t03/b12	dvo-fs	p-136	0	3	12	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	l	accepted	same	0:40/1 0:62/2	
 dvo-fs/p-136/s00/t03/b13	dvo-fs	p-136	0	3	13	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	l	accepted	same	0:61/1	
 dvo-fs/p-140/s00/t07/b01	dvo-fs	p-140	0	7	1	G2	3	G2	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:69/1 1:69/0.5	
 dvo-fs/p-140/s00/t07/b02	dvo-fs	p-140	0	7	2	G2	3	G2	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
@@ -1499,9 +1499,9 @@ dvo-fs/p-147/s00/t13/b10	dvo-fs	p-147	0	13	10	C3	3	C3	3	2	0	picked-held-out	tool
 dvo-fs/p-147/s00/t13/b11	dvo-fs	p-147	0	13	11	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:71/1.5 1.5:74/0.5	
 dvo-fs/p-147/s00/t13/b12	dvo-fs	p-147	0	13	12	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:73/1	
 dvo-fs/p-147/s00/t13/b13	dvo-fs	p-147	0	13	13	C3	3	C3	3	2	0	picked-held-out	tools_right	reader+judge	a	open	same	0.5:56/0.166667 0.666667:57/0.166667 0.833333:59/0.166667 1:57/0.5	
-dvo-fs/p-148/s00/t03/b01	dvo-fs	p-148	0	3	1	F4	3	F4	3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:44/2 0:56/2	
+dvo-fs/p-148/s00/t03/b01	dvo-fs	p-148	0	3	1	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:44/2 0:56/2	
 dvo-fs/p-148/s00/t03/b02	dvo-fs	p-148	0	3	2	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:36/2 0:48/2	
-dvo-fs/p-148/s00/t03/b03	dvo-fs	p-148	0	3	3	F4	3	F4	3	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:42/2 0:54/2	
+dvo-fs/p-148/s00/t03/b03	dvo-fs	p-148	0	3	3	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:42/2 0:54/2	
 dvo-fs/p-148/s00/t03/b04	dvo-fs	p-148	0	3	4	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:34/2 0:46/2	
 dvo-fs/p-148/s00/t03/b05	dvo-fs	p-148	0	3	5	F4	3	F4	3	3	0	picked-held-out	tools_right	reader	a	open	same	0:50/1 0:53/0.5 0.5:52/0.166667 0.666667:53/0.166667 0.833333:55/0.166667 1:50/1 1:53/1	
 dvo-fs/p-148/s00/t03/b06	dvo-fs	p-148	0	3	6	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:49/1 0:52/1 1:47/1 1:50/1	
@@ -1512,9 +1512,9 @@ dvo-fs/p-148/s00/t03/b10	dvo-fs	p-148	0	3	10	F4	3	F4	3	2	0	picked-held-out	tools
 dvo-fs/p-148/s00/t03/b11	dvo-fs	p-148	0	3	11	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:52/2	
 dvo-fs/p-148/s00/t03/b12	dvo-fs	p-148	0	3	12	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:45/2 0:52/2	
 dvo-fs/p-148/s00/t03/b13	dvo-fs	p-148	0	3	13	F4	3	F4	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:45/2 0:52/2	
-dvo-fs/p-148/s00/t11/b01	dvo-fs	p-148	0	11	1	G2	3	G2	3	3	0	picked-held-out	tools_right	reader	a	open	same	0:83/2	
+dvo-fs/p-148/s00/t11/b01	dvo-fs	p-148	0	11	1	G2	3	G2	3	2	0	picked-held-out	tools_right	reader	a	open	same	0:83/2	
 dvo-fs/p-148/s00/t11/b02	dvo-fs	p-148	0	11	2	G2	3	G2	3	2	0	picked-held-out	tools_right	reader	a	open	same	0:82/2	
-dvo-fs/p-148/s00/t11/b03	dvo-fs	p-148	0	11	3	G2	3	G2	3	3	0	picked-held-out	corrected	reader+judge	a	open		0:81/2	
+dvo-fs/p-148/s00/t11/b03	dvo-fs	p-148	0	11	3	G2	3	G2	3	2	0	picked-held-out	corrected	reader+judge	a	open		0:81/2	
 dvo-fs/p-148/s00/t11/b04	dvo-fs	p-148	0	11	4	G2	3	G2	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:80/2	
 dvo-fs/p-148/s00/t11/b05	dvo-fs	p-148	0	11	5	G2	3	G2	3	3	0	picked-held-out	tools_right	reader	a	open	same	0:81/2~	
 dvo-fs/p-148/s00/t11/b06	dvo-fs	p-148	0	11	6	G2	3	G2	3	2	0	picked-held-out	corrected	reader+judge	a	open		0:81/2~	
@@ -1525,9 +1525,9 @@ dvo-fs/p-148/s00/t11/b10	dvo-fs	p-148	0	11	10	G2	3	G2	3	2	0	picked-held-out	tool
 dvo-fs/p-148/s00/t11/b11	dvo-fs	p-148	0	11	11	G2	3	G2	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:69/2	
 dvo-fs/p-148/s00/t11/b12	dvo-fs	p-148	0	11	12	G2	3	G2	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:69/2	
 dvo-fs/p-148/s00/t11/b13	dvo-fs	p-148	0	11	13	G2	3	G2	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:69/2	
-dvo-fs/p-148/s00/t13/b01	dvo-fs	p-148	0	13	1	C3	3	C3	3	3	0	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-148/s00/t13/b01	dvo-fs	p-148	0	13	1	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	accepted	same	R	
 dvo-fs/p-148/s00/t13/b02	dvo-fs	p-148	0	13	2	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	open	same	0.5:54/0.166667 0.666667:55/0.166667 0.833333:57/0.166667 1:55/0.5	
-dvo-fs/p-148/s00/t13/b03	dvo-fs	p-148	0	13	3	C3	3	C3	3	3	0	picked-held-out	tools_right	reader	a	open	same	R	
+dvo-fs/p-148/s00/t13/b03	dvo-fs	p-148	0	13	3	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	open	same	R	
 dvo-fs/p-148/s00/t13/b04	dvo-fs	p-148	0	13	4	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	open	same	0.5:52/0.166667 0.666667:53/0.166667 0.833333:55/0.166667 1:53/1~	
 dvo-fs/p-148/s00/t13/b05	dvo-fs	p-148	0	13	5	C3	3	C3	3	3	0	picked-held-out	tools_right	reader	a	open	same	0:50/0.5 0:53/0.5 0.5:52/0.166667 0.666667:53/0.166667 0.833333:55/0.166667 1:53/1	
 dvo-fs/p-148/s00/t13/b06	dvo-fs	p-148	0	13	6	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	open	same	0:52/1 1:50/1	
@@ -1538,64 +1538,64 @@ dvo-fs/p-148/s00/t13/b10	dvo-fs	p-148	0	13	10	C3	3	C3	3	2	0	picked-held-out	tool
 dvo-fs/p-148/s00/t13/b11	dvo-fs	p-148	0	13	11	C3	3	C3	3	2	0	picked-held-out	tools_right	reader+judge	a	open	same	0:52/2	
 dvo-fs/p-148/s00/t13/b12	dvo-fs	p-148	0	13	12	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	open	same	0:52/2	
 dvo-fs/p-148/s00/t13/b13	dvo-fs	p-148	0	13	13	C3	3	C3	3	2	0	picked-held-out	tools_right	reader	a	open	same	0:52/2	
-dvo-fs/p-150/s00/t00/b01	dvo-fs	p-150	0	0	1	G2	2	G2	2	3	0	picked-train	corrected	reader+judge	a	open		0:61/2 0:64/0.5 0.5:67/0.5 1:66/0.5 1.5:67/0.5	
-dvo-fs/p-150/s00/t00/b02	dvo-fs	p-150	0	0	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:62/2 0:66/2	
+dvo-fs/p-150/s00/t00/b01	dvo-fs	p-150	0	0	1	G2	2	G2	2	2	0	picked-train	corrected	reader+judge	a	open		0:61/2 0:64/0.5 0.5:67/0.5 1:66/0.5 1.5:67/0.5	
+dvo-fs/p-150/s00/t00/b02	dvo-fs	p-150	0	0	2	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	accepted	same	0:62/2 0:66/2	
 dvo-fs/p-150/s00/t00/b03	dvo-fs	p-150	0	0	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:59/2 0:65/0.5 0.5:65/0.5 1:64/0.5 1.5:65/0.5~	
-dvo-fs/p-150/s00/t00/b04	dvo-fs	p-150	0	0	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:60/1 0:65/1 1:63/1 1:66/1	
-dvo-fs/p-150/s00/t00/b05	dvo-fs	p-150	0	0	5	G2	2	G2	2	3	0	picked-train	tools_right	reader+judge	a	open	same	0:67/1 0.5:64/0.5 1:63/0.5 1:67/1 1.5:64/0.5	
-dvo-fs/p-150/s00/t00/b06	dvo-fs	p-150	0	0	6	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:66/1 0.5:62/0.5 1:61/0.5 1:65/1 1.5:62/0.5	
-dvo-fs/p-150/s00/t00/b07	dvo-fs	p-150	0	0	7	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-150/s00/t00/b08	dvo-fs	p-150	0	0	8	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/2 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-150/s00/t00/b09	dvo-fs	p-150	0	0	9	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/2~ 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
-dvo-fs/p-150/s00/t00/b10	dvo-fs	p-150	0	0	10	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/2 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
-dvo-fs/p-150/s00/t01/b01	dvo-fs	p-150	0	1	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:61/1 0:71/1 1:71/1~	
-dvo-fs/p-150/s00/t01/b02	dvo-fs	p-150	0	1	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:62/2 0:71/0.5 0.5:74/0.5 1:73/0.5 1.5:74/0.5	
+dvo-fs/p-150/s00/t00/b04	dvo-fs	p-150	0	0	4	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:60/1 0:65/1 1:63/1 1:66/1	
+dvo-fs/p-150/s00/t00/b05	dvo-fs	p-150	0	0	5	G2	2	G2	2	2	0	picked-train	tools_right	reader+judge	a	open	same	0:67/1 0.5:64/0.5 1:63/0.5 1:67/1 1.5:64/0.5	
+dvo-fs/p-150/s00/t00/b06	dvo-fs	p-150	0	0	6	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	accepted	same	0:66/1 0.5:62/0.5 1:61/0.5 1:65/1 1.5:62/0.5	
+dvo-fs/p-150/s00/t00/b07	dvo-fs	p-150	0	0	7	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-150/s00/t00/b08	dvo-fs	p-150	0	0	8	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:64/2 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-150/s00/t00/b09	dvo-fs	p-150	0	0	9	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:64/2~ 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
+dvo-fs/p-150/s00/t00/b10	dvo-fs	p-150	0	0	10	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:64/2 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
+dvo-fs/p-150/s00/t01/b01	dvo-fs	p-150	0	1	1	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:61/1 0:71/1 1:71/1~	
+dvo-fs/p-150/s00/t01/b02	dvo-fs	p-150	0	1	2	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:62/2 0:71/0.5 0.5:74/0.5 1:73/0.5 1.5:74/0.5	
 dvo-fs/p-150/s00/t01/b03	dvo-fs	p-150	0	1	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:59/2 0:69/1 1:69/1~	
-dvo-fs/p-150/s00/t01/b04	dvo-fs	p-150	0	1	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:60/1 0:69/0.5 0.5:72/0.5 1:63/1 1:71/0.5 1.5:72/0.5	
-dvo-fs/p-150/s00/t01/b05	dvo-fs	p-150	0	1	5	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:59/0.5 0:67/1 0.5:64/0.5 1:63/0.5 1:67/1 1.5:64/0.5	
-dvo-fs/p-150/s00/t01/b06	dvo-fs	p-150	0	1	6	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:59/0.5 0:66/1 0.5:62/0.5 1:61/0.5 1:65/1 1.5:62/0.5	
-dvo-fs/p-150/s00/t01/b07	dvo-fs	p-150	0	1	7	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	differ	0:64/2~	
-dvo-fs/p-150/s00/t01/b08	dvo-fs	p-150	0	1	8	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/2	
-dvo-fs/p-150/s00/t01/b09	dvo-fs	p-150	0	1	9	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/2~	
-dvo-fs/p-150/s00/t01/b10	dvo-fs	p-150	0	1	10	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:64/2	
-dvo-fs/p-150/s00/t03/b01	dvo-fs	p-150	0	3	1	F4	2	F4	2	3	0	picked-train	tools_right	reader	l	accepted	same	0:55/0.5 1.5:55/0.25 1.75:55/0.25	
-dvo-fs/p-150/s00/t03/b02	dvo-fs	p-150	0	3	2	F4	2	F4	2	3	0	picked-train	tools_right	reader	l	accepted	same	0:59/0.5 1.5:47/0.25 1.75:47/0.25	
+dvo-fs/p-150/s00/t01/b04	dvo-fs	p-150	0	1	4	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:60/1 0:69/0.5 0.5:72/0.5 1:63/1 1:71/0.5 1.5:72/0.5	
+dvo-fs/p-150/s00/t01/b05	dvo-fs	p-150	0	1	5	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	accepted	same	0:59/0.5 0:67/1 0.5:64/0.5 1:63/0.5 1:67/1 1.5:64/0.5	
+dvo-fs/p-150/s00/t01/b06	dvo-fs	p-150	0	1	6	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	accepted	same	0:59/0.5 0:66/1 0.5:62/0.5 1:61/0.5 1:65/1 1.5:62/0.5	
+dvo-fs/p-150/s00/t01/b07	dvo-fs	p-150	0	1	7	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	differ	0:64/2~	
+dvo-fs/p-150/s00/t01/b08	dvo-fs	p-150	0	1	8	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:64/2	
+dvo-fs/p-150/s00/t01/b09	dvo-fs	p-150	0	1	9	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:64/2~	
+dvo-fs/p-150/s00/t01/b10	dvo-fs	p-150	0	1	10	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:64/2	
+dvo-fs/p-150/s00/t03/b01	dvo-fs	p-150	0	3	1	F4	2	F4	2	2	0	picked-train	tools_right	reader	l	accepted	same	0:55/0.5 1.5:55/0.25 1.75:55/0.25	
+dvo-fs/p-150/s00/t03/b02	dvo-fs	p-150	0	3	2	F4	2	F4	2	2	0	picked-train	tools_right	reader	l	accepted	same	0:59/0.5 1.5:47/0.25 1.75:47/0.25	
 dvo-fs/p-150/s00/t03/b03	dvo-fs	p-150	0	3	3	F4	2	F4	2	3	0	picked-train	tools_right	reader	l	accepted	same	0:50/0.5 1.5:50/0.25 1.75:50/0.25	
-dvo-fs/p-150/s00/t03/b04	dvo-fs	p-150	0	3	4	F4	2	F4	2	3	0	picked-train	tools_right	reader	l	accepted	same	0:53/0.5 1.5:51/0.25 1.75:51/0.25	
-dvo-fs/p-150/s00/t03/b05	dvo-fs	p-150	0	3	5	F4	2	F4	2	3	0	picked-train	tools_right	reader	l	open	same	0:52/0.5 1.5:46/0.25 1.75:46/0.25	
-dvo-fs/p-151/s00/t03/b01	dvo-fs	p-151	0	3	1	F4	2	F4	2	3	1	picked-train	tools_right	reader	a	accepted	same	0:54/1 0:57/1 1:55/1 1:59/1	
-dvo-fs/p-151/s00/t03/b02	dvo-fs	p-151	0	3	2	F4	2	F4	2	3	1	picked-train	tools_right	reader	a	accepted	same	0:54/0.5 0:57/0.5	
-dvo-fs/p-151/s00/t03/b03	dvo-fs	p-151	0	3	3	C4	2	F4	2	3	1	picked-train	tools_right	reader+judge	a	open	same	0:67/0.5 0.5:66/0.5 1:67/0.5 1.5:66/0.5	
-dvo-fs/p-151/s00/t03/b04	dvo-fs	p-151	0	3	4	C4	2	F4	2	3	1	picked-train	tools_right	reader	a	open	same	0:67/0.5 0.5:66/0.5 1:67/0.5 1.5:66/0.5~	
-dvo-fs/p-151/s00/t03/b05	dvo-fs	p-151	0	3	5	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	open	same	0:66/1	
-dvo-fs/p-151/s00/t03/b06	dvo-fs	p-151	0	3	6	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-151/s00/t03/b07	dvo-fs	p-151	0	3	7	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-151/s00/t03/b08	dvo-fs	p-151	0	3	8	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-151/s00/t03/b09	dvo-fs	p-151	0	3	9	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-151/s00/t03/b10	dvo-fs	p-151	0	3	10	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	open	same	0:64/2	
-dvo-fs/p-151/s00/t03/b11	dvo-fs	p-151	0	3	11	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	open	same	0:65/2	
-dvo-fs/p-151/s00/t03/b12	dvo-fs	p-151	0	3	12	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	open	same	0:66/2~	
-dvo-fs/p-151/s00/t03/b13	dvo-fs	p-151	0	3	13	C4	2	C4	2	3	1	picked-train	tools_right	reader	a	open	same	0:66/2	
+dvo-fs/p-150/s00/t03/b04	dvo-fs	p-150	0	3	4	F4	2	F4	2	2	0	picked-train	tools_right	reader	l	accepted	same	0:53/0.5 1.5:51/0.25 1.75:51/0.25	
+dvo-fs/p-150/s00/t03/b05	dvo-fs	p-150	0	3	5	F4	2	F4	2	2	0	picked-train	tools_right	reader	l	open	same	0:52/0.5 1.5:46/0.25 1.75:46/0.25	
+dvo-fs/p-151/s00/t03/b01	dvo-fs	p-151	0	3	1	F4	2	F4	2	2	1	picked-train	tools_right	reader	a	accepted	same	0:54/1 0:57/1 1:55/1 1:59/1	
+dvo-fs/p-151/s00/t03/b02	dvo-fs	p-151	0	3	2	F4	2	F4	2	2	1	picked-train	tools_right	reader	a	accepted	same	0:54/0.5 0:57/0.5	
+dvo-fs/p-151/s00/t03/b03	dvo-fs	p-151	0	3	3	C4	2	F4	2	2	1	picked-train	tools_right	reader+judge	a	open	same	0:67/0.5 0.5:66/0.5 1:67/0.5 1.5:66/0.5	
+dvo-fs/p-151/s00/t03/b04	dvo-fs	p-151	0	3	4	C4	2	F4	2	2	1	picked-train	tools_right	reader	a	open	same	0:67/0.5 0.5:66/0.5 1:67/0.5 1.5:66/0.5~	
+dvo-fs/p-151/s00/t03/b05	dvo-fs	p-151	0	3	5	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	open	same	0:66/1	
+dvo-fs/p-151/s00/t03/b06	dvo-fs	p-151	0	3	6	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-151/s00/t03/b07	dvo-fs	p-151	0	3	7	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-151/s00/t03/b08	dvo-fs	p-151	0	3	8	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-151/s00/t03/b09	dvo-fs	p-151	0	3	9	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-151/s00/t03/b10	dvo-fs	p-151	0	3	10	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	open	same	0:64/2	
+dvo-fs/p-151/s00/t03/b11	dvo-fs	p-151	0	3	11	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	open	same	0:65/2	
+dvo-fs/p-151/s00/t03/b12	dvo-fs	p-151	0	3	12	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	open	same	0:66/2~	
+dvo-fs/p-151/s00/t03/b13	dvo-fs	p-151	0	3	13	C4	2	C4	2	2	1	picked-train	tools_right	reader	a	open	same	0:66/2	
 dvo-fs/p-153/s00/t02/b05	dvo-fs	p-153	0	2	5	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	l	accepted	same	0:74/0.25 0.25:77/0.25 0.5:77/0.25 0.75:74/0.25 1:74/0.25 1.25:77/0.25 1.5:77/0.25 1.75:74/0.25	
-dvo-fs/p-153/s00/t02/b06	dvo-fs	p-153	0	2	6	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	l	accepted	same	0:69/0.5	
-dvo-fs/p-153/s00/t02/b07	dvo-fs	p-153	0	2	7	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	l	accepted	same	R	
-dvo-fs/p-153/s00/t02/b08	dvo-fs	p-153	0	2	8	G2	-1	G2	-1	4	0	picked-train	tools_right	reader	l	open	same	0:70/0.25 0.25:70/0.25 0.5:70/0.25 0.75:65/0.25 1:65/0.25 1.25:70/0.25 1.5:70/0.25 1.75:65/0.25	
-dvo-fs/p-154/s00/t01/b01	dvo-fs	p-154	0	1	1	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:63/2 0:72/2	
-dvo-fs/p-154/s00/t01/b02	dvo-fs	p-154	0	1	2	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:64/1 0:71/2 1:63/0.5 1.5:64/0.5	
-dvo-fs/p-154/s00/t01/b03	dvo-fs	p-154	0	1	3	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:61/2 0:70/2~	
-dvo-fs/p-154/s00/t01/b04	dvo-fs	p-154	0	1	4	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:62/1 0:70/2 1:61/0.5 1.5:62/0.5~	
-dvo-fs/p-154/s00/t01/b05	dvo-fs	p-154	0	1	5	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:62/1 0:70/2~ 1:61/0.5 1.5:62/0.5~	
-dvo-fs/p-154/s00/t01/b06	dvo-fs	p-154	0	1	6	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	open	same	0:62/1 0:70/2 1:61/0.5 1.5:62/0.5~	
-dvo-fs/p-154/s00/t01/b07	dvo-fs	p-154	0	1	7	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:62/1 0:69/2~ 1:61/0.5 1.5:62/0.5~	
-dvo-fs/p-154/s00/t01/b08	dvo-fs	p-154	0	1	8	G2	2	G2	2	3	0	picked-train	tools_right	reader	a	accepted	same	0:62/2 0:69/2	
-dvo-fs/p-154/s00/t02/b01	dvo-fs	p-154	0	2	1	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:66/0.25 0:69/0.25 0.25:69/0.25 0.25:75/0.25 0.5:69/0.25 0.5:75/0.25 0.75:66/0.25 0.75:69/0.25 1:66/0.25 1:69/0.25 1.25:69/0.25 1.25:75/0.25 1.5:69/0.25 1.5:75/0.25 1.75:66/0.25 1.75:69/0.25	
-dvo-fs/p-154/s00/t02/b02	dvo-fs	p-154	0	2	2	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:62/0.25 0:67/0.25 0.25:67/0.25 0.25:74/0.25 0.5:67/0.25 0.5:74/0.25 0.75:62/0.25 0.75:67/0.25 1:62/0.25 1:67/0.25 1.25:67/0.25 1.25:74/0.25 1.5:67/0.25 1.5:74/0.25 1.75:62/0.25 1.75:67/0.25	
-dvo-fs/p-154/s00/t02/b03	dvo-fs	p-154	0	2	3	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:61/0.25 0:67/0.25 0.25:67/0.25 0.25:73/0.25 0.5:67/0.25 0.5:73/0.25 0.75:61/0.25 0.75:67/0.25 1:61/0.25 1:67/0.25 1.25:67/0.25 1.25:73/0.25 1.5:67/0.25 1.5:73/0.25 1.75:61/0.25 1.75:67/0.25	
-dvo-fs/p-154/s00/t02/b04	dvo-fs	p-154	0	2	4	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	accepted	same	0:61/0.25 0:67/0.25 0.25:67/0.25 0.25:73/0.25 0.5:67/0.25 0.5:73/0.25 0.75:61/0.25 0.75:67/0.25 1:61/0.25 1:67/0.25 1.25:67/0.25 1.25:73/0.25 1.5:67/0.25 1.5:73/0.25 1.75:61/0.25 1.75:67/0.25	
-dvo-fs/p-154/s00/t02/b05	dvo-fs	p-154	0	2	5	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:65/0.25 0:68/0.25 0.25:68/0.25 0.25:73/0.25 0.5:68/0.25 0.5:73/0.25 0.75:65/0.25 0.75:68/0.25 1:65/0.25 1:68/0.25 1.25:68/0.25 1.25:73/0.25 1.5:68/0.25 1.5:73/0.25 1.75:65/0.25 1.75:68/0.25	
-dvo-fs/p-154/s00/t02/b06	dvo-fs	p-154	0	2	6	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:61/0.25 0:70/0.25 0.25:70/0.25 0.25:73/0.25 0.5:70/0.25 0.5:73/0.25 0.75:61/0.25 0.75:70/0.25 1:61/0.25 1:70/0.25 1.25:70/0.25 1.25:73/0.25 1.5:70/0.25 1.5:73/0.25 1.75:61/0.25 1.75:70/0.25	
-dvo-fs/p-154/s00/t02/b07	dvo-fs	p-154	0	2	7	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:67/0.25 0:70/0.25 0.25:70/0.25 0.25:72/0.25 0.5:70/0.25 0.5:72/0.25 0.75:67/0.25 0.75:70/0.25 1:67/0.25 1:70/0.25 1.25:70/0.25 1.25:72/0.25 1.5:70/0.25 1.5:72/0.25 1.75:67/0.25 1.75:70/0.25	
-dvo-fs/p-154/s00/t02/b08	dvo-fs	p-154	0	2	8	G2	-1	G2	-1	3	0	picked-train	tools_right	reader	a	open	same	0:67/0.25 0:70/0.25 0.25:70/0.25 0.25:72/0.25 0.5:70/0.25 0.5:72/0.25 0.75:67/0.25 0.75:70/0.25 1:67/0.25 1:70/0.25 1.25:70/0.25 1.25:72/0.25 1.5:70/0.25 1.5:72/0.25 1.75:67/0.25 1.75:70/0.25	
+dvo-fs/p-153/s00/t02/b06	dvo-fs	p-153	0	2	6	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	l	accepted	same	0:69/0.5	
+dvo-fs/p-153/s00/t02/b07	dvo-fs	p-153	0	2	7	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	l	accepted	same	R	
+dvo-fs/p-153/s00/t02/b08	dvo-fs	p-153	0	2	8	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	l	open	same	0:70/0.25 0.25:70/0.25 0.5:70/0.25 0.75:65/0.25 1:65/0.25 1.25:70/0.25 1.5:70/0.25 1.75:65/0.25	
+dvo-fs/p-154/s00/t01/b01	dvo-fs	p-154	0	1	1	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	accepted	same	0:63/2 0:72/2	
+dvo-fs/p-154/s00/t01/b02	dvo-fs	p-154	0	1	2	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	accepted	same	0:64/1 0:71/2 1:63/0.5 1.5:64/0.5	
+dvo-fs/p-154/s00/t01/b03	dvo-fs	p-154	0	1	3	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:61/2 0:70/2~	
+dvo-fs/p-154/s00/t01/b04	dvo-fs	p-154	0	1	4	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:62/1 0:70/2 1:61/0.5 1.5:62/0.5~	
+dvo-fs/p-154/s00/t01/b05	dvo-fs	p-154	0	1	5	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:62/1 0:70/2~ 1:61/0.5 1.5:62/0.5~	
+dvo-fs/p-154/s00/t01/b06	dvo-fs	p-154	0	1	6	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	open	same	0:62/1 0:70/2 1:61/0.5 1.5:62/0.5~	
+dvo-fs/p-154/s00/t01/b07	dvo-fs	p-154	0	1	7	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	accepted	same	0:62/1 0:69/2~ 1:61/0.5 1.5:62/0.5~	
+dvo-fs/p-154/s00/t01/b08	dvo-fs	p-154	0	1	8	G2	2	G2	2	2	0	picked-train	tools_right	reader	a	accepted	same	0:62/2 0:69/2	
+dvo-fs/p-154/s00/t02/b01	dvo-fs	p-154	0	2	1	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	a	open	same	0:66/0.25 0:69/0.25 0.25:69/0.25 0.25:75/0.25 0.5:69/0.25 0.5:75/0.25 0.75:66/0.25 0.75:69/0.25 1:66/0.25 1:69/0.25 1.25:69/0.25 1.25:75/0.25 1.5:69/0.25 1.5:75/0.25 1.75:66/0.25 1.75:69/0.25	
+dvo-fs/p-154/s00/t02/b02	dvo-fs	p-154	0	2	2	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	a	open	same	0:62/0.25 0:67/0.25 0.25:67/0.25 0.25:74/0.25 0.5:67/0.25 0.5:74/0.25 0.75:62/0.25 0.75:67/0.25 1:62/0.25 1:67/0.25 1.25:67/0.25 1.25:74/0.25 1.5:67/0.25 1.5:74/0.25 1.75:62/0.25 1.75:67/0.25	
+dvo-fs/p-154/s00/t02/b03	dvo-fs	p-154	0	2	3	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	a	open	same	0:61/0.25 0:67/0.25 0.25:67/0.25 0.25:73/0.25 0.5:67/0.25 0.5:73/0.25 0.75:61/0.25 0.75:67/0.25 1:61/0.25 1:67/0.25 1.25:67/0.25 1.25:73/0.25 1.5:67/0.25 1.5:73/0.25 1.75:61/0.25 1.75:67/0.25	
+dvo-fs/p-154/s00/t02/b04	dvo-fs	p-154	0	2	4	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	a	accepted	same	0:61/0.25 0:67/0.25 0.25:67/0.25 0.25:73/0.25 0.5:67/0.25 0.5:73/0.25 0.75:61/0.25 0.75:67/0.25 1:61/0.25 1:67/0.25 1.25:67/0.25 1.25:73/0.25 1.5:67/0.25 1.5:73/0.25 1.75:61/0.25 1.75:67/0.25	
+dvo-fs/p-154/s00/t02/b05	dvo-fs	p-154	0	2	5	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	a	open	same	0:65/0.25 0:68/0.25 0.25:68/0.25 0.25:73/0.25 0.5:68/0.25 0.5:73/0.25 0.75:65/0.25 0.75:68/0.25 1:65/0.25 1:68/0.25 1.25:68/0.25 1.25:73/0.25 1.5:68/0.25 1.5:73/0.25 1.75:65/0.25 1.75:68/0.25	
+dvo-fs/p-154/s00/t02/b06	dvo-fs	p-154	0	2	6	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	a	open	same	0:61/0.25 0:70/0.25 0.25:70/0.25 0.25:73/0.25 0.5:70/0.25 0.5:73/0.25 0.75:61/0.25 0.75:70/0.25 1:61/0.25 1:70/0.25 1.25:70/0.25 1.25:73/0.25 1.5:70/0.25 1.5:73/0.25 1.75:61/0.25 1.75:70/0.25	
+dvo-fs/p-154/s00/t02/b07	dvo-fs	p-154	0	2	7	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	a	open	same	0:67/0.25 0:70/0.25 0.25:70/0.25 0.25:72/0.25 0.5:70/0.25 0.5:72/0.25 0.75:67/0.25 0.75:70/0.25 1:67/0.25 1:70/0.25 1.25:70/0.25 1.25:72/0.25 1.5:70/0.25 1.5:72/0.25 1.75:67/0.25 1.75:70/0.25	
+dvo-fs/p-154/s00/t02/b08	dvo-fs	p-154	0	2	8	G2	-1	G2	-1	2	0	picked-train	tools_right	reader	a	open	same	0:67/0.25 0:70/0.25 0.25:70/0.25 0.25:72/0.25 0.5:70/0.25 0.5:72/0.25 0.75:67/0.25 0.75:70/0.25 1:67/0.25 1:70/0.25 1.25:70/0.25 1.25:72/0.25 1.5:70/0.25 1.5:72/0.25 1.75:67/0.25 1.75:70/0.25	
 dvo-fs/p-155/s00/t03/b01	dvo-fs	p-155	0	3	1	F4	2	F4	2	3	0	picked-train	tools_right	reader	l	accepted	same	0:45/1 1.5:45/0.5	
 dvo-fs/p-155/s00/t03/b02	dvo-fs	p-155	0	3	2	F4	2	F4	2	2	0	picked-train	tools_right	reader	l	accepted	same	0:38/1 0:50/1	
 dvo-fs/p-155/s00/t03/b03	dvo-fs	p-155	0	3	3	F4	2	F4	2	2	0	picked-train	tools_right	reader	l	accepted	same	0:38/1 0:50/1	
@@ -1616,109 +1616,109 @@ dvo-fs/p-155/s00/t05/b05	dvo-fs	p-155	0	5	5	G2	0	G2	0	2	0	picked-train	tools_rig
 dvo-fs/p-155/s00/t05/b06	dvo-fs	p-155	0	5	6	G2	0	G2	0	2	0	picked-train	corrected	reader+judge	a	open		0.25:67/0.25 0.5:67/0.25 0.75:64/0.25 1:64/0.25 1.25:67/0.25 1.5:67/0.25 1.75:64/0.25	
 dvo-fs/p-155/s00/t05/b07	dvo-fs	p-155	0	5	7	G2	0	G2	0	2	0	picked-train	tools_right	reader	a	accepted	same	0:64/0.25 0.25:67/0.25 0.5:67/0.25 0.75:64/0.25 1:64/0.25 1.25:68/0.25 1.5:68/0.25 1.75:64/0.25	
 dvo-fs/p-155/s00/t05/b08	dvo-fs	p-155	0	5	8	G2	0	G2	0	3	0	picked-train	tools_right	reader	a	open	same	0:65/0.25 0.25:69/0.25 0.5:69/0.25 0.75:65/0.25 1:65/0.25 1.25:69/0.25 1.5:69/0.25 1.75:65/0.25	
-dvo-fs/p-156/s00/t04/b01	dvo-fs	p-156	0	4	1	G2	0	G2	0	3	0	picked-held-out	corrected	reader+judge	a	open		0:67/0.25 0.25:72/0.25 0.5:72/0.25 0.75:67/0.25 1:68/0.25 1.25:72/0.25 1.5:72/0.25 1.75:68/0.25	
-dvo-fs/p-156/s00/t04/b02	dvo-fs	p-156	0	4	2	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	same	0:75/1 0.25:72/0.25 0.5:72/0.25 0.75:72/0.25 1:71/0.25 1:74/0.5 1.25:71/0.25 1.5:72/0.25 1.5:75/0.5 1.75:72/0.25	
+dvo-fs/p-156/s00/t04/b01	dvo-fs	p-156	0	4	1	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	a	open		0:67/0.25 0.25:72/0.25 0.5:72/0.25 0.75:67/0.25 1:68/0.25 1.25:72/0.25 1.5:72/0.25 1.75:68/0.25	
+dvo-fs/p-156/s00/t04/b02	dvo-fs	p-156	0	4	2	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	same	0:75/1 0.25:72/0.25 0.5:72/0.25 0.75:72/0.25 1:71/0.25 1:74/0.5 1.25:71/0.25 1.5:72/0.25 1.5:75/0.5 1.75:72/0.25	
 dvo-fs/p-156/s00/t04/b03	dvo-fs	p-156	0	4	3	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	same	0.25:72/0.25 0.25:75/0.25 0.5:72/0.25 0.5:75/0.25 0.75:72/0.25 0.75:75/0.25 1:71/0.25 1:74/0.25 1.25:71/0.25 1.25:74/0.25 1.5:72/0.25 1.5:75/0.25 1.75:72/0.25 1.75:75/0.25	
 dvo-fs/p-156/s00/t04/b04	dvo-fs	p-156	0	4	4	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	same	0.25:75/0.25 0.25:78/0.25 0.5:75/0.25 0.5:78/0.25 0.75:75/0.25 0.75:78/0.25 1:75/0.25 1:77/0.25 1.25:75/0.25 1.25:77/0.25 1.5:75/0.25 1.5:78/0.25 1.75:75/0.25 1.75:78/0.25	
-dvo-fs/p-156/s00/t04/b05	dvo-fs	p-156	0	4	5	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	same	0.25:70/0.25 0.5:70/0.25 0.75:70/0.25 1:69/0.25 1.25:69/0.25 1.5:70/0.25 1.75:70/0.25	
-dvo-fs/p-156/s00/t04/b06	dvo-fs	p-156	0	4	6	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	same	0.25:70/0.25 0.25:74/0.25 0.5:70/0.25 0.5:74/0.25 0.75:70/0.25 0.75:74/0.25 1:70/0.25 1:73/0.25 1.25:70/0.25 1.25:73/0.25 1.5:70/0.25 1.5:74/0.25 1.75:70/0.25 1.75:74/0.25	
-dvo-fs/p-156/s00/t04/b07	dvo-fs	p-156	0	4	7	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	same	0.25:73/0.25 0.25:76/0.25 0.5:73/0.25 0.5:76/0.25 0.75:73/0.25 0.75:76/0.25 1:73/0.25 1:75/0.25 1.25:73/0.25 1.25:75/0.25 1.5:73/0.25 1.5:76/0.25 1.75:73/0.25 1.75:76/0.25	
-dvo-fs/p-156/s00/t05/b01	dvo-fs	p-156	0	5	1	G2	0	G2	0	3	0	picked-held-out	corrected	reader+judge	l	open		0:65/0.25 0.25:69/0.25 0.5:69/0.25 0.75:65/0.25 1:67/0.25 1.25:70/0.25 1.5:70/0.25 1.75:67/0.25	
-dvo-fs/p-156/s00/t05/b02	dvo-fs	p-156	0	5	2	G2	0	G2	0	3	0	picked-held-out	corrected	reader+judge	l	open		0.25:68/0.25 0.25:71/0.25 0.5:68/0.25 0.5:71/0.25 0.75:68/0.25 0.75:71/0.25 1:68/0.25 1:71/0.25 1.25:68/0.25 1.25:71/0.25 1.5:68/0.25 1.5:71/0.25 1.75:68/0.25 1.75:71/0.25	
+dvo-fs/p-156/s00/t04/b05	dvo-fs	p-156	0	4	5	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	same	0.25:70/0.25 0.5:70/0.25 0.75:70/0.25 1:69/0.25 1.25:69/0.25 1.5:70/0.25 1.75:70/0.25	
+dvo-fs/p-156/s00/t04/b06	dvo-fs	p-156	0	4	6	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	same	0.25:70/0.25 0.25:74/0.25 0.5:70/0.25 0.5:74/0.25 0.75:70/0.25 0.75:74/0.25 1:70/0.25 1:73/0.25 1.25:70/0.25 1.25:73/0.25 1.5:70/0.25 1.5:74/0.25 1.75:70/0.25 1.75:74/0.25	
+dvo-fs/p-156/s00/t04/b07	dvo-fs	p-156	0	4	7	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	same	0.25:73/0.25 0.25:76/0.25 0.5:73/0.25 0.5:76/0.25 0.75:73/0.25 0.75:76/0.25 1:73/0.25 1:75/0.25 1.25:73/0.25 1.25:75/0.25 1.5:73/0.25 1.5:76/0.25 1.75:73/0.25 1.75:76/0.25	
+dvo-fs/p-156/s00/t05/b01	dvo-fs	p-156	0	5	1	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	l	open		0:65/0.25 0.25:69/0.25 0.5:69/0.25 0.75:65/0.25 1:67/0.25 1.25:70/0.25 1.5:70/0.25 1.75:67/0.25	
+dvo-fs/p-156/s00/t05/b02	dvo-fs	p-156	0	5	2	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	l	open		0.25:68/0.25 0.25:71/0.25 0.5:68/0.25 0.5:71/0.25 0.75:68/0.25 0.75:71/0.25 1:68/0.25 1:71/0.25 1.25:68/0.25 1.25:71/0.25 1.5:68/0.25 1.5:71/0.25 1.75:68/0.25 1.75:71/0.25	
 dvo-fs/p-156/s00/t05/b03	dvo-fs	p-156	0	5	3	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	l	accepted	same	0.25:71/0.25 0.5:71/0.25 0.75:71/0.25 1:71/0.25 1.25:71/0.25 1.5:71/0.25 1.75:71/0.25	
 dvo-fs/p-156/s00/t05/b04	dvo-fs	p-156	0	5	4	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	l	accepted	same	0.25:74/0.25 0.5:74/0.25 0.75:74/0.25 1:74/0.25 1.25:74/0.25 1.5:74/0.25 1.75:74/0.25	
-dvo-fs/p-156/s00/t05/b05	dvo-fs	p-156	0	5	5	G2	0	G2	0	3	0	picked-held-out	corrected	reader+judge	l	open		0.25:66/0.25 0.25:69/0.25 0.5:66/0.25 0.5:69/0.25 0.75:66/0.25 0.75:69/0.25 1:66/0.25 1:69/0.25 1.25:66/0.25 1.25:69/0.25 1.5:66/0.25 1.5:69/0.25 1.75:66/0.25 1.75:69/0.25	
-dvo-fs/p-156/s00/t05/b06	dvo-fs	p-156	0	5	6	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	l	accepted	same	0.25:69/0.25 0.5:69/0.25 0.75:69/0.25 1:69/0.25 1.25:69/0.25 1.5:69/0.25 1.75:69/0.25	
-dvo-fs/p-156/s00/t05/b07	dvo-fs	p-156	0	5	7	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	l	accepted	same	0.25:72/0.25 0.5:72/0.25 0.75:72/0.25 1:72/0.25 1.25:72/0.25 1.5:72/0.25 1.75:72/0.25	
-dvo-fs/p-156/s00/t13/b01	dvo-fs	p-156	0	13	1	C3	2	C3	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:59/0.25 0.25:64/0.25 0.5:64/0.25 0.75:59/0.25 1:60/0.25 1.25:64/0.25 1.5:64/0.25 1.75:60/0.25	
-dvo-fs/p-156/s00/t13/b02	dvo-fs	p-156	0	13	2	C3	2	C3	2	3	0	picked-held-out	tools_right	reader+judge	a	open	same	0.25:61/0.25 0.25:64/0.25 0.5:61/0.25 0.5:64/0.25 0.75:61/0.25 0.75:64/0.25 1:61/0.25 1:63/0.25 1.25:61/0.25 1.25:63/0.25 1.5:61/0.25 1.5:64/0.25 1.75:61/0.25 1.75:64/0.25	
+dvo-fs/p-156/s00/t05/b05	dvo-fs	p-156	0	5	5	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	l	open		0.25:66/0.25 0.25:69/0.25 0.5:66/0.25 0.5:69/0.25 0.75:66/0.25 0.75:69/0.25 1:66/0.25 1:69/0.25 1.25:66/0.25 1.25:69/0.25 1.5:66/0.25 1.5:69/0.25 1.75:66/0.25 1.75:69/0.25	
+dvo-fs/p-156/s00/t05/b06	dvo-fs	p-156	0	5	6	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	l	accepted	same	0.25:69/0.25 0.5:69/0.25 0.75:69/0.25 1:69/0.25 1.25:69/0.25 1.5:69/0.25 1.75:69/0.25	
+dvo-fs/p-156/s00/t05/b07	dvo-fs	p-156	0	5	7	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	l	accepted	same	0.25:72/0.25 0.5:72/0.25 0.75:72/0.25 1:72/0.25 1.25:72/0.25 1.5:72/0.25 1.75:72/0.25	
+dvo-fs/p-156/s00/t13/b01	dvo-fs	p-156	0	13	1	C3	2	C3	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:59/0.25 0.25:64/0.25 0.5:64/0.25 0.75:59/0.25 1:60/0.25 1.25:64/0.25 1.5:64/0.25 1.75:60/0.25	
+dvo-fs/p-156/s00/t13/b02	dvo-fs	p-156	0	13	2	C3	2	C3	2	2	0	picked-held-out	tools_right	reader+judge	a	open	same	0.25:61/0.25 0.25:64/0.25 0.5:61/0.25 0.5:64/0.25 0.75:61/0.25 0.75:64/0.25 1:61/0.25 1:63/0.25 1.25:61/0.25 1.25:63/0.25 1.5:61/0.25 1.5:64/0.25 1.75:61/0.25 1.75:64/0.25	
 dvo-fs/p-156/s00/t13/b03	dvo-fs	p-156	0	13	3	C3	2	C3	2	3	0	picked-held-out	tools_right	reader	a	open	same	0.25:64/0.25 0.25:67/0.25 0.5:64/0.25 0.5:67/0.25 0.75:64/0.25 0.75:67/0.25 1:63/0.25 1:66/0.25 1.25:63/0.25 1.25:66/0.25 1.5:64/0.25 1.5:67/0.25 1.75:64/0.25 1.75:67/0.25	
 dvo-fs/p-156/s00/t13/b04	dvo-fs	p-156	0	13	4	C3	2	C3	2	3	0	picked-held-out	tools_right	reader	a	accepted	same	0.25:67/0.25 0.25:70/0.25 0.5:67/0.25 0.5:70/0.25 0.75:67/0.25 0.75:70/0.25 1:67/0.25 1:69/0.25 1.25:67/0.25 1.25:69/0.25 1.5:67/0.25 1.5:70/0.25 1.75:67/0.25 1.75:70/0.25	
-dvo-fs/p-156/s00/t13/b05	dvo-fs	p-156	0	13	5	C3	2	C3	2	3	0	picked-held-out	tools_right	reader	a	open	same	0.25:59/0.25 0.25:62/0.25 0.5:59/0.25 0.5:62/0.25 0.75:59/0.25 0.75:62/0.25 1:59/0.25 1:61/0.25 1.25:59/0.25 1.25:61/0.25 1.5:59/0.25 1.5:62/0.25 1.75:59/0.25 1.75:62/0.25	
-dvo-fs/p-156/s00/t13/b06	dvo-fs	p-156	0	13	6	C3	2	C3	2	3	0	picked-held-out	tools_right	reader	a	open	same	0.25:62/0.25 0.25:66/0.25 0.5:62/0.25 0.5:66/0.25 0.75:62/0.25 0.75:66/0.25 1:62/0.25 1:65/0.25 1.25:62/0.25 1.25:65/0.25 1.5:62/0.25 1.5:66/0.25 1.75:62/0.25 1.75:66/0.25	
-dvo-fs/p-156/s00/t13/b07	dvo-fs	p-156	0	13	7	C3	2	C3	2	3	0	picked-held-out	corrected	reader+judge	a	open		0.25:65/0.25 0.25:68/0.25 0.5:65/0.25 0.5:68/0.25 0.75:65/0.25 0.75:68/0.25 1:65/0.25 1:67/0.25 1.25:65/0.25 1.25:67/0.25 1.5:65/0.25 1.5:68/0.25 1.75:65/0.25 1.75:68/0.25	
+dvo-fs/p-156/s00/t13/b05	dvo-fs	p-156	0	13	5	C3	2	C3	2	2	0	picked-held-out	tools_right	reader	a	open	same	0.25:59/0.25 0.25:62/0.25 0.5:59/0.25 0.5:62/0.25 0.75:59/0.25 0.75:62/0.25 1:59/0.25 1:61/0.25 1.25:59/0.25 1.25:61/0.25 1.5:59/0.25 1.5:62/0.25 1.75:59/0.25 1.75:62/0.25	
+dvo-fs/p-156/s00/t13/b06	dvo-fs	p-156	0	13	6	C3	2	C3	2	2	0	picked-held-out	tools_right	reader	a	open	same	0.25:62/0.25 0.25:66/0.25 0.5:62/0.25 0.5:66/0.25 0.75:62/0.25 0.75:66/0.25 1:62/0.25 1:65/0.25 1.25:62/0.25 1.25:65/0.25 1.5:62/0.25 1.5:66/0.25 1.75:62/0.25 1.75:66/0.25	
+dvo-fs/p-156/s00/t13/b07	dvo-fs	p-156	0	13	7	C3	2	C3	2	2	0	picked-held-out	corrected	reader+judge	a	open		0.25:65/0.25 0.25:68/0.25 0.5:65/0.25 0.5:68/0.25 0.75:65/0.25 0.75:68/0.25 1:65/0.25 1:67/0.25 1.25:65/0.25 1.25:67/0.25 1.5:65/0.25 1.5:68/0.25 1.75:65/0.25 1.75:68/0.25	
 dvo-fs/p-158/s00/t01/b01	dvo-fs	p-158	0	1	1	G2	2	G2	2	4	0	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-158/s00/t01/b02	dvo-fs	p-158	0	1	2	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:76/2~ 0.25:76/0.25 0.5:76/0.25 1.25:73/0.25 1.5:73/0.25	
-dvo-fs/p-158/s00/t01/b03	dvo-fs	p-158	0	1	3	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:76/2 0.25:70/0.25 0.5:70/0.25 1.25:67/0.25 1.5:67/0.25	
-dvo-fs/p-158/s00/t01/b04	dvo-fs	p-158	0	1	4	G2	2	G2	2	3	0	picked-held-out	corrected	reader+judge	a	open		0:75/2~ 0.25:75/0.25 0.5:75/0.25 1.25:72/0.25 1.5:72/0.25	
-dvo-fs/p-158/s00/t01/b05	dvo-fs	p-158	0	1	5	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:75/2 0.25:69/0.25 0.5:69/0.25 1.25:66/0.25 1.5:66/0.25	
-dvo-fs/p-158/s00/t01/b06	dvo-fs	p-158	0	1	6	G2	2	G2	2	3	0	picked-held-out	tools_right	reader+judge	a	open	same	0:74/2~ 0.25:74/0.25 0.5:74/0.25 1.25:71/0.25 1.5:71/0.25	
-dvo-fs/p-158/s00/t01/b07	dvo-fs	p-158	0	1	7	G2	2	G2	2	3	0	picked-held-out	corrected	reader+judge	a	open		0:74/1.75 0.25:68/0.25 0.5:68/0.25 1.25:65/0.25 1.5:65/0.25 1.75:71/0.25	
+dvo-fs/p-158/s00/t01/b02	dvo-fs	p-158	0	1	2	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:76/2~ 0.25:76/0.25 0.5:76/0.25 1.25:73/0.25 1.5:73/0.25	
+dvo-fs/p-158/s00/t01/b03	dvo-fs	p-158	0	1	3	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:76/2 0.25:70/0.25 0.5:70/0.25 1.25:67/0.25 1.5:67/0.25	
+dvo-fs/p-158/s00/t01/b04	dvo-fs	p-158	0	1	4	G2	2	G2	2	2	0	picked-held-out	corrected	reader+judge	a	open		0:75/2~ 0.25:75/0.25 0.5:75/0.25 1.25:72/0.25 1.5:72/0.25	
+dvo-fs/p-158/s00/t01/b05	dvo-fs	p-158	0	1	5	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:75/2 0.25:69/0.25 0.5:69/0.25 1.25:66/0.25 1.5:66/0.25	
+dvo-fs/p-158/s00/t01/b06	dvo-fs	p-158	0	1	6	G2	2	G2	2	2	0	picked-held-out	tools_right	reader+judge	a	open	same	0:74/2~ 0.25:74/0.25 0.5:74/0.25 1.25:71/0.25 1.5:71/0.25	
+dvo-fs/p-158/s00/t01/b07	dvo-fs	p-158	0	1	7	G2	2	G2	2	2	0	picked-held-out	corrected	reader+judge	a	open		0:74/1.75 0.25:68/0.25 0.5:68/0.25 1.25:65/0.25 1.5:65/0.25 1.75:71/0.25	
 dvo-fs/p-158/s00/t02/b01	dvo-fs	p-158	0	2	1	G2	-1	G2	-1	4	0	picked-held-out	tools_right	reader	c	accepted	same	R	
-dvo-fs/p-158/s00/t02/b02	dvo-fs	p-158	0	2	2	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/2~ 0.5:79/0.5 1.5:76/0.5	
-dvo-fs/p-158/s00/t02/b03	dvo-fs	p-158	0	2	3	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/2 0.5:73/0.5 1.5:70/0.5	
-dvo-fs/p-158/s00/t02/b04	dvo-fs	p-158	0	2	4	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	c	open	same	0:66/2~ 0.5:78/0.5 1.5:75/0.5	
-dvo-fs/p-158/s00/t02/b05	dvo-fs	p-158	0	2	5	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	c	open	same	0:66/2 0.5:72/0.5 1.5:69/0.5	
-dvo-fs/p-158/s00/t02/b06	dvo-fs	p-158	0	2	6	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	c	open	same	0:65/2~ 0.5:77/0.5 1.5:74/0.5	
-dvo-fs/p-158/s00/t02/b07	dvo-fs	p-158	0	2	7	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	c	open	same	0:65/1.75 0.5:71/0.5 1.5:68/0.5 1.75:62/0.25	
-dvo-fs/p-160/s00/t00/b01	dvo-fs	p-160	0	0	1	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:67/2 0:71/0.5 0.5:76/0.5 1:75/0.5 1.5:76/0.5	
+dvo-fs/p-158/s00/t02/b02	dvo-fs	p-158	0	2	2	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/2~ 0.5:79/0.5 1.5:76/0.5	
+dvo-fs/p-158/s00/t02/b03	dvo-fs	p-158	0	2	3	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	c	accepted	same	0:67/2 0.5:73/0.5 1.5:70/0.5	
+dvo-fs/p-158/s00/t02/b04	dvo-fs	p-158	0	2	4	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	c	open	same	0:66/2~ 0.5:78/0.5 1.5:75/0.5	
+dvo-fs/p-158/s00/t02/b05	dvo-fs	p-158	0	2	5	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	c	open	same	0:66/2 0.5:72/0.5 1.5:69/0.5	
+dvo-fs/p-158/s00/t02/b06	dvo-fs	p-158	0	2	6	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	c	open	same	0:65/2~ 0.5:77/0.5 1.5:74/0.5	
+dvo-fs/p-158/s00/t02/b07	dvo-fs	p-158	0	2	7	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	c	open	same	0:65/1.75 0.5:71/0.5 1.5:68/0.5 1.75:62/0.25	
+dvo-fs/p-160/s00/t00/b01	dvo-fs	p-160	0	0	1	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:67/2 0:71/0.5 0.5:76/0.5 1:75/0.5 1.5:76/0.5	
 dvo-fs/p-160/s00/t00/b02	dvo-fs	p-160	0	0	2	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	open	same	0:64/0.5 0:71/1 0.5:67/0.5 1:66/0.5 1:71/1~ 1.5:67/0.5	
-dvo-fs/p-160/s00/t00/b03	dvo-fs	p-160	0	0	3	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:66/2 0:71/0.5 0.5:74/0.5 1:73/0.5 1.5:74/0.5	
-dvo-fs/p-160/s00/t00/b04	dvo-fs	p-160	0	0	4	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:62/0.5 0:69/1 0.5:65/0.5 1:64/0.5 1:69/1~ 1.5:65/0.5	
-dvo-fs/p-160/s00/t00/b05	dvo-fs	p-160	0	0	5	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:65/1 0:69/0.5 0.5:72/0.5 1:66/1 1:71/0.5 1.5:72/0.5	
-dvo-fs/p-160/s00/t00/b06	dvo-fs	p-160	0	0	6	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:59/0.5 0:67/1 0.5:64/0.5 1:63/0.5 1:67/1 1.5:64/0.5	
-dvo-fs/p-160/s00/t00/b07	dvo-fs	p-160	0	0	7	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	accepted	same	0:59/0.5 0:66/1 0.5:62/0.5 1:61/0.5 1:65/1 1.5:62/0.5	
-dvo-fs/p-160/s00/t00/b08	dvo-fs	p-160	0	0	8	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-160/s00/t00/b09	dvo-fs	p-160	0	0	9	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-160/s00/t00/b10	dvo-fs	p-160	0	0	10	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	b	open	differ	0:64/2~ 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
-dvo-fs/p-160/s00/t01/b01	dvo-fs	p-160	0	1	1	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:71/0.5 0:71/2 0.5:76/0.5 1:75/0.5 1.5:76/0.5	
+dvo-fs/p-160/s00/t00/b03	dvo-fs	p-160	0	0	3	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:66/2 0:71/0.5 0.5:74/0.5 1:73/0.5 1.5:74/0.5	
+dvo-fs/p-160/s00/t00/b04	dvo-fs	p-160	0	0	4	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:62/0.5 0:69/1 0.5:65/0.5 1:64/0.5 1:69/1~ 1.5:65/0.5	
+dvo-fs/p-160/s00/t00/b05	dvo-fs	p-160	0	0	5	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:65/1 0:69/0.5 0.5:72/0.5 1:66/1 1:71/0.5 1.5:72/0.5	
+dvo-fs/p-160/s00/t00/b06	dvo-fs	p-160	0	0	6	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:59/0.5 0:67/1 0.5:64/0.5 1:63/0.5 1:67/1 1.5:64/0.5	
+dvo-fs/p-160/s00/t00/b07	dvo-fs	p-160	0	0	7	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	accepted	same	0:59/0.5 0:66/1 0.5:62/0.5 1:61/0.5 1:65/1 1.5:62/0.5	
+dvo-fs/p-160/s00/t00/b08	dvo-fs	p-160	0	0	8	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-160/s00/t00/b09	dvo-fs	p-160	0	0	9	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-160/s00/t00/b10	dvo-fs	p-160	0	0	10	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	b	open	differ	0:64/2~ 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
+dvo-fs/p-160/s00/t01/b01	dvo-fs	p-160	0	1	1	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:71/0.5 0:71/2 0.5:76/0.5 1:75/0.5 1.5:76/0.5	
 dvo-fs/p-160/s00/t01/b02	dvo-fs	p-160	0	1	2	G2	2	G2	2	3	0	picked-held-out	corrected	reader+judge	a	open		0:64/2 0:71/1 1:71/1~	
-dvo-fs/p-160/s00/t01/b03	dvo-fs	p-160	0	1	3	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:66/2 0:71/0.5 0.5:74/0.5 1:73/0.5 1.5:74/0.5	
-dvo-fs/p-160/s00/t01/b04	dvo-fs	p-160	0	1	4	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:62/0.5 0:69/1 0.5:65/0.5 1:64/0.5 1:69/1~ 1.5:65/0.5	
-dvo-fs/p-160/s00/t01/b05	dvo-fs	p-160	0	1	5	G2	2	G2	2	3	0	picked-held-out	corrected	reader+judge	a	open		0:65/1 0:69/0.5 0.5:72/0.5 1:66/1 1:71/0.5 1.5:72/0.5	
-dvo-fs/p-160/s00/t01/b06	dvo-fs	p-160	0	1	6	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:59/0.5 0:67/1 0.5:64/0.5 1:63/0.5 1:67/1 1.5:64/0.5	
-dvo-fs/p-160/s00/t01/b07	dvo-fs	p-160	0	1	7	G2	2	G2	2	3	0	picked-held-out	open		a	open			open: the judge was not sure enough
-dvo-fs/p-160/s00/t01/b08	dvo-fs	p-160	0	1	8	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-160/s00/t01/b09	dvo-fs	p-160	0	1	9	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-160/s00/t01/b10	dvo-fs	p-160	0	1	10	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	a	open	differ	0:64/2~ 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
-dvo-fs/p-160/s00/t02/b01	dvo-fs	p-160	0	2	1	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader+judge	l	open	same	0:67/1 1:65/1	
+dvo-fs/p-160/s00/t01/b03	dvo-fs	p-160	0	1	3	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:66/2 0:71/0.5 0.5:74/0.5 1:73/0.5 1.5:74/0.5	
+dvo-fs/p-160/s00/t01/b04	dvo-fs	p-160	0	1	4	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:62/0.5 0:69/1 0.5:65/0.5 1:64/0.5 1:69/1~ 1.5:65/0.5	
+dvo-fs/p-160/s00/t01/b05	dvo-fs	p-160	0	1	5	G2	2	G2	2	2	0	picked-held-out	corrected	reader+judge	a	open		0:65/1 0:69/0.5 0.5:72/0.5 1:66/1 1:71/0.5 1.5:72/0.5	
+dvo-fs/p-160/s00/t01/b06	dvo-fs	p-160	0	1	6	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:59/0.5 0:67/1 0.5:64/0.5 1:63/0.5 1:67/1 1.5:64/0.5	
+dvo-fs/p-160/s00/t01/b07	dvo-fs	p-160	0	1	7	G2	2	G2	2	2	0	picked-held-out	open		a	open			open: the judge was not sure enough
+dvo-fs/p-160/s00/t01/b08	dvo-fs	p-160	0	1	8	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-160/s00/t01/b09	dvo-fs	p-160	0	1	9	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:64/2~ 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-160/s00/t01/b10	dvo-fs	p-160	0	1	10	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	a	open	differ	0:64/2~ 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
+dvo-fs/p-160/s00/t02/b01	dvo-fs	p-160	0	2	1	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader+judge	l	open	same	0:67/1 1:65/1	
 dvo-fs/p-160/s00/t02/b02	dvo-fs	p-160	0	2	2	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:64/2	
-dvo-fs/p-160/s00/t02/b03	dvo-fs	p-160	0	2	3	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:65/2	
-dvo-fs/p-160/s00/t02/b04	dvo-fs	p-160	0	2	4	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:62/2	
-dvo-fs/p-160/s00/t02/b05	dvo-fs	p-160	0	2	5	G2	-1	G2	-1	3	0	picked-held-out	tools_right	reader	l	accepted	same	0:63/1 0:72/2 1:66/1	
-dvo-fs/p-160/s00/t03/b01	dvo-fs	p-160	0	3	1	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:64/1 1:62/1	
+dvo-fs/p-160/s00/t02/b03	dvo-fs	p-160	0	2	3	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	l	accepted	same	0:65/2	
+dvo-fs/p-160/s00/t02/b04	dvo-fs	p-160	0	2	4	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	l	accepted	same	0:62/2	
+dvo-fs/p-160/s00/t02/b05	dvo-fs	p-160	0	2	5	G2	-1	G2	-1	2	0	picked-held-out	tools_right	reader	l	accepted	same	0:63/1 0:72/2 1:66/1	
+dvo-fs/p-160/s00/t03/b01	dvo-fs	p-160	0	3	1	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:64/1 1:62/1	
 dvo-fs/p-160/s00/t03/b02	dvo-fs	p-160	0	3	2	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:61/2	
-dvo-fs/p-160/s00/t03/b03	dvo-fs	p-160	0	3	3	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:62/2	
-dvo-fs/p-160/s00/t03/b04	dvo-fs	p-160	0	3	4	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:59/2	
-dvo-fs/p-160/s00/t03/b05	dvo-fs	p-160	0	3	5	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:60/1 1:63/1	
-dvo-fs/p-160/s00/t03/b06	dvo-fs	p-160	0	3	6	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:64/1 1:63/0.5 1.5:64/0.5	
-dvo-fs/p-160/s00/t03/b07	dvo-fs	p-160	0	3	7	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:62/1 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-160/s00/t03/b08	dvo-fs	p-160	0	3	8	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-160/s00/t03/b09	dvo-fs	p-160	0	3	9	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
-dvo-fs/p-160/s00/t03/b10	dvo-fs	p-160	0	3	10	C4	2	C4	2	3	0	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
-dvo-fs/p-161/s00/t01/b01	dvo-fs	p-161	0	1	1	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	open	same	0:64/2 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
-dvo-fs/p-161/s00/t01/b02	dvo-fs	p-161	0	1	2	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:62/1	
-dvo-fs/p-161/s00/t01/b03	dvo-fs	p-161	0	1	3	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	accepted	same	R	
-dvo-fs/p-161/s00/t01/b04	dvo-fs	p-161	0	1	4	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:78/1 0:81/1 1:79/1 1:83/1	
-dvo-fs/p-161/s00/t01/b05	dvo-fs	p-161	0	1	5	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	open	same	0:78/1 0:81/1 1:79/1 1:83/1	
-dvo-fs/p-161/s00/t01/b06	dvo-fs	p-161	0	1	6	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	open	differ	0:78/2~ 0:81/2~	
-dvo-fs/p-161/s00/t01/b07	dvo-fs	p-161	0	1	7	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:78/2 0:81/2	
-dvo-fs/p-161/s00/t01/b08	dvo-fs	p-161	0	1	8	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	accepted	same	0:79/0.5	
-dvo-fs/p-161/s00/t01/b09	dvo-fs	p-161	0	1	9	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	open	same	R	
-dvo-fs/p-161/s00/t01/b10	dvo-fs	p-161	0	1	10	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	accepted	same	R	
-dvo-fs/p-161/s00/t01/b11	dvo-fs	p-161	0	1	11	G2	2	G2	2	3	0	picked-held-out	tools_right	reader	c	accepted	same	R	
-dvo-fs/p-161/s00/t03/b01	dvo-fs	p-161	0	3	1	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
-dvo-fs/p-161/s00/t03/b02	dvo-fs	p-161	0	3	2	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:62/0.5 1:61/0.5 1.5:62/0.5~	
-dvo-fs/p-161/s00/t03/b03	dvo-fs	p-161	0	3	3	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	open	same	0:62/0.5	
-dvo-fs/p-161/s00/t03/b04	dvo-fs	p-161	0	3	4	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-161/s00/t03/b05	dvo-fs	p-161	0	3	5	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-161/s00/t03/b06	dvo-fs	p-161	0	3	6	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-161/s00/t03/b07	dvo-fs	p-161	0	3	7	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-161/s00/t03/b08	dvo-fs	p-161	0	3	8	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-161/s00/t03/b09	dvo-fs	p-161	0	3	9	C4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	accepted	same	R	
-dvo-fs/p-161/s00/t03/b10	dvo-fs	p-161	0	3	10	F4	2	C4	2	3	1	picked-held-out	open		a	open			disputed: the judge picked another reading than the reader's
-dvo-fs/p-161/s00/t03/b11	dvo-fs	p-161	0	3	11	F4	2	C4	2	3	1	picked-held-out	tools_right	reader	a	open	same	0:57/1~ 1:57/0.5 1.5:59/0.25 1.75:60/0.25	
-dvo-fs/p-161/s00/t05/b01	dvo-fs	p-161	0	5	1	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:55/2 0:67/2	
-dvo-fs/p-161/s00/t05/b02	dvo-fs	p-161	0	5	2	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	differ	0:60/2~ 0:72/2~	
-dvo-fs/p-161/s00/t05/b03	dvo-fs	p-161	0	5	3	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:60/2 0:72/2	
-dvo-fs/p-161/s00/t05/b04	dvo-fs	p-161	0	5	4	G2	0	G2	0	3	0	picked-held-out	corrected	reader+judge	a	open		0:60/0.5 0:72/0.5 1.5:72/0.25 1.75:72/0.25	
-dvo-fs/p-161/s00/t05/b05	dvo-fs	p-161	0	5	5	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:72/1 1.5:72/0.25 1.75:72/0.25	
-dvo-fs/p-161/s00/t05/b06	dvo-fs	p-161	0	5	6	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	differ	0:60/2~ 0:72/2~	
-dvo-fs/p-161/s00/t05/b07	dvo-fs	p-161	0	5	7	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	accepted	same	0:60/2 0:72/2	
-dvo-fs/p-161/s00/t05/b08	dvo-fs	p-161	0	5	8	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	differ	0:60/2~ 0:72/2~	
-dvo-fs/p-161/s00/t05/b09	dvo-fs	p-161	0	5	9	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	open	differ	0:60/2~ 0:72/2~	
-dvo-fs/p-161/s00/t05/b10	dvo-fs	p-161	0	5	10	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	accepted	differ	0:60/2~ 0:72/1	
-dvo-fs/p-161/s00/t05/b11	dvo-fs	p-161	0	5	11	G2	0	G2	0	3	0	picked-held-out	tools_right	reader	a	accepted	differ	0:60/2~	
+dvo-fs/p-160/s00/t03/b03	dvo-fs	p-160	0	3	3	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:62/2	
+dvo-fs/p-160/s00/t03/b04	dvo-fs	p-160	0	3	4	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:59/2	
+dvo-fs/p-160/s00/t03/b05	dvo-fs	p-160	0	3	5	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:60/1 1:63/1	
+dvo-fs/p-160/s00/t03/b06	dvo-fs	p-160	0	3	6	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:64/1 1:63/0.5 1.5:64/0.5	
+dvo-fs/p-160/s00/t03/b07	dvo-fs	p-160	0	3	7	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:62/1 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-160/s00/t03/b08	dvo-fs	p-160	0	3	8	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-160/s00/t03/b09	dvo-fs	p-160	0	3	9	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:62/0.5 1:61/0.5 1.5:62/0.5	
+dvo-fs/p-160/s00/t03/b10	dvo-fs	p-160	0	3	10	C4	2	C4	2	2	0	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
+dvo-fs/p-161/s00/t01/b01	dvo-fs	p-161	0	1	1	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	open	same	0:64/2 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
+dvo-fs/p-161/s00/t01/b02	dvo-fs	p-161	0	1	2	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	accepted	same	0:62/1	
+dvo-fs/p-161/s00/t01/b03	dvo-fs	p-161	0	1	3	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	accepted	same	R	
+dvo-fs/p-161/s00/t01/b04	dvo-fs	p-161	0	1	4	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	accepted	same	0:78/1 0:81/1 1:79/1 1:83/1	
+dvo-fs/p-161/s00/t01/b05	dvo-fs	p-161	0	1	5	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	open	same	0:78/1 0:81/1 1:79/1 1:83/1	
+dvo-fs/p-161/s00/t01/b06	dvo-fs	p-161	0	1	6	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	open	differ	0:78/2~ 0:81/2~	
+dvo-fs/p-161/s00/t01/b07	dvo-fs	p-161	0	1	7	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	accepted	same	0:78/2 0:81/2	
+dvo-fs/p-161/s00/t01/b08	dvo-fs	p-161	0	1	8	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	accepted	same	0:79/0.5	
+dvo-fs/p-161/s00/t01/b09	dvo-fs	p-161	0	1	9	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	open	same	R	
+dvo-fs/p-161/s00/t01/b10	dvo-fs	p-161	0	1	10	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	accepted	same	R	
+dvo-fs/p-161/s00/t01/b11	dvo-fs	p-161	0	1	11	G2	2	G2	2	2	0	picked-held-out	tools_right	reader	c	accepted	same	R	
+dvo-fs/p-161/s00/t03/b01	dvo-fs	p-161	0	3	1	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:61/0.5 1:60/0.5 1.5:61/0.5	
+dvo-fs/p-161/s00/t03/b02	dvo-fs	p-161	0	3	2	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	open	same	0:57/0.5 0.5:62/0.5 1:61/0.5 1.5:62/0.5~	
+dvo-fs/p-161/s00/t03/b03	dvo-fs	p-161	0	3	3	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	open	same	0:62/0.5	
+dvo-fs/p-161/s00/t03/b04	dvo-fs	p-161	0	3	4	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-161/s00/t03/b05	dvo-fs	p-161	0	3	5	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-161/s00/t03/b06	dvo-fs	p-161	0	3	6	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-161/s00/t03/b07	dvo-fs	p-161	0	3	7	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-161/s00/t03/b08	dvo-fs	p-161	0	3	8	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-161/s00/t03/b09	dvo-fs	p-161	0	3	9	C4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	accepted	same	R	
+dvo-fs/p-161/s00/t03/b10	dvo-fs	p-161	0	3	10	F4	2	C4	2	2	1	picked-held-out	open		a	open			disputed: the judge picked another reading than the reader's
+dvo-fs/p-161/s00/t03/b11	dvo-fs	p-161	0	3	11	F4	2	C4	2	2	1	picked-held-out	tools_right	reader	a	open	same	0:57/1~ 1:57/0.5 1.5:59/0.25 1.75:60/0.25	
+dvo-fs/p-161/s00/t05/b01	dvo-fs	p-161	0	5	1	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:55/2 0:67/2	
+dvo-fs/p-161/s00/t05/b02	dvo-fs	p-161	0	5	2	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	differ	0:60/2~ 0:72/2~	
+dvo-fs/p-161/s00/t05/b03	dvo-fs	p-161	0	5	3	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:60/2 0:72/2	
+dvo-fs/p-161/s00/t05/b04	dvo-fs	p-161	0	5	4	G2	0	G2	0	2	0	picked-held-out	corrected	reader+judge	a	open		0:60/0.5 0:72/0.5 1.5:72/0.25 1.75:72/0.25	
+dvo-fs/p-161/s00/t05/b05	dvo-fs	p-161	0	5	5	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:72/1 1.5:72/0.25 1.75:72/0.25	
+dvo-fs/p-161/s00/t05/b06	dvo-fs	p-161	0	5	6	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	differ	0:60/2~ 0:72/2~	
+dvo-fs/p-161/s00/t05/b07	dvo-fs	p-161	0	5	7	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	accepted	same	0:60/2 0:72/2	
+dvo-fs/p-161/s00/t05/b08	dvo-fs	p-161	0	5	8	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	differ	0:60/2~ 0:72/2~	
+dvo-fs/p-161/s00/t05/b09	dvo-fs	p-161	0	5	9	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	open	differ	0:60/2~ 0:72/2~	
+dvo-fs/p-161/s00/t05/b10	dvo-fs	p-161	0	5	10	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	accepted	differ	0:60/2~ 0:72/1	
+dvo-fs/p-161/s00/t05/b11	dvo-fs	p-161	0	5	11	G2	0	G2	0	2	0	picked-held-out	tools_right	reader	a	accepted	differ	0:60/2~	
 dvo-fs/p-162/s00/t03/b01	dvo-fs	p-162	0	3	1	F4	2	F4	2	2	0	picked-train	tools_right	reader	b	accepted	same	0:64/2	
 dvo-fs/p-162/s00/t03/b02	dvo-fs	p-162	0	3	2	F4	2	F4	2	2	0	picked-train	tools_right	reader	b	accepted	same	0:67/2	
 dvo-fs/p-162/s00/t03/b03	dvo-fs	p-162	0	3	3	F4	2	F4	2	2	0	picked-train	tools_right	reader	b	accepted	same	0:66/0.5	

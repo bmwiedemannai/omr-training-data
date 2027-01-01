@@ -1583,7 +1583,6 @@ dvo-nov/p-071/s00/t00/b01	dvo-nov	p-071	0	0	1				G2	5		4	0	train	tools_right	rea
 dvo-nov/p-071/s00/t00/b02	dvo-nov	p-071	0	0	2				G2	5		4	0	train	tools_right	reader	R
 dvo-nov/p-071/s00/t00/b03	dvo-nov	p-071	0	0	3				G2	5		4	0	train	corrected	reader+judge	3.5:69/0.5
 dvo-nov/p-071/s01/t00/b01	dvo-nov	p-071	1	0	1				G2	5		4	0	train	tools_right	reader	0:69/0.5 0.5:71/0.5 1:72/0.5 1.5:74/0.5 2:76/0.5 2.5:78/0.5 3:81/0.5 3.5:79/0.5
-dvo-nov/p-071/s01/t00/b02	dvo-nov	p-071	1	0	2				G2	5		15/4	0	train	tools_right	reader	0:78/2~ 2:78/1.5 3.5:70/0.25
 dvo-nov/p-073/s00/t00/b04	dvo-nov	p-073	0	0	4				G2	3		2	0	test-np	tools_right	reader	0:61/1 1:66/1
 dvo-nov/p-073/s00/t00/b05	dvo-nov	p-073	0	0	5				G2	3		2	0	test-np	tools_right	reader	0:66/1 1:65/1
 dvo-nov/p-073/s00/t00/b06	dvo-nov	p-073	0	0	6				G2	3		2	0	test-np	tools_right	reader	0:65/1.5 1.5:66/0.5
