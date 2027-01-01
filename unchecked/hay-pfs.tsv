@@ -264,8 +264,8 @@ hay-pfs/p-052/y2/t09/b06	hay-pfs	p-052	2	9	6	8	vc+cb		F4	-2	6/8	3	0	test-ho	agre
 hay-pfs/p-052/y3/t03/b04	hay-pfs	p-052	3	3	4	8	vla		C3	-2	6/8	3	0	test-ho	agree		0:58/0.5 0.5:58/0.5 2.5:62/0.5	flagged by a proofreader
 hay-pfs/p-053/y1/t01/b06	hay-pfs	p-053	1	1	6	8	fl		G2	-2	6/8	3	0	test-ho	agree		0:79/1	flagged by a proofreader
 hay-pfs/p-053/y1/t04/b01	hay-pfs	p-053	1	4	1	8	cor	in b alto	G2	0	6/8	3	1	test-ho	agree		1.5:36/1.5~ 1.5:48/1.5~	flagged by a proofreader
-hay-pfs/p-053/y1/t04/b04	hay-pfs	p-053	1	4	4	8	cor	in b alto	G2	0	6/8	3	1	test-ho	judged:corrected		0:57/3~ 0:69/3~	fix not independently confirmed
-hay-pfs/p-053/y1/t04/b05	hay-pfs	p-053	1	4	5	8	cor	in b alto	G2	0	6/8	3	1	test-ho	judged:corrected		0:57/1.5~ 0:69/1.5~ 1.5:57/1 1.5:69/1	fix not independently confirmed
+hay-pfs/p-053/y1/t04/b04	hay-pfs	p-053	1	4	4	8	cor	in b alto	G2	0	6/8	3	1	test-ho	confirmed:clef		0:36/3~ 0:48/3~	flagged by a proofreader
+hay-pfs/p-053/y1/t04/b05	hay-pfs	p-053	1	4	5	8	cor	in b alto	G2	0	6/8	3	1	test-ho	confirmed:clef		0:36/1.5~ 0:48/1.5~ 1.5:36/1 1.5:48/1	flagged by a proofreader
 hay-pfs/p-053/y2/t01/b07	hay-pfs	p-053	2	1	7	8	fl		G2	-2	6/8	3	0	test-ho	agree		0:82/0.5 0.5:82/0.5 1:82/0.5 1.5:82/0.5	flagged by a proofreader
 hay-pfs/p-053/y2/t02/b07	hay-pfs	p-053	2	2	7	8	cl	in b	G2	0	6/8	3	0	test-ho	agree		0:76/0.5 0.5:72/0.5 1:72/0.5 1.5:72/0.5	flagged by a proofreader
 hay-pfs/p-053/y2/t03/b07	hay-pfs	p-053	2	3	7	8	fag		F4	-2	6/8	3	0	test-ho	agree		0:58/0.5 0.5:46/0.5 1:46/0.5 1.5:46/0.5	flagged by a proofreader
@@ -378,10 +378,10 @@ hay-pfs/p-095/y1/t07/b07	hay-pfs	p-095	1	7	7	15	vla		C3	-1	2/2	4	0	train	agree		
 hay-pfs/p-095/y1/t08/b03	hay-pfs	p-095	1	8	3	15	Gabriel		G2	-1	2/2	4	0	train	agree		0:72/3 3:70/0.5 3.5:69/0.5	fix not independently confirmed
 hay-pfs/p-095/y1/t09/b07	hay-pfs	p-095	1	9	7	15	vc+cb		F4	-1	2/2	4	0	train	agree_readers		0:48/1	flagged by a proofreader
 hay-pfs/p-095/y2/t04/b01	hay-pfs	p-095	2	4	1	15	Gabriel		G2	-1	2/2	4	0	train	judged:corrected		0:65/3 3:67/0.5 3.5:69/0.5	fix not independently confirmed
-hay-pfs/p-096/y2/t01/b04	hay-pfs	p-096	2	1	4	15	fag		F4	-1	2/2	4	1	train	judged:third		3:58/1 3:62/1	fix not independently confirmed
-hay-pfs/p-096/y2/t01/b05	hay-pfs	p-096	2	1	5	15	fag		F4	-1	2/2	4	1	train	judged:third		0:55/0.5 0:58/0.5 1:55/0.25 1:58/0.25 1.25:54/0.25 1.25:57/0.25 1.5:55/0.25 1.5:58/0.25 1.75:54/0.25 1.75:57/0.25 2:55/0.5 2:58/0.5	fix not independently confirmed
-hay-pfs/p-096/y2/t01/b06	hay-pfs	p-096	2	1	6	15	fag		F4	-1	2/2	4	1	train	judged:third		3:58/1 3:62/1	fix not independently confirmed
-hay-pfs/p-096/y2/t01/b07	hay-pfs	p-096	2	1	7	15	fag		F4	-1	2/2	4	1	train	judged:third		0:57/0.5 0:60/0.5 1:57/0.25 1:60/0.25 1.25:58/0.25 1.25:62/0.25 1.5:57/0.25 1.5:60/0.25 1.75:55/0.25 1.75:58/0.25 2:53/0.5 2:57/0.5	fix not independently confirmed
+hay-pfs/p-096/y2/t01/b04	hay-pfs	p-096	2	1	4	15	fag		F4	-1	2/2	4	1	train	confirmed:clef		3:65/1 3:69/1	flagged by a proofreader
+hay-pfs/p-096/y2/t01/b05	hay-pfs	p-096	2	1	5	15	fag		F4	-1	2/2	4	1	train	confirmed:clef		0:62/0.5 0:65/0.5 1:62/0.25 1:65/0.25 1.25:61/0.25 1.25:64/0.25 1.5:62/0.25 1.5:65/0.25 1.75:61/0.25 1.75:64/0.25 2:62/0.5 2:65/0.5	flagged by a proofreader
+hay-pfs/p-096/y2/t01/b06	hay-pfs	p-096	2	1	6	15	fag		F4	-1	2/2	4	1	train	confirmed:clef		3:65/1 3:69/1	flagged by a proofreader
+hay-pfs/p-096/y2/t01/b07	hay-pfs	p-096	2	1	7	15	fag		F4	-1	2/2	4	1	train	confirmed:clef		0:64/0.5 0:67/0.5 1:64/0.25 1:67/0.25 1.25:65/0.25 1.25:69/0.25 1.5:64/0.25 1.5:67/0.25 1.75:62/0.25 1.75:65/0.25 2:60/0.5 2:64/0.5	flagged by a proofreader
 hay-pfs/p-096/y2/t04/b02	hay-pfs	p-096	2	4	2	15	vla		C3	-1	2/2	4	0	train	agree		0:64/2	flagged by a proofreader
 hay-pfs/p-096/y2/t04/b04	hay-pfs	p-096	2	4	4	15	vla		C3	-1	2/2	4	0	train	agree		0:62/2	flagged by a proofreader
 hay-pfs/p-096/y2/t06/b02	hay-pfs	p-096	2	6	2	15	vc+cb		F4	-1	2/2	4	0	train	agree		0:60/2	flagged by a proofreader
@@ -391,9 +391,9 @@ hay-pfs/p-097/y1/t02/b03	hay-pfs	p-097	1	2	3	15	fag		F4	-1	2/2	4	1	train	agree_r
 hay-pfs/p-097/y1/t02/b04	hay-pfs	p-097	1	2	4	15	fag		F4	-1	2/2	4	1	train	agree_readers		0:60/0.5 0.5:55/0.5 1:52/0.5 1.5:55/0.5 2:58/0.5 2.5:55/0.5 3:64/0.5 3.5:60/0.5	fix not independently confirmed
 hay-pfs/p-097/y1/t05/b07	hay-pfs	p-097	1	5	7	15	vla		C3	-1	2/2	4	0	train	agree		0:59/4	flagged by a proofreader
 hay-pfs/p-097/y3/t01/b02	hay-pfs	p-097	3	1	2	15	cl	in b	G2	1	2/2	4	0	train	agree		0:78/1	flagged by a proofreader
-hay-pfs/p-097/y3/t02/b05	hay-pfs	p-097	3	2	5	15	fag		F4	-1	2/2	4	1	train	judged:corrected		0:55/0.5 0:58/0.5 1:55/0.25 1:58/0.25 1.25:54/0.25 1.25:57/0.25 1.5:55/0.25 1.5:58/0.25 1.75:54/0.25 1.75:57/0.25 2:55/0.5 2:58/0.5	fix not independently confirmed
-hay-pfs/p-097/y3/t02/b06	hay-pfs	p-097	3	2	6	15	fag		F4	-1	2/2	4	1	train	judged:corrected		3:58/1 3:62/1	fix not independently confirmed
-hay-pfs/p-097/y3/t02/b07	hay-pfs	p-097	3	2	7	15	fag		F4	-1	2/2	4	1	train	judged:corrected		0:57/0.5 0:60/0.5 1:57/0.25 1:60/0.25 1.25:58/0.25 1.25:62/0.25 1.5:57/0.25 1.5:60/0.25 1.75:55/0.25 1.75:58/0.25 2:53/0.5 2:57/0.5	fix not independently confirmed
+hay-pfs/p-097/y3/t02/b05	hay-pfs	p-097	3	2	5	15	fag		F4	-1	2/2	4	1	train	confirmed:clef		0:62/0.5 0:65/0.5 1:62/0.25 1:65/0.25 1.25:61/0.25 1.25:64/0.25 1.5:62/0.25 1.5:65/0.25 1.75:61/0.25 1.75:64/0.25 2:62/0.5 2:65/0.5	flagged by a proofreader
+hay-pfs/p-097/y3/t02/b06	hay-pfs	p-097	3	2	6	15	fag		F4	-1	2/2	4	1	train	confirmed:clef		3:65/1 3:69/1	flagged by a proofreader
+hay-pfs/p-097/y3/t02/b07	hay-pfs	p-097	3	2	7	15	fag		F4	-1	2/2	4	1	train	confirmed:clef		0:64/0.5 0:67/0.5 1:64/0.25 1:67/0.25 1.25:65/0.25 1.25:69/0.25 1.5:64/0.25 1.5:67/0.25 1.75:62/0.25 1.75:65/0.25 2:60/0.5 2:64/0.5	flagged by a proofreader
 hay-pfs/p-097/y3/t05/b02	hay-pfs	p-097	3	5	2	15	vla		C3	-1	2/2	4	0	train	agree		0:64/2	flagged by a proofreader
 hay-pfs/p-097/y3/t05/b04	hay-pfs	p-097	3	5	4	15	vla		C3	-1	2/2	4	0	train	agree		0:62/2	flagged by a proofreader
 hay-pfs/p-097/y3/t07/b02	hay-pfs	p-097	3	7	2	15	vc+cb		F4	-1	2/2	4	0	train	agree		0:60/2	flagged by a proofreader
@@ -743,7 +743,7 @@ hay-pfs/p-176/y3/t05/b01	hay-pfs	p-176	3	5	1	29	Uriel		G2	4	3/4	3	0	test-ho	judg
 hay-pfs/p-176/y3/t06/b01	hay-pfs	p-176	3	6	1	29	vc+cb		F4	4	3/4	3	0	test-ho	agree		0:52/2	flagged by a proofreader
 hay-pfs/p-176/y3/t06/b04	hay-pfs	p-176	3	6	4	29	vc+cb		F4	4	3/4	3	0	test-ho	agree		2:47/1	flagged by a proofreader
 hay-pfs/p-177/y1/t01/b02	hay-pfs	p-177	1	1	2	29	fag		F4	4	3/4	3	1	test-ho	agree		R	flagged by a proofreader
-hay-pfs/p-177/y1/t01/b04	hay-pfs	p-177	1	1	4	29	fag		F4	4	3/4	3	1	test-ho	judged:corrected		0:51/1 0:54/1	fix not independently confirmed
+hay-pfs/p-177/y1/t01/b04	hay-pfs	p-177	1	1	4	29	fag		F4	4	3/4	3	1	test-ho	confirmed:clef		0:57/1 0:61/1	flagged by a proofreader
 hay-pfs/p-177/y2/t01/b02	hay-pfs	p-177	2	1	2	29	ob		G2	4	3/4	3	0	test-ho	judged:corrected		0.5:66/0.5 0.5:74/0.5 1:74/0.5 1:78/0.5 1.5:78/0.5 1.5:81/0.5 2:76/0.25 2:79/0.25 2.25:74/0.25 2.25:78/0.25 2.5:76/0.25 2.5:79/0.25 2.75:73/0.25 2.75:76/0.25	flagged by a proofreader
 hay-pfs/p-177/y2/t02/b06	hay-pfs	p-177	2	2	6	29	vl1		G2	4	3/4	3	0	test-ho	judged:second		2.5:71/0.25	fix not independently confirmed
 hay-pfs/p-177/y2/t03/b06	hay-pfs	p-177	2	3	6	29	vl2		G2	4	3/4	3	0	test-ho	agree		2.75:62/0.25	flagged by a proofreader

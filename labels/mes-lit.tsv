@@ -2021,7 +2021,7 @@ mes-lit/p-126/s00/t03/b01	mes-lit	p-126	0	3	1				G2	-1		4	0	train	tools_right	re
 mes-lit/p-126/s00/t03/b02	mes-lit	p-126	0	3	2				G2	-1		4	0	train	tools_right	reader	R
 mes-lit/p-126/s00/t04/b01	mes-lit	p-126	0	4	1				F4	-1		4	0	train	tools_right	reader	0:57/0.25 0.25:55/0.25 0.5:53/0.5
 mes-lit/p-126/s00/t04/b02	mes-lit	p-126	0	4	2				F4	-1		4	0	train	tools_right	reader	R
-mes-lit/p-126/s00/t06/b03	mes-lit	p-126	0	6	3				G2	-1		4	0	train	corrected	reader+judge	0:50/0.75 0.75:48/0.25 1:50/0.5 1.5:46/0.5 2:48/0.5 2.5:45/0.5 3.5:45/0.5
+mes-lit/p-126/s00/t06/b03	mes-lit	p-126	0	6	3				G2	-1		4	0	train	tools_right	clef check	0:70/0.75 0.75:69/0.25 1:70/0.5 1.5:67/0.5 2:69/0.5 2.5:65/0.5 3.5:65/0.5
 mes-lit/p-126/s01/t01/b03	mes-lit	p-126	1	1	3				G2	-1		4	0	train	tools_right	reader	3.5:72/0.5
 mes-lit/p-126/s01/t01/b04	mes-lit	p-126	1	1	4				G2	-1		4	0	train	tools_right	reader	0:74/0.75 0.75:76/0.25 1:77/0.75 1.75:79/0.25 2:76/1
 mes-lit/p-126/s01/t01/b05	mes-lit	p-126	1	1	5				G2	-1		4	0	train	tools_right	reader	3.5:72/0.5
