@@ -279,8 +279,8 @@ def check_picked(pid, e, staves, barx, held, err):
     for r in check_rows("picked", pid, list(omrdata.picked(pid)), omrdata.PICK_COLS, staves, barx, err):
         bid, is_open = r["bar_id"], r["state"] == "open"
         ids.add(bid)
-        if r["state"] not in ("tools_right", "corrected", "open") or r["by"] not in (("",) if is_open else ("reader", "reader+judge", "triplet check")) \
-                or (r["state"] == "corrected" and r["by"] == "reader") or (r["state"] != "corrected" and r["by"] == "triplet check"):
+        if r["state"] not in ("tools_right", "corrected", "open") or r["by"] not in (("",) if is_open else ("reader", "reader+judge", "triplet check", "tie check")) \
+                or (r["state"] == "corrected" and r["by"] == "reader") or (r["state"] != "corrected" and r["by"] in ("triplet check", "tie check")):
             err("%s: state %r, by %r" % (bid, r["state"], r["by"]))
         if is_open == bool(r["word"]) or is_open != bool(r["why"]) or (r["state"] == "tools_right") != (r["ties"] in ("same", "differ")):
             err("%s: word, why or ties do not fit state %s" % (bid, r["state"]))

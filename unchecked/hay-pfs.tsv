@@ -77,7 +77,6 @@ hay-pfs/p-018/y1/t05/b03	hay-pfs	p-018	1	5	3	2	trb		C3	3	2/2	4	0	train	agree		0:
 hay-pfs/p-019/y1/t01/b07	hay-pfs	p-019	1	1	7	2	fl		G2	3	2/2	4	0	train	judged:corrected		1:78/0.5 1.5:76/0.25 1.75:78/0.25 2:74/1 3:71/1	flagged by a proofreader
 hay-pfs/p-022/y1/t11/b03	hay-pfs	p-022	1	11	3	3	vc+cb		F4	0	4/4	4	0	train	unread		0:52/4	fix not independently confirmed
 hay-pfs/p-022/y2/t10/b01	hay-pfs	p-022	2	10	1	3	cemb		G2	0	4/4	4	0	train	agree		0:59/2 0:64/2 0:67/2 2:59/2~ 2:64/2~ 2:68/2~	flagged by a proofreader
-hay-pfs/p-022/y2/t10/b02	hay-pfs	p-022	2	10	2	3	cemb		G2	0	4/4	4	0	train	confirmed:tie		0:59/2 0:64/2 0:68/2 2:57/2 2:64/2 2:69/2	state open:third
 hay-pfs/p-023/y1/t10/b01	hay-pfs	p-023	1	10	1	3	vc+cb		F4	0	4/4	4	0	train	agree_regrouped		0:53/1 1:61/2 3:58/1	flagged by a proofreader
 hay-pfs/p-023/y1/t10/b03	hay-pfs	p-023	1	10	3	3	vc+cb		F4	0	4/4	4	0	train	judged:corrected		0:53/1 1:61/2 3:58/1	flagged by a proofreader
 hay-pfs/p-023/y2/t04/b01	hay-pfs	p-023	2	4	1	3	fag		C4	0	4/4	4	1	train	agree_readers		R	flagged by a proofreader

@@ -903,7 +903,7 @@ br-bw17/p-060/s00/t16/b07	br-bw17	p-060	0	16	7				G2	-1		4	0	test-op45	tools_rig
 br-bw17/p-060/s00/t16/b08	br-bw17	p-060	0	16	8				G2	-1		4	0	test-op45	tools_right	reader	0:69/1 1:69/2 3:69/1~
 br-bw17/p-060/s00/t16/b09	br-bw17	p-060	0	16	9				G2	-1		4	0	test-op45	tools_right	reader	0:69/1 1:69/1 2:62/1 3:62/1
 br-bw17/p-060/s00/t16/b10	br-bw17	p-060	0	16	10				G2	-1		4	0	test-op45	tools_right	reader	0:64/1 1:64/2 3:64/1~
-br-bw17/p-060/s00/t17/b01	br-bw17	p-060	0	17	1				G2	-1		4	0	test-op45	tools_right	reader	0:62/1 1:62/1 2:61/1 3:57/1
+br-bw17/p-060/s00/t17/b01	br-bw17	p-060	0	17	1				G2	-1		4	0	test-op45	tools_right	tie check	0:62/1 1:62/1 2:61/1 3:57/1~
 br-bw17/p-060/s00/t17/b02	br-bw17	p-060	0	17	2				G2	-1		4	0	test-op45	corrected	reader+judge	0:57/1 1:57/2 3:57/1
 br-bw17/p-060/s00/t17/b03	br-bw17	p-060	0	17	3				G2	-1		4	0	test-op45	tools_right	reader	0:62/1 1:62/2 3:62/1
 br-bw17/p-060/s00/t17/b07	br-bw17	p-060	0	17	7				G2	-1		4	0	test-op45	tools_right	reader	0:69/1 1:64/1 2:65/1 3:65/1~
@@ -1178,7 +1178,7 @@ br-bw17/p-093/s00/t11/b05	br-bw17	p-093	0	11	5				C3	-3		3	0	test-op45	tools_rig
 br-bw17/p-093/s00/t11/b06	br-bw17	p-093	0	11	6				C3	-3		3	0	test-op45	tools_right	reader	0:58/0.5 0.5:51/1 1.5:51/1 2.5:51/0.5~
 br-bw17/p-093/s00/t11/b07	br-bw17	p-093	0	11	7				C3	-3		3	0	test-op45	tools_right	reader	0:51/0.5 0.5:51/1 1.5:55/1 2.5:55/0.5
 br-bw17/p-093/s00/t11/b08	br-bw17	p-093	0	11	8				C3	-3		3	0	test-op45	tools_right	reader	0:58/0.5 0.5:58/1 1.5:58/1 2.5:58/0.5~
-br-bw17/p-093/s00/t11/b09	br-bw17	p-093	0	11	9				C3	-3		3	0	test-op45	tools_right	reader	0:58/0.5 0.5:58/1 1.5:58/1 2.5:51/0.5
+br-bw17/p-093/s00/t11/b09	br-bw17	p-093	0	11	9				C3	-3		3	0	test-op45	tools_right	tie check	0:58/0.5 0.5:58/1 1.5:58/1 2.5:51/0.5~
 br-bw17/p-093/s00/t12/b01	br-bw17	p-093	0	12	1				F4	-3		1	0	test-op45	tools_right	reader	R
 br-bw17/p-093/s00/t12/b02	br-bw17	p-093	0	12	2				F4	-3		3	0	test-op45	tools_right	reader	1:58/1 2:60/1
 br-bw17/p-093/s00/t12/b03	br-bw17	p-093	0	12	3				F4	-3		3	0	test-op45	tools_right	reader	0:62/1 1:63/1 2:65/1
@@ -1491,7 +1491,7 @@ br-bw17/p-104/s00/t08/b07	br-bw17	p-104	0	8	7				F4	-3		3	0	test-op45	tools_righ
 br-bw17/p-104/s00/t08/b08	br-bw17	p-104	0	8	8				F4	-3		3	0	test-op45	tools_right	reader	0:51/3
 br-bw17/p-104/s00/t08/b09	br-bw17	p-104	0	8	9				F4	-3		3	0	test-op45	tools_right	reader	0:51/2
 br-bw17/p-104/s00/t08/b10	br-bw17	p-104	0	8	10				F4	-3		3	0	test-op45	tools_right	reader	R
-br-bw17/p-104/s00/t09/b06	br-bw17	p-104	0	9	6				G2	-3		3	0	test-op45	tools_right	reader	0:89/1 1:86/1 2:87/1
+br-bw17/p-104/s00/t09/b06	br-bw17	p-104	0	9	6				G2	-3		3	0	test-op45	tools_right	tie check	0:89/1 1:86/1 2:87/1~
 br-bw17/p-104/s00/t09/b07	br-bw17	p-104	0	9	7				G2	-3		3	0	test-op45	corrected	reader+judge	0:87/1 1:84/1 2:85/1
 br-bw17/p-104/s00/t09/b08	br-bw17	p-104	0	9	8				G2	-3		3	0	test-op45	tools_right	reader	0:83/1 1:84/1 2:82/1
 br-bw17/p-104/s00/t09/b09	br-bw17	p-104	0	9	9				G2	-3		3	0	test-op45	tools_right	reader	0:81/1 1:86/1 2:87/1
@@ -1552,7 +1552,7 @@ br-bw17/p-107/s00/t11/b01	br-bw17	p-107	0	11	1				C3	-3		3	0	test-op45	tools_rig
 br-bw17/p-107/s00/t11/b02	br-bw17	p-107	0	11	2				C3	-3		3	0	test-op45	tools_right	reader	0:58/0.5 0.5:62/0.5 1:58/0.5 1.5:62/0.5 2:55/0.5 2.5:62/0.5
 br-bw17/p-107/s00/t11/b03	br-bw17	p-107	0	11	3				C3	-3		3	0	test-op45	tools_right	reader	0:55/0.5 0.5:60/0.5 1:53/0.5 1.5:60/0.5 2:53/0.5 2.5:58/0.5
 br-bw17/p-107/s00/t11/b04	br-bw17	p-107	0	11	4				C3	-3		3	0	test-op45	tools_right	reader	0:51/0.5 0.5:58/0.5 1:51/0.5 1.5:56/0.5 2:50/0.5 2.5:56/0.5
-br-bw17/p-107/s00/t11/b05	br-bw17	p-107	0	11	5				C3	-3		3	0	test-op45	corrected	reader+judge	0:50/2 2:51/1
+br-bw17/p-107/s00/t11/b05	br-bw17	p-107	0	11	5				C3	-3		3	0	test-op45	corrected	tie check	0:50/2 2:51/1~
 br-bw17/p-107/s00/t11/b06	br-bw17	p-107	0	11	6				C3	-3		3	0	test-op45	tools_right	reader	0:51/1 1:56/1 2:59/1
 br-bw17/p-107/s00/t11/b07	br-bw17	p-107	0	11	7				C3	-3		3	0	test-op45	tools_right	reader	0:55/2 2:56/1~
 br-bw17/p-107/s00/t11/b08	br-bw17	p-107	0	11	8				C3	-3		3	0	test-op45	tools_right	reader	0:56/1 1:61/1 2:64/1
@@ -1730,7 +1730,7 @@ br-bw17/p-117/s00/t08/b05	br-bw17	p-117	0	8	5				G2	1		4	0	test-op45	tools_right
 br-bw17/p-117/s00/t09/b03	br-bw17	p-117	0	9	3				F4	1		4	0	test-op45	corrected	reader+judge	3.5:54/0.5
 br-bw17/p-117/s00/t09/b04	br-bw17	p-117	0	9	4				F4	1		4	0	test-op45	tools_right	reader	0:59/0.5 0.5:58/0.5 1:58/0.5 1.5:59/0.5 2:56/1 3:47/1
 br-bw17/p-117/s00/t09/b05	br-bw17	p-117	0	9	5				F4	1		4	0	test-op45	tools_right	reader	1:50/1 2:49/1 3:54/1
-br-bw17/p-117/s00/t10/b06	br-bw17	p-117	0	10	6				G2	1		4	0	test-op45	tools_right	reader	0:64/1 1:63/1 3:62/1
+br-bw17/p-117/s00/t10/b06	br-bw17	p-117	0	10	6				G2	1		4	0	test-op45	tools_right	tie check	0:64/1 1:63/1 3:62/1~
 br-bw17/p-117/s00/t11/b03	br-bw17	p-117	0	11	3				G2	1		4	0	test-op45	tools_right	reader	0.5:63/0.5 1:66/0.5 1.5:59/0.5 2.5:64/0.5 3:61/0.5 3.5:58/0.5
 br-bw17/p-117/s00/t11/b04	br-bw17	p-117	0	11	4				G2	1		4	0	test-op45	tools_right	reader	0:59/1 3.5:71/0.5
 br-bw17/p-117/s00/t11/b05	br-bw17	p-117	0	11	5				G2	1		4	0	test-op45	corrected	reader+judge	0:68/0.5 0.5:67/0.5 1:67/0.5 1.5:68/0.5 2:64/0.5 2.5:63/0.5 3:61/1
@@ -1746,7 +1746,7 @@ br-bw17/p-118/s00/t10/b01	br-bw17	p-118	0	10	1				G2	1		4	0	test-op45	tools_righ
 br-bw17/p-118/s00/t10/b02	br-bw17	p-118	0	10	2				G2	1		4	0	test-op45	corrected	stage3 high	1.5:71/0.5 2:70/0.5 2.5:71/0.5 3:73/0.5 3.5:74/0.5
 br-bw17/p-118/s00/t10/b03	br-bw17	p-118	0	10	3				G2	1		4	0	test-op45	tools_right	reader	0:75/0.5 0.5:68/1 1.5:68/0.5 2:71/0.5 2.5:65/1 3.5:65/0.5
 br-bw17/p-118/s00/t10/b04	br-bw17	p-118	0	10	4				G2	1		4	0	test-op45	corrected	reader+judge	0:67/0.5 0.5:67/1 1.5:67/0.5 2:68/0.5 2.5:68/1 3.5:68/0.5
-br-bw17/p-118/s00/t10/b05	br-bw17	p-118	0	10	5				G2	1		4	0	test-op45	tools_right	reader	0:73/0.5 0.5:66/1 1.5:66/1 2.5:69/1 3.5:73/0.5
+br-bw17/p-118/s00/t10/b05	br-bw17	p-118	0	10	5				G2	1		4	0	test-op45	tools_right	tie check	0:73/0.5 0.5:66/1 1.5:66/1 2.5:69/1 3.5:73/0.5~
 br-bw17/p-118/s00/t10/b06	br-bw17	p-118	0	10	6				G2	1		4	0	test-op45	tools_right	stage3 high	0:73/0.5 0.5:73/1 1.5:73/0.5 2:76/0.5 2.5:76/1 3.5:69/0.5~
 br-bw17/p-118/s00/t11/b03	br-bw17	p-118	0	11	3				G2	1		4	0	test-op45	tools_right	reader	0:63/0.5 0.5:66/1 1.5:66/0.5 2:65/0.5 2.5:61/1 3.5:61/0.5
 br-bw17/p-118/s00/t11/b04	br-bw17	p-118	0	11	4				G2	1		4	0	test-op45	tools_right	reader	0:64/0.5 0.5:64/1 1.5:64/0.5 2:65/0.5 2.5:65/1 3.5:65/0.5
@@ -1766,7 +1766,7 @@ br-bw17/p-119/s00/t04/b06	br-bw17	p-119	0	4	6				G2	0		4	0	test-op45	tools_right
 br-bw17/p-119/s00/t04/b07	br-bw17	p-119	0	4	7				G2	0		4	0	test-op45	tools_right	reader	0:72/4 0:79/4
 br-bw17/p-119/s00/t06/b01	br-bw17	p-119	0	6	1				G2	1		4	0	test-op45	tools_right	reader	3.5:74/0.5
 br-bw17/p-119/s00/t06/b02	br-bw17	p-119	0	6	2				G2	1		4	0	test-op45	tools_right	reader	0:71/0.5 0.5:70/0.5 1:70/0.5 1.5:71/0.5 2:71/0.5 2.5:69/0.5 3:67/1~
-br-bw17/p-119/s00/t06/b03	br-bw17	p-119	0	6	3				G2	1		4	0	test-op45	tools_right	reader	0:67/1 1:66/1 3:64/1
+br-bw17/p-119/s00/t06/b03	br-bw17	p-119	0	6	3				G2	1		4	0	test-op45	tools_right	tie check	0:67/1 1:66/1 3:64/1~
 br-bw17/p-119/s00/t06/b04	br-bw17	p-119	0	6	4				G2	1		4	0	test-op45	tools_right	reader	0:64/1 1:62/1 3:64/1~
 br-bw17/p-119/s00/t06/b05	br-bw17	p-119	0	6	5				G2	1		4	0	test-op45	tools_right	reader	0:64/1 1:62/3
 br-bw17/p-119/s00/t06/b06	br-bw17	p-119	0	6	6				G2	1		4	0	test-op45	tools_right	reader	0:62/1
@@ -2134,7 +2134,7 @@ br-bw17/p-143/s01/t12/b04	br-bw17	p-143	1	12	4				G2	-3		3	0	test-op45	tools_rig
 br-bw17/p-143/s01/t12/b05	br-bw17	p-143	1	12	5				G2	-3		3	0	test-op45	tools_right	reader	0:68/0.5 1:77/0.5 1.5:65/0.5 2:77/1
 br-bw17/p-144/s00/t05/b03	br-bw17	p-144	0	5	3				F4	-3		3	0	test-op45	tools_right	reader	0:51/1 1:53/1 2:54/1
 br-bw17/p-144/s00/t05/b04	br-bw17	p-144	0	5	4				F4	-3		3	0	test-op45	tools_right	reader	0:55/1 1:56/1 2:57/1
-br-bw17/p-144/s00/t05/b05	br-bw17	p-144	0	5	5				F4	-3		3	0	test-op45	tools_right	reader	0:58/3
+br-bw17/p-144/s00/t05/b05	br-bw17	p-144	0	5	5				F4	-3		3	0	test-op45	tools_right	tie check	0:58/3~
 br-bw17/p-144/s00/t05/b06	br-bw17	p-144	0	5	6				F4	-3		3	0	test-op45	tools_right	reader	0:58/3~
 br-bw17/p-144/s00/t05/b07	br-bw17	p-144	0	5	7				F4	-3		3	0	test-op45	tools_right	reader	0:58/0.5 0.5:56/0.5 1:55/0.5 1.5:53/0.5 2:52/0.5 2.5:55/0.5
 br-bw17/p-144/s00/t05/b08	br-bw17	p-144	0	5	8				F4	-3		3	0	test-op45	tools_right	reader	0:49/0.5 0.5:48/0.5 1:46/0.5 1.5:44/0.5 2:43/0.5 2.5:46/0.5
@@ -2591,7 +2591,7 @@ br-bw17/p-175/s00/t14/b02	br-bw17	p-175	0	14	2				G2	-1		4	0	test-op45	tools_rig
 br-bw17/p-175/s00/t19/b03	br-bw17	p-175	0	19	3				F4	-1		4	0	test-op45	tools_right	reader	0:36/4~
 br-bw17/p-175/s00/t19/b04	br-bw17	p-175	0	19	4				F4	-1		4	0	test-op45	tools_right	reader	0:36/1
 br-bw17/p-175/s00/t19/b05	br-bw17	p-175	0	19	5				F4	-1		4	0	test-op45	tools_right	reader	R
-br-bw17/p-176/s00/t01/b04	br-bw17	p-176	0	1	4				G2	3		4	0	test-op45	tools_right	reader	0:76/1 1:73/1 2:74/1 3:76/1
+br-bw17/p-176/s00/t01/b04	br-bw17	p-176	0	1	4				G2	3		4	0	test-op45	tools_right	tie check	0:76/1 1:73/1 2:74/1 3:76/1~
 br-bw17/p-176/s00/t01/b05	br-bw17	p-176	0	1	5				G2	3		4	0	test-op45	corrected	reader+judge	0:73/4 0:76/2 2:81/2
 br-bw17/p-176/s00/t10/b06	br-bw17	p-176	0	10	6				G2	3		4	0	test-op45	tools_right	reader	0:69/2 2:71/1 3:73/1
 br-bw17/p-176/s00/t10/b07	br-bw17	p-176	0	10	7				G2	3		4	0	test-op45	tools_right	reader	0:74/1 1:69/1 2:66/1 3:64/1
@@ -2719,7 +2719,7 @@ br-bw17/p-182/s00/t11/b09	br-bw17	p-182	0	11	9				G2	3		4	0	test-op45	tools_righ
 br-bw17/p-182/s00/t14/b06	br-bw17	p-182	0	14	6				G2	3		4	0	test-op45	tools_right	reader	R
 br-bw17/p-182/s00/t14/b07	br-bw17	p-182	0	14	7				G2	3		4	0	test-op45	tools_right	reader	0:66/4~
 br-bw17/p-182/s00/t14/b08	br-bw17	p-182	0	14	8				G2	3		4	0	test-op45	tools_right	reader	0:66/2 2:65/2
-br-bw17/p-182/s00/t14/b09	br-bw17	p-182	0	14	9				G2	3		4	0	test-op45	tools_right	reader	0:64/1 1:62/1 2:61/1 3:64/1
+br-bw17/p-182/s00/t14/b09	br-bw17	p-182	0	14	9				G2	3		4	0	test-op45	tools_right	tie check	0:64/1 1:62/1 2:61/1 3:64/1~
 br-bw17/p-182/s00/t16/b01	br-bw17	p-182	0	16	1				F4	3		4	0	test-op45	corrected	triplet check	0:47/0.333333 0.333333:50/0.333333 0.666667:47/0.333333 1:52/0.333333 1.33333:49/0.333333 1.66667:52/0.333333 2:54/0.333333 2.33333:59/0.333333 2.66667:54/0.333333 3:57/0.333333 3.33333:52/0.333333 3.66667:57/0.333333
 br-bw17/p-182/s00/t16/b02	br-bw17	p-182	0	16	2				F4	3		4	0	test-op45	corrected	triplet check	0:51/0.333333 0.333333:56/0.333333 0.666667:51/0.333333 1:54/0.333333 1.33333:49/0.333333 1.66667:54/0.333333 2:47/0.333333 2.33333:52/0.333333 2.66667:47/0.333333 3:52/0.333333 3.33333:45/0.333333 3.66667:52/0.333333
 br-bw17/p-182/s00/t16/b06	br-bw17	p-182	0	16	6				F4	3		4	0	test-op45	tools_right	reader	R
